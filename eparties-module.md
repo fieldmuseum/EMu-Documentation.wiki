@@ -4,11 +4,10 @@ These are the structural change documents for the 2018-2020 updates to the parti
 The Parties module holds information about individuals, groups of individuals, and organizations.
 
 ## Record Types: 
-* Column Name: NamPartyType
-* Lookup List: Party Type
-* Tab switching: Yes
+Column Name: NamPartyType
+Lookup List: Party Type
+Tab switching: Yes
 
-## Party Types:
 * Address - physical or postal address. These can be used on the Associations Tab to further document person records with no organizational affiliation (e.g. donors) or collaborations (e.g. movements).
 * Collaboration - more than one individual working together (e.g. field team, expedition field crew, etc.)
 * Cultural Group - a party type specific to Anthropology to handle records which capture different terms associated with a particular group.
