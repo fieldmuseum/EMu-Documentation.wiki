@@ -1,7 +1,8 @@
 # What does a record in the Catalogue module represent?
 
-A catalogue record represents one identification history. For Natural History collections this includes type status. A record can be:
+A catalogue record represents one identification history. For Natural History collections this includes type status. 
 
+## Record Types: 
 > **a single individual/item [ClassOfRecord = Single]**
 * in 1 part (1 Catalogue record) 
 * split up into many parts prepared in 1 or many ways.
