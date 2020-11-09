@@ -27,6 +27,6 @@ Standardise the use of the module to make it more efficient and reflect consolid
 * To update contact information to allow more flexibility for electronic identifiers and multiple emails.
 * Better handling of information about cultural groups.
 * Ability to record deceased without knowing date of death.
-* De-couple automatic taxonomic name generation to handle botanic names from Brummit and Powell
+* De-couple automatic taxonomic name generation to handle botanic names from Brummit and Powell separately.
 
 ## [Structural Changes Version 3.1](https://drive.google.com/file/d/1JP9RictLKSq1rh3MZDFMQrSXHgETeImx/view?usp=sharing)
