@@ -15,7 +15,7 @@ The Parties module holds information about individuals, groups of individuals, a
 * **IH Herbarium** -
 * **IH Person** - 
 * **Organization** - company or organization
-* **Person **- a single individual
+* **Person**- a single individual
 
 ## Record Structure: 
 **Network or Flat**:  Parties records can have a network structure for associations (e.g., “Person” records associated with an “Organization” or “Collaboration”)
