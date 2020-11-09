@@ -1,5 +1,3 @@
-These are the structural change documents for the 2018-2020 updates to the parties module.
-
 # What does an eparties record represent? 
 The Parties module holds information about individuals, groups of individuals, and organizations.
 
