@@ -19,7 +19,7 @@ The Parties module holds information about individuals, groups of individuals, a
 **Network or Flat**:  Parties records can have a network structure for associations (e.g., “Person” records associated with an “Organization” or “Collaboration”)
 
 # Rationale
-## Reason for Change Request [Structural Changes Version 3.1](https://drive.google.com/file/d/1JP9RictLKSq1rh3MZDFMQrSXHgETeImx/view?usp=sharing):
+## Reason for Change Request [Version 3.1](https://drive.google.com/file/d/1JP9RictLKSq1rh3MZDFMQrSXHgETeImx/view?usp=sharing):
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
 
 ## Details
