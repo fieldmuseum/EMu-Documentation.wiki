@@ -27,5 +27,6 @@ Standardise the use of the module to make it more efficient and reflect consolid
 ## Details
 * To allow for the recording of changes of address, institution, department or role without having to maintain multiple records for the same person
 * To update contact information to allow more flexibility for electronic identifiers and multiple emails.
+* Better handling of information about cultural groups.
 
 ## [Structural Changes Version 3.1](https://drive.google.com/file/d/1JP9RictLKSq1rh3MZDFMQrSXHgETeImx/view?usp=sharing)
