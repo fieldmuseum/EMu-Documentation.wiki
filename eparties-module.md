@@ -9,16 +9,16 @@ The Parties module holds information about individuals, groups of individuals, a
 * Tab switching: Yes
 
 ## Record Types: 
-* Address - physical or postal address. These can be used on the Associations Tab to further document person records with no organizational affiliation (e.g. donors) or collaborations (e.g. movements).
-* Collaboration - more than one individual working together (e.g. field team, expedition field crew, etc.)
-* Cultural Group - a party type specific to Anthropology to handle records which capture different terms associated with a particular group.
-* IH Herbarium -
-* IH Person - 
-* Organization - company or organization
-* Person - a single individual
+* **Address **- physical or postal address. These can be used on the Associations Tab to further document person records with no organizational affiliation (e.g. donors) or collaborations (e.g. movements).
+* **Collaboration **- more than one individual working together (e.g. field team, expedition field crew, etc.)
+* **Cultural Group** - a party type specific to Anthropology to handle records which capture different terms associated with a particular group.
+* **IH Herbarium** -
+* **IH Person** - 
+* **Organization** - company or organization
+* **Person **- a single individual
 
 ## Record Structure: 
-Network or Flat:  Parties records can have a network structure for associations (e.g., “Person” records associated with an “Organization” or “Collaboration”)
+**Network or Flat**:  Parties records can have a network structure for associations (e.g., “Person” records associated with an “Organization” or “Collaboration”)
 
 # Rationale
 ## Reason for Change Request:
