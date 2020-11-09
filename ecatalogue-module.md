@@ -11,7 +11,8 @@ A catalogue record represents one identification history. For Natural History co
 * prepared in 1 or many ways.
 * _Generally a “Lot”_
 
-> **Or an inventory of formed collections** may or may not yet be data-entered as lots or individuals [ClassOfRecord = Inventory]: 
+> **Or an inventory of formed collections [ClassOfRecord = Inventory]** 
+* may or may not yet be data-entered as lots or individuals 
 * Taxonomic/Stratigraphic level inventory of lots/Specimens existing in formed collections. This is separate from “back-log” inventory of specimens/objects that have been accessioned but not yet integrated into formed collections. For example an Insect Collection Unit”
 * _Generally a “Collection Unit”_
 
