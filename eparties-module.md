@@ -1,3 +1,29 @@
 These are the structural change documents for the 2018-2020 updates to the parties module.
 
-# [Version 3.1](https://drive.google.com/file/d/1JP9RictLKSq1rh3MZDFMQrSXHgETeImx/view?usp=sharing)
+# What does an eparties record represent? 
+[From Discussion doc] The Parties module holds information about individuals, groups of individuals, and organizations.
+Record Types: 
+Column Name: NamPartyType
+Lookup List: Party Type
+Tab switching: Yes/No
+
+# Party Types:
+Address - physical or postal address. These can be used on the Associations Tab to further document person records with no organizational affiliation (e.g. donors) or collaborations (e.g. movements).
+Collaboration - more than one individual working together (e.g. field team, expedition field crew, etc.)
+Cultural Group - a party type specific to Anthropology to handle records which capture different terms associated with a particular group.
+IH Herbarium -
+IH Person - 
+Organization - company or organization
+Person - a single individual
+Record Structure: 
+Network or Flat:  Parties records can have a network structure for associations (e.g., “Person” records associated with an “Organization” or “Collaboration”)
+
+## Rationale
+Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
+
+## Details
+To allow for the recording of changes of address, institution, department or role without having to maintain multiple records for the same person
+
+To update contact information to allow more flexibility for electronic identifiers and multiple emails.
+
+## [Structural Changes Version 3.1](https://drive.google.com/file/d/1JP9RictLKSq1rh3MZDFMQrSXHgETeImx/view?usp=sharing)
