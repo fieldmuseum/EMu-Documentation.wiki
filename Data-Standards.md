@@ -27,6 +27,7 @@ The Audubon Core Multimedia Resources Metadata Schema (Audubon Core) is a data s
 Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/standards/dwc/) in the catalogue fields to reflect the most recent ratified version of the Darwin Core standard.
 ### Status
 * Proposed
+* [Axiell-Ideas: Aha #48](https://emu.ideas.aha.io/ideas/EMU-I-48)
 ### Details
 * Module: ecatalogue
 * Remap to reflect updated Field Museum modules 
