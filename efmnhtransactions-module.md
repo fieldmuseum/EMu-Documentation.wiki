@@ -1,14 +1,14 @@
 # What does an efmnhtransactions record represent? 
 A Transaction module record represents the flow of specimens/Objects into and out of the museum.  It contains Acquisition (for Exhibitions), Accessions, some Deaccessions (if involved in a transfer of multiple objects/specimens out of museum) and Loans.
 
-An **accession **is the formal, permanent acceptance of specimens, cultural objects, or other materials into the Museum’s permanent collections through donation, fieldwork, purchase, etc. Botany & Insects - An accession can be both a gift and an exchange
-A **donation **is a transfer of ownership and legal title of objects or specimens to the Museum during the donor’s lifetime with nothing received in return.
-A **bequest **is an incoming Gift whereby ownership and legal title are transferred via the donor’s will after the donor’s death.
-An **exchange **is the roughly equivalent, reciprocal transfer of materials between two or more parties. 
-Fieldwork is direct acquisition or collection of objects or specimens from the field by Field Museum staff.
-A **purchase **is when the Museum in good faith buys an object through auction, dealers, or from a private individual.
-A **partial gift** is when the Field Museum pays less than the value of the objects or specimens and the other portion is donated.
-A **loan **transaction record represents the tracking of the movement of specimens/artifacts in or out of the building. 
+* An **accession **is the formal, permanent acceptance of specimens, cultural objects, or other materials into the Museum’s permanent collections through donation, fieldwork, purchase, etc. Botany & Insects - An accession can be both a gift and an exchange
+* A **donation **is a transfer of ownership and legal title of objects or specimens to the Museum during the donor’s lifetime with nothing received in return.
+* A **bequest **is an incoming Gift whereby ownership and legal title are transferred via the donor’s will after the donor’s death.
+* An **exchange **is the roughly equivalent, reciprocal transfer of materials between two or more parties. 
+* **Fieldwork **is direct acquisition or collection of objects or specimens from the field by Field Museum staff.
+* A **purchase **is when the Museum in good faith buys an object through auction, dealers, or from a private individual.
+* A **partial gift** is when the Field Museum pays less than the value of the objects or specimens and the other portion is donated.
+* A **loan **transaction record represents the tracking of the movement of specimens/artifacts in or out of the building. 
 
 ## Tab Switching:
 * Column Name: SumAction
