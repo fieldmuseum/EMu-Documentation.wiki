@@ -2,14 +2,14 @@
 Darwin Core is a standard maintained by the [Darwin Core maintenance group](https://dwc.tdwg.org/). It includes a glossary of terms (in other contexts these might be called properties, elements, fields, columns, attributes, or concepts) intended to facilitate the sharing of information about biological diversity by providing identifiers, labels, and definitions. Darwin Core is primarily based on taxa, their occurrence in nature as documented by observations, specimens, samples, and related information.
 
 # Rationale
-## Reason(s) for Change Request [Audubon Core Tab](https://drive.google.com/file/d/1AHMk50uSJvQ9zM4x3AoBKJsN78071nL2/view?usp=sharing)
+## Reason(s) for Change Request [Audubon Core Tab](https://drive.google.com/file/d/1AHMk50uSJvQ9zM4x3AoBKJsN78071nL2/view?usp=sharing) version 2
 ## Status
 * Funded - In test
 * FMNH specific customisation
 ## Details
 * Module: emultimedia
 
-## Reason(s) for Change Request [Related Resource Extension Tab](https://drive.google.com/file/d/1MAbZ4LQ9iCXDki2_W-eeBHczMJl-bXh9/view?usp=sharing)
+## Reason(s) for Change Request [Related Resource Extension Tab](https://drive.google.com/file/d/1MAbZ4LQ9iCXDki2_W-eeBHczMJl-bXh9/view?usp=sharing) version 1
 ## Status
 * Funded - In development
 * Generic Tab available to all EMu clients
