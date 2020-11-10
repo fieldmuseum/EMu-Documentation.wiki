@@ -16,11 +16,8 @@ A Transaction module record represents the flow of specimens/Objects into and ou
 * Tab switching: Yes
 
 ## Record Types: 
-> Accession. Used for tracking the addition of groups of objects/specimens into the permanent collection via
-* a donation, 
-* fieldwork, 
-* a bequest, 
-* purchases
+> Accession. 
+* Used for tracking the addition of groups of objects/specimens into the permanent collection through a donation, fieldwork, bequest, purchase, etc.
 
 > Acquisition Used to track the acquisition of items, such as exhibition props, by the exhibition department. 
 * Used for the legal acquisition of objects in the Anthropology study collection through donation, fieldwork, purchase, etc. 
