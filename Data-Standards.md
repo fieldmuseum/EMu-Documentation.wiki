@@ -20,7 +20,7 @@ The Audubon Core Multimedia Resources Metadata Schema (Audubon Core) is a data s
 * FMNH specific customisation
 ### Details
 * Module: ecatalogue
-* Rationalise existing Relationship Tab and fields for use in the (Terrestrial Parasite Tracker NSF Project NSF Funded Project)[(https://drive.google.com/file/d/1RpjHP7PZoadhlVN_j6TY00gzuZqRNXhn/view?usp=sharing)
+* Rationalise existing Relationship Tab and fields for use in the [Terrestrial Parasite Tracker NSF Project NSF Funded Project](https://drive.google.com/file/d/1RpjHP7PZoadhlVN_j6TY00gzuZqRNXhn/view?usp=sharing)
 
 
 ## Reason(s) for Change Request [Darwin Core Tabs - version 1](https://drive.google.com/file/d/1IWo7TLWa1GrgMyUYdK_zM5C_48bdk3CI/view?usp=sharing)
