@@ -2,7 +2,7 @@
 Darwin Core (DwC) is a standard maintained by the [Darwin Core maintenance group](https://dwc.tdwg.org/). It includes a glossary of terms (in other contexts these might be called properties, elements, fields, columns, attributes, or concepts) intended to facilitate the sharing of information about biological diversity by providing identifiers, labels, and definitions. Darwin Core is primarily based on taxa, their occurrence in nature as documented by observations, specimens, samples, and related information.
 
 # What is Audubon Core?
-The Audubon Core Multimedia Resources Metadata Schema (Audubon Core) is a data standard for exchanging data describing biodiversity multimedia resources and collections produced by the GBIF/TDWG joint [Multimedia Resources Metadata Task Group - MRTG] (https://tdwg.github.io/ac/guide/). 
+The Audubon Core Multimedia Resources Metadata Schema (Audubon Core) is a data standard for exchanging data describing biodiversity multimedia resources and collections produced by the GBIF/TDWG joint [Multimedia Resources Metadata Task Group - MRTG](https://tdwg.github.io/ac/guide/). 
 
 
 # Rationale
