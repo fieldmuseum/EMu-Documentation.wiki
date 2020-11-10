@@ -5,7 +5,7 @@ Darwin Core is a standard maintained by the [Darwin Core maintenance group](http
 ## Reason(s) for Change Request [Related Resource Extension Tab](https://drive.google.com/file/d/1MAbZ4LQ9iCXDki2_W-eeBHczMJl-bXh9/view?usp=sharing)
 ## Status
 * Funded - In development
-* Generic Tab for all clients
+* Generic Tab available to all EMu clients
 * FMNH specific customisation
 ### Details
 * Rationalise existing Relationship Tab and fields for use in the (Terrestrial Parasite Tracker NSF Project NSF Funded Project)[(https://drive.google.com/file/d/1RpjHP7PZoadhlVN_j6TY00gzuZqRNXhn/view?usp=sharing)
