@@ -30,7 +30,8 @@ A Transaction module record represents the flow of specimens/Objects into and ou
 * Used to track deaccessions (removal of an object from the permanent collections) of groups of objects.
 
 > Loan. 
-* Used for tracking of the movement of specimens/artifacts in or out of the building. (previously Transaction) - see https://drive.google.com/open?id=1o0IUur-tyAKwc8Q_25NQIbAcwfUaBEKbqxvlXOtJlNw
+* Used for tracking of the movement of specimens/artifacts in or out of the building.
+* Replaces current "transaction" record type.
 
 ## Record Structure: 
 Network; There are attachments to records of the same module (but different actions) but no hierarchy exists ie they are lateral attachments eg new Deaccession action can be attached to a Accession record.
