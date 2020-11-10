@@ -15,6 +15,7 @@ The Audubon Core Multimedia Resources Metadata Schema (Audubon Core) is a data s
 
 ## Reason(s) for Change Request [Related Resource Extension Tab](https://drive.google.com/file/d/1MAbZ4LQ9iCXDki2_W-eeBHczMJl-bXh9/view?usp=sharing)
 ### Status
+* [Axiell-Ideas: Aha #22](https://emu.ideas.aha.io/ideas/EMU-I-22)
 * Funded - In development
 * Generic Tab available to all EMu clients
 * FMNH specific customisation
