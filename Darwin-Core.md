@@ -4,6 +4,7 @@ Darwin Core is a standard maintained by the [Darwin Core maintenance group](http
 # Rationale
 ## Reason(s) for Change Request [Related Resource Extension Tab](https://drive.google.com/file/d/1MAbZ4LQ9iCXDki2_W-eeBHczMJl-bXh9/view?usp=sharing)
 ### Details
+* Rationalise existing Relationship Tab and fields for use in the (Terrestrial Parasite Tracker NSF Project NSF Funded Project)[(https://drive.google.com/file/d/1RpjHP7PZoadhlVN_j6TY00gzuZqRNXhn/view?usp=sharing)
 
 
 ## Reason(s) for Change Request [DwC Tabs - version 1](https://drive.google.com/file/d/1IWo7TLWa1GrgMyUYdK_zM5C_48bdk3CI/view?usp=sharing)
