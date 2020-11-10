@@ -13,6 +13,8 @@ Darwin Core is a standard maintained by the [Darwin Core maintenance group](http
 
 ## Reason(s) for Change Request [DwC Tabs - version 1](https://drive.google.com/file/d/1IWo7TLWa1GrgMyUYdK_zM5C_48bdk3CI/view?usp=sharing)
 Update and rationalise the Darwin Core mapped fields in the catalogue (DwC - https://www.tdwg.org/standards/dwc/) fields to reflect the most recent ratified version of the Darwin Core standard.
+### Status
+* Proposed
 
 ### Details
 * Remap to reflect updated Field Museum modules 
