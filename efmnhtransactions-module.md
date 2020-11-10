@@ -38,6 +38,9 @@ Network; There are attachments to records of the same module (but different acti
 ## Reason(s) for Change Request [version 3]
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
 
+### Status
+* Proposed
+
 ## Details
 * Consolidate feature set, functionality and links for all departments
 Expand for use by Exhibitions department
