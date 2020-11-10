@@ -16,10 +16,21 @@ A Transaction module record represents the flow of specimens/Objects into and ou
 * Tab switching: Yes
 
 ## Record Types: 
-> Accession. Used for tracking the addition of groups of objects/specimens into the permanent collection through a donation, fieldwork, bequest, purchase, etc.
-> Acquisition Used to track the acquisition of items, such as exhibition props, by the exhibition department. Used for the legal acquisition of objects in the Anthropology study collection through donation, fieldwork, purchase, etc. These are not part of the accessioned permanent collections, but can be used in outreach and analysis with a lower standard of care.
-> Deaccession. Used to track deaccessions (removal of an object from the permanent collections) of groups of objects.
-> Loan. Used for tracking of the movement of specimens/artifacts in or out of the building. (previously Transaction) - see https://drive.google.com/open?id=1o0IUur-tyAKwc8Q_25NQIbAcwfUaBEKbqxvlXOtJlNw
+> Accession. Used for tracking the addition of groups of objects/specimens into the permanent collection via
+* a donation, 
+* fieldwork, 
+* a bequest, 
+* purchases
+
+> Acquisition Used to track the acquisition of items, such as exhibition props, by the exhibition department. 
+* Used for the legal acquisition of objects in the Anthropology study collection through donation, fieldwork, purchase, etc. 
+* These are not part of the accessioned permanent collections, but can be used in outreach and analysis with a lower standard of care.
+
+> Deaccession. 
+* Used to track deaccessions (removal of an object from the permanent collections) of groups of objects.
+
+> Loan. 
+* Used for tracking of the movement of specimens/artifacts in or out of the building. (previously Transaction) - see https://drive.google.com/open?id=1o0IUur-tyAKwc8Q_25NQIbAcwfUaBEKbqxvlXOtJlNw
 
 ## Record Structure: 
 Network; There are attachments to records of the same module (but different actions) but no hierarchy exists ie they are lateral attachments eg new Deaccession action can be attached to a Accession record.
