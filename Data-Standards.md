@@ -24,7 +24,7 @@ The Audubon Core Multimedia Resources Metadata Schema (Audubon Core) is a data s
 
 
 ## Reason(s) for Change Request [Darwin Core Tabs - version 1](https://drive.google.com/file/d/1IWo7TLWa1GrgMyUYdK_zM5C_48bdk3CI/view?usp=sharing)
-Update and rationalise the Darwin Core mapped fields in the catalogue (DwC - https://www.tdwg.org/standards/dwc/) fields to reflect the most recent ratified version of the Darwin Core standard.
+Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/standards/dwc/) in the catalogue fields to reflect the most recent ratified version of the Darwin Core standard.
 ### Status
 * Proposed
 ### Details
