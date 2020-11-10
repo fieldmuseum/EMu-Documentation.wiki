@@ -9,7 +9,7 @@ Darwin Core is a standard maintained by the [Darwin Core maintenance group](http
 ## Details
 * Module: emultimedia
 
-## Reason(s) for Change Request [Related Resource Extension Tab - version 2](https://drive.google.com/file/d/1MAbZ4LQ9iCXDki2_W-eeBHczMJl-bXh9/view?usp=sharing) version 1
+## Reason(s) for Change Request [Related Resource Extension Tab](https://drive.google.com/file/d/1MAbZ4LQ9iCXDki2_W-eeBHczMJl-bXh9/view?usp=sharing)
 ## Status
 * Funded - In development
 * Generic Tab available to all EMu clients
