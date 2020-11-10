@@ -11,4 +11,5 @@ Update and rationalise the Darwin Core mapped fields in the catalogue (DwC - htt
 * Include ratified fields
 * Make provision for extensions
 * Align tabs with Darwin Core classes for ease of use.
+* Make then more universally applicable for searching.
 
