@@ -19,8 +19,9 @@ A Transaction module record represents the flow of specimens/Objects into and ou
 > Accession. 
 * Used for tracking the addition of groups of objects/specimens into the permanent collection through a donation, fieldwork, bequest, purchase, etc.
 
-> Acquisition Used to track the acquisition of items, such as exhibition props, by the exhibition department. 
+> Acquisition 
 * Used for the legal acquisition of objects in the Anthropology study collection through donation, fieldwork, purchase, etc. 
+* Used to track the acquisition of items, such as exhibition props, by the exhibition department. 
 * These are not part of the accessioned permanent collections, but can be used in outreach and analysis with a lower standard of care.
 
 > Deaccession. 
