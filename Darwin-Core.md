@@ -3,14 +3,14 @@ Darwin Core is a standard maintained by the [Darwin Core maintenance group](http
 
 # Rationale
 ## Reason(s) for Change Request [Audubon Core Tab - version 2](https://drive.google.com/file/d/1AHMk50uSJvQ9zM4x3AoBKJsN78071nL2/view?usp=sharing)
-## Status
+### Status
 * Funded - In test
 * FMNH specific customisation
-## Details
+### Details
 * Module: emultimedia
 
 ## Reason(s) for Change Request [Related Resource Extension Tab](https://drive.google.com/file/d/1MAbZ4LQ9iCXDki2_W-eeBHczMJl-bXh9/view?usp=sharing)
-## Status
+### Status
 * Funded - In development
 * Generic Tab available to all EMu clients
 * FMNH specific customisation
@@ -23,7 +23,6 @@ Darwin Core is a standard maintained by the [Darwin Core maintenance group](http
 Update and rationalise the Darwin Core mapped fields in the catalogue (DwC - https://www.tdwg.org/standards/dwc/) fields to reflect the most recent ratified version of the Darwin Core standard.
 ### Status
 * Proposed
-
 ### Details
 * Module: ecatalogue
 * Remap to reflect updated Field Museum modules 
