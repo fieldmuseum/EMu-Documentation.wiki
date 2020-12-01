@@ -77,17 +77,12 @@ Standardise the use of the module to make it more efficient and reflect consolid
 * In Test
 
 ## Details
-* Consolidate feature set, functionality and links for all departments. Expand for use by Exhibitions department
-* Consolidate across workflows e.g., between catalogued & uncatalogued items
-* Better integrate with existing modules. In particular erights, emovements. Attach records rather than enter free/detached text
-* Automate read-through of data wherever possible e.g. object descriptions data from catalogue into objects table
-* Reduce redundancy in data structure. Remove duplicated fields, reduce the number of tabs,  reduce and streamline look up tables.
-* Make reporting more efficient and reliable. Sharing reports where possible. 
-* Streamline connections to the catalogue for object counts
-* Make Return Objects work properly/better. Use autofill or read-through of data wherever possible. Increase consistency of data through validation
-* Improve notification functionality. For scheduled reminders. For warnings on data changes
-* Fix existing issues. Additional rows added to object tables.
-
+* Consolidate feature set, functionality and links for all departments. Expand for use by Non-Exhibitions departments.
+* Make it eaiser to duplicate a new event from an existing one. New "Clone Events" tool includes copy over of exhobjects data.
+* Include more refined image associations with notes (New Media Tab)
+* Allow read-through of child event exhobjects information
+* Fix exiting bugs: 
+** multi-valued table rearrange bug where changes to the objects table in events breaks data in the exhobjects module.
 
 
 
