@@ -74,7 +74,8 @@ Parent/Child; linking to an event in the EveMasterEvent (Master Event) field wil
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
 
 ### Status
-* Funded - In Test
+* Version 5.1
+* Funded - In Live
 * FMNH Specific customisation
 
 ## Details
