@@ -23,7 +23,8 @@ The Parties module holds information about individuals, groups of individuals, a
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
 
 ### Status
-* Funded - In test
+* Version 5.1
+* Funded - In Live
 * FMNH specific customisation
 
 
