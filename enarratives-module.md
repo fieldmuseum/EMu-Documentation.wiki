@@ -30,7 +30,8 @@ A Narrative record WILL BE REQUIRED to have a narrative body.
 
 
 # Rationale
-## Reason(s) for Change Request [Phase 1: version 2](https://docs.google.com/document/d/11K94jTVGHVBXdy4Bhp6-P1caJHk5-xhdehMRnwoImoY) [Phase 2] (https://docs.google.com/document/d/1HlM4JkRW-AC0Xd_yYSiqsYIA6QUylT_9hvk1aLzgils)
+## Reason(s) for Change Request [Phase 1: version 2](https://docs.google.com/document/d/11K94jTVGHVBXdy4Bhp6-P1caJHk5-xhdehMRnwoImoY) [Phase 2](https://docs.google.com/document/d/1HlM4JkRW-AC0Xd_yYSiqsYIA6QUylT_9hvk1aLzgils)
+
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
 
 ### Status
