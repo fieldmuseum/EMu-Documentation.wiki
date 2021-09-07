@@ -1,1 +1,45 @@
-test
+# What does an enaratives record represent? 
+A narrative is a story that informs the viewer about the associated attached records from other modules.  A Narrative can represent a page of content on a website or other application outside of EMu.
+* Live Website
+* Application (mobile, rail, desktop, etc.)
+* Exhibit labels
+* Archived social/public media
+* A place to hang on to data where your focal piece of information is textual, e.g. a story.
+
+A Narrative record WILL BE REQUIRED to have a narrative body.
+
+## Tab Switching:
+* Column Name: DesPurpose
+* Lookup List: Purpose
+* Tab switching: Yes
+
+## Record Types: 
+* **Archive** - DEPRECATED
+* **Exhibition Graphic** - printed file readable by visitors; a label can appear on a graphic
+* **Google Cultural Institute** - content submitted for the Google Cultural Institute project.
+* **Google Expeditions** - content submitted for the Google Expeditions project
+* **Interview** - verbal/transcribed/oral histories; an interaction with a person; a discussion 
+* **Inventory** - records the narrative results from an ecological survey. Should always be accompanied by collection events. eg Rapid Inventories
+* **Social Media** - archived narrative content of posts from Facebook/other social media platforms
+* **Transcription** -- Text that is on a physical item eg book plates, illustrations, exhibition graphics. If necessary qualify this with the Sub-type field.
+* **Web Narrative** -- Content created for inclusion in a Field Museum science website.
+
+## Record Structure: 
+* **Parent/Child**; There are fields that allow you to make parent/child attachment but NO data is derived from them into the record itself.
+* **Network**; There are attachments to records of the same type but no hierarchy exists ie they are lateral attachments.
+
+
+# Rationale
+## Reason(s) for Change Request [Phase 1: version 2](https://docs.google.com/document/d/11K94jTVGHVBXdy4Bhp6-P1caJHk5-xhdehMRnwoImoY) [Phase 2] (https://docs.google.com/document/d/1HlM4JkRW-AC0Xd_yYSiqsYIA6QUylT_9hvk1aLzgils)
+Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
+
+### Status
+* Version 5.1
+* Funded - No
+* FMNH specific customisation
+
+
+## Details
+
+
+
