@@ -4,6 +4,11 @@ Darwin Core (DwC) is a standard maintained by the [Darwin Core maintenance group
 # What is Audubon Core?
 The Audubon Core Multimedia Resources Metadata Schema (Audubon Core) is a data standard for exchanging data describing biodiversity multimedia resources and collections produced by the GBIF/TDWG joint [Multimedia Resources Metadata Task Group - MRTG](https://tdwg.github.io/ac/guide/). 
 
+# What is H2i?
+HHI (pronouced H-2-i) was/is a very draft proposal for an anthropological extension to the [ABCD schema](https://www.tdwg.org/standards/abcd/) that was proposed by [Charles Copp in a 2012 presentation.](https://www.slideserve.com/cooper/an-anthropology-extension-for-the-abcd-schema). We have used this as a jumping off point to create a standard json output from EMu xml for our cultural collections, documentation can be found in the our [EMu-xml-to-json github repo](https://github.com/fieldmuseum/EMu-xml-to-json)
+
+
+***
 
 # Rationale
 ## Reason(s) for Change Request [Audubon Core Tab - version 2](https://drive.google.com/file/d/1AHMk50uSJvQ9zM4x3AoBKJsN78071nL2/view?usp=sharing)
