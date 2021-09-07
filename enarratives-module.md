@@ -46,10 +46,10 @@ Standardise the use of the module to make it more efficient and reflect consolid
 
 # Lookup Lists
 ## Subjects Keywords
-**Column name(s) Affected**: DesSubjects_tab; (emultimedia DetSubject_tab)
-**Lookup Level**: 1
-**Security**: Locked + Manager Groups 
-**Usage**: [Shared with emultimedia. See Discussion doc for description]
+* **Column name(s) Affected**: DesSubjects_tab; (emultimedia DetSubject_tab)
+* **Lookup Level**: 1
+* **Security**: Locked + Manager Groups 
+* **Usage**: [Shared with emultimedia. See Discussion doc for description]
 
 
 
