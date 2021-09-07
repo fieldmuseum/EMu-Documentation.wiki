@@ -53,7 +53,7 @@ Standardise the use of the module to make it more efficient and reflect consolid
 * **Values**: Level 1: Exhibition Graphic; Google Cultural Institute; Google Expeditions; Interview; Social Media; 
 
 > _Level 1_: Inventory; 
-> _Level 2_:  “Rapid Inventory Report”
+>> _Level 2_:  “Rapid Inventory Report”
 
 > _Level 1_: Transcription
 > _Level 2_“Exhibition Label”;  “Tag”;  “Graphics Text”; “Label”;  
