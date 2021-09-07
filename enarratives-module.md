@@ -49,7 +49,7 @@ Standardise the use of the module to make it more efficient and reflect consolid
 * **Column Names Affected**: DesPurpose,DesType_tab
 * **Lookup Level**: 1-2
 * **Security**: “Locked + Admin”
-* **Usage: “If open to more than Admin to add values”
+* **Usage: Tab switching
 * **Values**: 
 
 > _Level 1_: `Exhibition Graphic` `Google Cultural Institute` `Google Expeditions` `Interview` `Social Media`
