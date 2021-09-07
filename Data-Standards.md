@@ -8,24 +8,14 @@ The Audubon Core Multimedia Resources Metadata Schema (Audubon Core) is a data s
 # Rationale
 ## Reason(s) for Change Request [Audubon Core Tab - version 2](https://drive.google.com/file/d/1AHMk50uSJvQ9zM4x3AoBKJsN78071nL2/view?usp=sharing)
 ### Status
-* Funded - In test
+* Funded - DEPLOYED (LIVE)
 * FMNH specific customisation
 ### Details
 * Module: emultimedia
 
-
-## Reason(s) for Change Request [estandards module - version 1](https://docs.google.com/document/d/1phsu87Ko553Hgtm79-x-ZG9Ev9vZ1ygTce3asQh2m1I)
-Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/standards/dwc/) in the catalogue fields to reflect the most recent ratified version of the Darwin Core standard.
-### Status
-* Under Discussion
-### Details
-Field structures and data entry workflows in collections management systems have traditionally been set up for day-to-day management of physical specimens and cultural resources. Over time the management of digital media has been added as a feature set as well. Development to accommodate these functions has by and large been done separately -- institution by institution and collection by collection. At the same time, the prolific creation of research datasets and media derived from the same collections, in formats that generally only suit the purpose of the publication for which it was created, means that downstream users of these data struggle to do so efficiently. Disparate datasets and formats also reduce the ability for data to be shared widely and accessed not only by researchers but by the peoples and cultures from whom they derive. In response to these FAIR data challenges, the biodiversity, cultural and informatics communities have developed many standards for the translation and sharing of data across domains into documented and stable formats.  Methods for mapping to one or more of these standards, and generating new datasets, as well as regularly updating previously published ones, are priorities for the museum community.
-
-The development of a methodology in EMu that is flexible enough to accommodate both new and updates to existing standards in a timely fashion, is critical not only to an institution's ability to fulfill grants but also to its ethical responsibilities as custodians of collections and their data. 
-
 ## Reason(s) for Change Request [Related Resource Extension Tab](https://drive.google.com/file/d/1MAbZ4LQ9iCXDki2_W-eeBHczMJl-bXh9/view?usp=sharing)
 ### Status
-* Funded - In development
+* Funded - DEPLOYED (LIVE)
 * Generic Tab available to all EMu clients
 * FMNH specific customisation
 * [Axiell-Ideas: Aha #22](https://emu.ideas.aha.io/ideas/EMU-I-22)
@@ -33,6 +23,17 @@ The development of a methodology in EMu that is flexible enough to accommodate b
 ### Details
 * Module: ecatalogue
 * Rationalise existing Relationship Tab and fields for use in the [Terrestrial Parasite Tracker NSF Funded Project](https://drive.google.com/file/d/1RpjHP7PZoadhlVN_j6TY00gzuZqRNXhn/view?usp=sharing)
+
+
+## Reason(s) for Change Request [estandards module - version 1](https://docs.google.com/document/d/1phsu87Ko553Hgtm79-x-ZG9Ev9vZ1ygTce3asQh2m1I)
+Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/standards/dwc/) in the catalogue fields to reflect the most recent ratified version of the Darwin Core standard.
+### Status
+* DISCUSSION
+### Details
+Field structures and data entry workflows in collections management systems have traditionally been set up for day-to-day management of physical specimens and cultural resources. Over time the management of digital media has been added as a feature set as well. Development to accommodate these functions has by and large been done separately -- institution by institution and collection by collection. At the same time, the prolific creation of research datasets and media derived from the same collections, in formats that generally only suit the purpose of the publication for which it was created, means that downstream users of these data struggle to do so efficiently. Disparate datasets and formats also reduce the ability for data to be shared widely and accessed not only by researchers but by the peoples and cultures from whom they derive. In response to these FAIR data challenges, the biodiversity, cultural and informatics communities have developed many standards for the translation and sharing of data across domains into documented and stable formats.  Methods for mapping to one or more of these standards, and generating new datasets, as well as regularly updating previously published ones, are priorities for the museum community.
+
+The development of a methodology in EMu that is flexible enough to accommodate both new and updates to existing standards in a timely fashion, is critical not only to an institution's ability to fulfill grants but also to its ethical responsibilities as custodians of collections and their data. 
+
 
 ## Reason(s) for Change Request [Darwin Core Tabs - version 1](https://drive.google.com/file/d/1IWo7TLWa1GrgMyUYdK_zM5C_48bdk3CI/view?usp=sharing)
 Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/standards/dwc/) in the catalogue fields to reflect the most recent ratified version of the Darwin Core standard.
