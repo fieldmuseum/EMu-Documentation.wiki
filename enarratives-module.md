@@ -3,6 +3,7 @@ A narrative is a story that informs the viewer about the associated attached rec
 * Live Website
 * Application (mobile, rail, desktop, etc.)
 * Exhibit labels
+* Transect/Plot experimental design and statistics
 * Archived social/public media
 * A place to hang on to data where your focal piece of information is textual, e.g. a story.
 
