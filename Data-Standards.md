@@ -10,7 +10,7 @@ HHI (pronouced H-2-i) was/is a very draft proposal for an anthropological extens
 
 ***
 
-# Rationale
+# Structural Changes
 ## Reason(s) for Change Request [Audubon Core Tab - version 2](https://drive.google.com/file/d/1AHMk50uSJvQ9zM4x3AoBKJsN78071nL2/view?usp=sharing)
 ### Status
 * Funded - DEPLOYED (LIVE)
