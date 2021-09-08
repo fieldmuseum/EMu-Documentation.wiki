@@ -1,4 +1,4 @@
-# What does an enaratives record represent? 
+# What does an enarratives record represent? 
 A narrative is a story that informs the viewer about the associated attached records from other modules.  A Narrative can represent a page of content on a website or other application outside of EMu.
 * Live Website
 * Application (mobile, rail, desktop, etc.)
