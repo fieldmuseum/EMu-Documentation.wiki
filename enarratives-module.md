@@ -60,7 +60,7 @@ Standardise the use of the module to make it more efficient and reflect consolid
 > _Level 1_: `Transcription`
 >> _Level 2_: `Exhibition Label` `Tag` `Graphics Text` `Label`  
 
-> _Level 1_: Web Narrative
+> _Level 1_: `Web Narrative`
 >> Level 2:  `Home page` `About page` `eevents page` `enarrative page` `eparties page` `esites page` `etaxonomy page` `external link` `form` `js interactive` `index` `interview page` `Subsection` 
 
 > _Level 1_: Description
