@@ -32,13 +32,13 @@ A record in the Bibliography module represents a single published (or publishabl
 
 
 # Lookup Lists
-## Purpose
+## Publication Type
 * **Column Names Affected**: 
-* **Lookup Level**:
-* **Security**: 
+* **Lookup Level**: 1
+* **Security**:  “Locked + Admin” 
 * **Usage**: 
 * **Values**: 
 
-> _Level 1_: `Inventory`
->> _Level 2_: `Rapid Inventory Report`
+> _Level 1_: `Article` `Book` `Chapter` `Citation` `Journal` `Manuscript` `Map` `Web Page`
+
 
