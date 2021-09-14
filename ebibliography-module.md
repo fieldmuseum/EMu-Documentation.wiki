@@ -30,11 +30,11 @@ Based on user feedback and conversations with librarian colleagues, we are propo
 
 **EMu is NOT the authority record of these works, but should be able to hold just enough data to allow users to find and attach to them in EMu, and then if necessary go to the full data elsewhere (not in EMu).**
 
-Hold bibliographic references and citation data for unpublished works.
+2. Hold bibliographic references and citation data for unpublished works.
 
-2. n these cases the institutional instance of EMu IS the authority record for the work, and needs to hold enough information to accurately describe it.
+**In these cases the institutional instance of EMu IS the authority record for the work, and needs to hold enough information to accurately describe it.
 
-**Essentially, we want Bibliography to be easier to use, so that users will be more willing and able to enter bibliographic data into EMu.**
+Essentially, we want Bibliography to be easier to use, so that users will be more willing and able to enter bibliographic data into EMu.**
 
 
 
