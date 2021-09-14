@@ -32,7 +32,8 @@ HHI (pronouced H-2-i) was/is a very draft proposal for an anthropological extens
 ## Reason(s) for Change Request [estandards module - version 1](https://docs.google.com/document/d/1phsu87Ko553Hgtm79-x-ZG9Ev9vZ1ygTce3asQh2m1I)
 Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/standards/dwc/) in the catalogue fields to reflect the most recent ratified version of the Darwin Core standard.
 ### Status
-* DISCUSSION
+* Version 8
+* Funded - Pending Axiell Review
 * [Axiell-Ideas: Aha #48](https://emu.ideas.aha.io/ideas/EMU-I-48)
 
 ### Details
