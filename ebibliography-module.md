@@ -21,11 +21,27 @@ A record in the Bibliography module represents a single published (or publishabl
 
 # STRUCTURAL CHANGES - Rationale
 ## Reason(s) for Change Request 
+Both NMNH and FMNH have designed proposals to make the Bibliography module in EMu easier to use for both intake of data and export of data.  This is a combination of both proposals that we think combine the best of both designs.  The background on each proposal can be found here.
+
+Based on user feedback and conversations with librarian colleagues, we are proposing a new structure for the Bibliography module, along with a way to transition to the new structure. The focus is on transforming the bibliography module into one that handles references in two ways:
+
+1. As pointers to existing external publications
+> And be able to handle works that are not yet published online but will be (i.e., a placeholder for publications in development.)
+
+**EMu is NOT the authority record of these works, but should be able to hold just enough data to allow users to find and attach to them in EMu, and then if necessary go to the full data elsewhere (not in EMu).**
+
+Hold bibliographic references and citation data for unpublished works.
+
+2. n these cases the institutional instance of EMu IS the authority record for the work, and needs to hold enough information to accurately describe it.
+
+**Essentially, we want Bibliography to be easier to use, so that users will be more willing and able to enter bibliographic data into EMu.**
+
+
 
 ### Status
-* Version 5.1
-* Funded 
-* FMNH specific customisation
+* Version 8
+* Funded : Pending Axiell Review
+* Joint FMNH NMNH customisation
 
 
 ## Details
