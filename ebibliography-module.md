@@ -19,7 +19,7 @@ A record in the Bibliography module represents a single published (or publishabl
 ## Record Structure: 
 * **Parent/Child -> Hierarchical**: Bibliography records below the Book, Journal level should always have a “Published In” “Parent” attachment, this will them auto-generate data in the following fields: Summary string (all parent record information, Including Book (BooTitle), Journal (JouAbreviatedTitle), Dates (ArtPublicationDates, ChaPublicationDates) Volumes, Issues and Editions). In Citation type records: Authors ( CitAuthors_tab, CitRole_tab) and the complete summary string.  In the Taxonomy record when a bibliography record is chosen as the Primary Citation and the field AutAuthorsSame = Yes, the CitAuthors_tab, CitRole_tab values autofill the appropriate Authors fields and roles on the Authors tab (AllAutTab).
 
-# STRUCTURAL CHANGES - Rationale
+# STRUCTURAL CHANGES - Rationale [version 1](https://docs.google.com/document/d/1X53UXN715t0r-hSYboqNeQnPfwDNO2eFdrYRTs9wNR4)
 ## Reason(s) for Change Request 
 Essentially, we want Bibliography to be easier to use, so that users will be more willing and able to enter bibliographic data into EMu.
 
@@ -38,7 +38,7 @@ Based on user feedback and conversations with librarian colleagues, we are propo
 **In these cases the institutional instance of EMu IS the authority record for the work, and needs to hold enough information to accurately describe it.**
 
 ### Status
-* Version 8
+* Version tbd
 * Funded : Pending Axiell Review
 * Joint FMNH NMNH customisation
 
