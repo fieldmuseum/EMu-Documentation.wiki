@@ -27,7 +27,7 @@ You can use them in combinations to fully document the place you are describing.
 ** Aquatic (Nautical/Maritime)
 
 # STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request [[version 3](https://docs.google.com/document/d/1s4DA3ZYEhxZ3RI5ZNyPHE6-oZqvoMi0jQTTJjxUaPFc)]
+## Reason(s) for Change Request [[version 2](https://drive.google.com/file/d/1maErNTZXzSOOG-GoT0Q73l-0DD0fNWHa/view?usp=sharing)]
 ### Status
 * Version 5.1
 * Funded - [In live]
