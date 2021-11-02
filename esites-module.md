@@ -36,6 +36,7 @@ You can use them in combinations to fully document the place you are describing.
 ## Details
 * Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
 * Implement a parent/child structure that more closely ressembles a hierarchical taxonomic hierarchy. This will allow synonymization and better handling of equivalent names for example historical place names.
+* Allow us to rationalise and de-duplicate records
 * Fix existing bugs: 
 ** ????
 
