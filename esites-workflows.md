@@ -22,12 +22,12 @@ These will then map to DwC fields: georeferenceProtocol and georeferenceSources 
 e.g. from TGN
 http://www.getty.edu/research/tools/vocabularies/tgn/
 
-You must indicate if a latitude and longitude pair is the centroid of polygon using one of the following methods:
+You must indicate if a latitude and longitude pair is the centroid of polygon using at least one of the following methods:
 
 * Include the vertices of the polygon in the Latitude/Longitude Details table (the start and end pair should be the same.
 * Include an error radius and units, that incompasses the entire area of the polygon.
 * Include the term "Centroid" in the Determination Method field.
-* Include the term "Country" in the Determination Method field if the Political Rank of the record = Country
+** Include the term "Country" in the Determination Method field if the Political Rank of the record = Country
 
 
 
