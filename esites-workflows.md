@@ -30,7 +30,7 @@ You must indicate if a latitude and longitude pair is the centroid of polygon us
 
 
 
-# Location Ids
+# Location Record Identifiers
 **Used By:** ALL
 **In Use?:** Yes
 	
