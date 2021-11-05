@@ -26,8 +26,7 @@ You must indicate if a latitude and longitude pair is the centroid of polygon us
 
 * Include the vertices of the polygon in the Latitude/Longitude Details table (the start and end pair should be the same.
 * Include an error radius and units, that incompasses the entire area of the polygon.
-* Include the term "Centroid" in the Determination Method field.
-> Include the term "Country" in the Determination Method field if the Political Rank of the record = Country
+* Include the term "Centroid" in the Determination Method field and also the term "Country" if the Political Rank of the record = Country
 
 
 
