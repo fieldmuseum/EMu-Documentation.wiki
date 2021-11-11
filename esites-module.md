@@ -26,7 +26,7 @@ You can use them in combinations to fully document the place you are describing.
 ** Freshwater
 ** Aquatic (Nautical/Maritime)
 
-# Resources -> Tools
+## Resources -> Tools
 * Search GeoLocate - County/City
 * Search GeoLocate - Precise Locality
 
