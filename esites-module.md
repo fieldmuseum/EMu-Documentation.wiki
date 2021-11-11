@@ -27,10 +27,8 @@ You can use them in combinations to fully document the place you are describing.
 ** Aquatic (Nautical/Maritime)
 
 ## Resources -> Tools
-* Search GeoLocate - County/City
-* Search GeoLocate - Precise Locality
-
-
+* [Search GeoLocate - County/City](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/esites/search_geolocate_countycity)
+* [Search GeoLocate - Precise Locality](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/esites/search_geolocate_preciselocality)
 
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request [[version 2](https://drive.google.com/file/d/1maErNTZXzSOOG-GoT0Q73l-0DD0fNWHa/view?usp=sharing)]
