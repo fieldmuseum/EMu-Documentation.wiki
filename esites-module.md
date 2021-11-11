@@ -26,6 +26,12 @@ You can use them in combinations to fully document the place you are describing.
 ** Freshwater
 ** Aquatic (Nautical/Maritime)
 
+# Resources -> Tools
+* Search GeoLocate - County/City
+* Search GeoLocate - Precise Locality
+
+
+
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request [[version 2](https://drive.google.com/file/d/1maErNTZXzSOOG-GoT0Q73l-0DD0fNWHa/view?usp=sharing)]
 ### Status
