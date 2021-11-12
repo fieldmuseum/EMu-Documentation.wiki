@@ -18,3 +18,19 @@ When it’s necessary to create an address for a Collaboration (multi people fro
 
 ColCollaborationName conventions for Expeditions:
 - Field Museum Expeditions will be recorded in historical detail in Events, but will exist as a Collaboration record in Parties where the word “Expedition” will appear in the ColCollaborationName field.  The Parties record will be attached to the corresponding Events record with role Expedition.
+
+
+# How to document a Person’s institutional affiliation history and address changes
+In the Person record’s Associations tab:
+
+- Include dates and job titles.
+- Indicate the current position by setting Preferred = Yes
+- - If someone is affiliated with multiple institutions/organizations, set preferred = "Yes" only for the associated organization that represents their physical address / for shipping.
+- - If you detach the Preferred associated Organisation, the values in the Person’s Address and Organisation fields will not erase. You either have to attach a replacement Preferred Organisation/Address record, or delete the fields manually.
+(from Structural Changes / AllAssTab Notes)
+- If documenting a Transaction, attach the Person’s Address record directly to the Transaction record/s.  
+- - Use the Address record that is accurate for the time period of the Access/Loan.  This ensures that the correct address will remain with the access/loan even if the person moves over time.
+- - Attach the Address in the Received from [AccReceivedFromRef_tab] and Credit to [AccCreditToRef_tab] fields in Accessions, or the Institution [TraInstitutionRef] field in Loans.
+
+
+
