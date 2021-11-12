@@ -1,8 +1,4 @@
 # eparties
-## General
-http://intranet.fieldmuseum.org/emu/node/6295 
-If your department/collection has specific Parties standards, please list it here, e.g.:
-Standards related to the IH/HUH party records?
 
 ## Language
 We use the ISO 639 Language List for acceptable values. See also ebibiliography.
