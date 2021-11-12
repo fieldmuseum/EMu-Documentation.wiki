@@ -1,11 +1,11 @@
 # eparties
-## Default: [UPDATED]
+## Default
 Summary String = “[“ + NamPartyType + “] “ + NamFullName  +  “ : “  +  NamOrganization
 
 	e.g.(irn 175266) = [Person] Dr. Caleb D. McMahan : Field Museum of Natural History - Fishes
 
 
-## [NEW] Party Type (NamParType)
+## Party Type (NamParType)
 ### = Address 
 Summary String =  “[“ + NamPartyType + “] “ +  AddPostStreet + “, “ + AddPostCity + “, “ + AddPostState + “, “ + AddPostCountry
 
@@ -35,7 +35,7 @@ Summary String = ColCollaborationName
 
 # esites
 
-## Default: [NEW]
+## Default
 PolContinent + “, “ + PolPD1 +  “ (“ + NEW FIELD Current NameRef.PolPD1 + “), ” + PolPD2  + “, “ + PolPD3 + “, “ + LocIslandGrouping + ”: “ + LocPreciseLocation 
 
 if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
