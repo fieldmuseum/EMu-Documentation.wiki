@@ -23,7 +23,10 @@ ColCollaborationName conventions for Expeditions:
 # How to document a Person’s institutional affiliation history and address changes
 In the Person record’s Associations tab:
 
-- Include dates and job titles.
+- Attach to one or more Organisation and/or address records.
+- Include dates in the start and end fields
+- Include job titles in the role field.
+-- Note that specialities are recorded on the Roles tab.
 - Indicate the current position by setting Preferred = Yes
 - - If someone is affiliated with multiple institutions/organizations, set preferred = "Yes" only for the associated organization that represents their physical address / for shipping.
 - - If you detach the Preferred associated Organisation, the values in the Person’s Address and Organisation fields will not erase. You either have to attach a replacement Preferred Organisation/Address record, or delete the fields manually.
