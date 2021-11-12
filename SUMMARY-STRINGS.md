@@ -29,3 +29,108 @@ Summary String = ColCollaborationName
 
 	e.g. (irn 199889) = RI-30 Team
 
+***
+
+# esites
+
+## Default: [NEW]
+PolContinent + “, “ + PolPD1 +  “ (“ + NEW FIELD Current NameRef.PolPD1 + “), ” + PolPD2  + “, “ + PolPD3 + “, “ + LocIslandGrouping + ”: “ + LocPreciseLocation 
+
+if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
+
++ “ [LL], “
+
+if MapTRSTownship_tab is not NULL 
+
++ “ [TRS], “
+
+If PolPD1 = LocIslandGrouping OR LocIslandName DO NOT display PolPD1
+
+If PolPD1 = United States of America THEN Replace with USA
+
+	e.g.(444953) - North America, USA, Indiana, Lake Co.: Gary, Portage Quadrangle. [LL] [TRS]
+	e.g. (587388) - Africa, Rhodesia (Zimbabwe)
+
+
+## Record Classification (SitRecordClassification) 
+### = Aquatic
+ 	
+“[“+ SitSiteNumber +“] ” + LocOcean_tab + “, “ + PolContinent + “, “ +  PolPD1 + “ (“ + NEW FIELD Current NameRef.PolPD1 + “), “ + LocIslandGrouping + “, “ + LocIslandName + “: “ + LocPreciseLocation 
+
+if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
+
++ “ [LL], “
+
+if MapTRSTownship_tab is not NULL 
+
++ “ [TRS], “
+
+If PolPD1 = LocIslandGrouping OR LocIslandName DO NOT display PolPD1
+
+	e.g.(577528) - [MW96-1] Pacific Ocean, Oceania, Vanuatu, Erromango: Dillon's Bay, 2 km along shore southwest of village
+
+
+### = Cultural
+
+Default summary string (comma = primary separator except for site number which is enclosed by parentheses):
+
+CulCulturalRegion + “, “ + LocSpecialGeographicUnit_tab + “, “ + LocIslandGrouping + “, “ + LocIslandName + “, “ + PolPD1 “ (“ + NEW FIELD Current NameRef.PolPD1 + “), “ + PolPD2 + “, “ + PolPD3 + “, “ + PolPopn + “, “ + LocNearestNamedPlace_tab +  “, [“ + SitSiteName_tab + “ - “ + SitSiteNumber + “]: “ + LocPreciseLocation
+
+if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
+
++ “ [LL], “
+
+if MapTRSTownship_tab is not NULL 
+
++ “ [TRS], “
+
+If PolPD1 = LocIslandGrouping OR LocIslandName DO NOT display PolPD1
+
+
+	e.g. (427850) - Pacific, Micronesia, Marianas Islands, Saipan Island, Laulo I: below rock next to Latte 9, .9' below present ground level
+
+	e.g. (429314) - Pacific, Melanesia, Solomon Islands, San Cristobal Island, Melanesia
+
+
+### = Terrestrial
+	
+“[“+ SitSiteNumber +“] ” + PolContinent + “, “ + PolPD1 + “ (“ + NEW FIELD Current NameRef.PolPD1 + “), “ + PolPD2 + “, “ + PolPD3 + “, “ +  LocIslandGrouping + “, “ + LocIslandName + “, “ +
+
+If metres entered originally:
+If LocElevationASLFromMt = LocElevationASLToMt 
+
+LocElevationASLFromMt 
+
+Else LocElevationASLFromMt + “-” + LocElevationASLToMt + “m: ”
+	
+If feet entered originally:
+	If LocElevationASLFromFt = LocElevationASLToFt 
+
+		LocElevationASLFromFt
+
+Else LocElevationASLFromFt + “-” + LocElevationASLToFt + “ft: ”
+
+ + LocPreciseLocation
+
+if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
+
++ “ [LL], “
+
+if MapTRSTownship_tab is not NULL 
+
++ “ [TRS], “
+
+If PolPD1 = LocIslandGrouping OR LocIslandName DO NOT display PolPD1
+
+ 
+	e.g. (303509) - [BS-2462] North America, Panama, Bocas del Toro, 1490m: Cerro Colorado cloud for., Qda. 3w
+
+	(302421) - [BS-1510] North America, Dominican Republic, La Vega, West Indies: PN. A. Bermudez, Cienaga [LL], 1000m
+
+	(42599) - [Myr-2677] North America, U.S.A., Michigan, Shiawassee: Sawyer Drain, Chipman Road, 4 mi N Owosso [LL], [TRS]
+
+
+
+
+
+
