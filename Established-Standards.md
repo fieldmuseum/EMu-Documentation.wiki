@@ -1,3 +1,26 @@
+# eparties
+## General
+http://intranet.fieldmuseum.org/emu/node/6295 
+If your department/collection has specific Parties standards, please list it here, e.g.:
+Standards related to the IH/HUH party records?
+
+## Language
+We use the ISO 639 Language List for acceptable values. See also ebibiliography.
+https://www.iso.org/iso-639-language-codes.html 
+
+## Personal names
+- http://viaf.org/ links to national name authority files from around the world (including LC) and testing links to others (wikidata, ISNI)
+- http://id.loc.gov/authorities/names.html Library of Congress name authority file
+- https://orcid.org/ -- registration service for unique identifier for researchers (better for contemporary authors of articles rather than books)
+
+
+## Organisational hierarchy
+https://vocab.org/aiiso/
+
+
+
+
+***
 # esites
 ## Standard Country Names
 
