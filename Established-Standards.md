@@ -14,7 +14,7 @@ These are transliterations of the verbatim locality strings that have been clean
 The following recommendations and agreed standards are also a good guide for creating locality strings for new collections.
 
 ### General recommendations:
-1. Abbreviations 
+#### Abbreviations 
 Wherever possible, in order to remove ambiguity, abbreviations should be avoided and full terms used.
 
 Exceptions: Agreed abbreviations
