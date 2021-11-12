@@ -1,4 +1,7 @@
+
 # eparties
+Requests and updates to the sunmary string should be submitted as issues and tagged `eparties`. When approved they should be documented in structural changes.
+
 ## Default
 Summary String = “[“ + NamPartyType + “] “ + NamFullName  +  “ : “  +  NamOrganization
 
@@ -34,6 +37,7 @@ Summary String = ColCollaborationName
 ***
 
 # esites
+Requests and updates to the sunmary string should be submitted as issues and tagged `esites`. When approved they should be documented in structural changes.
 
 ## Default
 PolContinent + “, “ + PolPD1 +  “ (“ + NEW FIELD Current NameRef.PolPD1 + “), ” + PolPD2  + “, “ + PolPD3 + “, “ + LocIslandGrouping + ”: “ + LocPreciseLocation 
