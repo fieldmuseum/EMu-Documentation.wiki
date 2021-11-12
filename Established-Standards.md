@@ -65,7 +65,7 @@ Valid Options:
 * OC: Oceania
 * SA: South America
 
-##Ocean names
+## Ocean names
 Oceans should be entered WITHOUT the word Ocean at the end.
 
 Valid options:
