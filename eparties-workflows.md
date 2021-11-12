@@ -8,7 +8,7 @@
 # How/What/When to Retire (security) records?
 Records whose status is “Retired” (on the Security tab) are intended to be taken out of use or ultimately deleted. (i.e., “Retired” does not indicate that the person represented by the party record is themselves retired or deceased)
 
-# How to handle “et al.”
+# How to handle _et al._
 Only when multiple (more than 2) individuals are unknown should the “et al.” Party record (irn 5645) be attached in collector, author or other party-attachment fields.
 
 # How to enter a Collaboration record?
