@@ -48,7 +48,10 @@ Should not be abbreviated. They should also not be entered into the state or cou
 
 10. Use of the word “The” in a country name
 Unless it helps to disambiguate two country names then we will NOT include “The” in the name (at the beginning or end). So for example the country level record for “The Bahamas” will say “Bahamas”.
-Specific discussions where the rule may be reversed are documented here: https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA  See #51 for discussion
+
+Specific discussions where the rule may be reversed are documented here: https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA  
+
+See [#51](https://github.com/fieldmuseum/EMu-Documentation/issues/51) for discussion
 
 
 
