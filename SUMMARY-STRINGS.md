@@ -38,11 +38,11 @@ PolContinent + “, “ + PolPD1 +  “ (“ + NEW FIELD Current NameRef.PolPD1 
 
 if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
 
-+ “ [LL], “
+THEN + “ [LL], “
 
 if MapTRSTownship_tab is not NULL 
 
-+ “ [TRS], “
+THEN + “ [TRS], “
 
 If PolPD1 = LocIslandGrouping OR LocIslandName DO NOT display PolPD1
 
@@ -59,11 +59,11 @@ If PolPD1 = United States of America THEN Replace with USA
 
 if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
 
-'+ “ [LL], “
+THEN + “ [LL], “
 
 if MapTRSTownship_tab is not NULL 
 
-'+ “ [TRS], “
+THEN + “ [TRS], “
 
 If PolPD1 = LocIslandGrouping OR LocIslandName DO NOT display PolPD1
 
@@ -78,11 +78,11 @@ CulCulturalRegion + “, “ + LocSpecialGeographicUnit_tab + “, “ + LocIsla
 
 if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
 
-+ “ [LL], “
+THEN + “ [LL], “
 
 if MapTRSTownship_tab is not NULL 
 
-+ “ [TRS], “
+THEN + “ [TRS], “
 
 If PolPD1 = LocIslandGrouping OR LocIslandName DO NOT display PolPD1
 
@@ -110,15 +110,15 @@ If feet entered originally:
 
 Else LocElevationASLFromFt + “-” + LocElevationASLToFt + “ft: ”
 
- + LocPreciseLocation
+THEN + LocPreciseLocation
 
 if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
 
-+ “ [LL], “
+THEN + “ [LL], “
 
 if MapTRSTownship_tab is not NULL 
 
-+ “ [TRS], “
+THEN + “ [TRS], “
 
 If PolPD1 = LocIslandGrouping OR LocIslandName DO NOT display PolPD1
 
