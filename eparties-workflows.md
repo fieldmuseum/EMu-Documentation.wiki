@@ -22,6 +22,9 @@ ColCollaborationName conventions for Expeditions:
 # Where to put information about collecting specialites/regions of interest. 
 Specialities/regions/topics or interest for a person or organisation are recorded in the Specialities field on the Roles tab and in a more narrative format on Biography tab.
 
+A persons job title belongs on the Associations tab.
+
+
 # How to document a Person’s institutional affiliation history and address changes
 In the Person record’s Associations tab:
 
