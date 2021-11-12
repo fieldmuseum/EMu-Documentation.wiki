@@ -19,12 +19,12 @@ Summary String = NamOrganization + “ - “ + NamDepartment
 
 	e.g. (irn 199177) = University of Guelph - Biodiversity Institute of Ontario
 
-# [NEW]  Where NamParType = “Cultural Group”
+## [NEW]  Where NamParType = “Cultural Group”
 Summary String = NamOrganization
 
 	e.g., (irn 1827) = Mohegan Indian Tribe of Connecticut
 
-# [NO CHANGE] Where NamParType = “Collaboration” 
+## [NO CHANGE] Where NamParType = “Collaboration” 
 Summary String = ColCollaborationName
 
 	e.g. (irn 199889) = RI-30 Team
