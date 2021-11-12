@@ -21,39 +21,99 @@ Exceptions: Agreed abbreviations
 e.g. cardinal directions and distance units that can be used. Any user may propose a new abbreviation to be added to the list by submitting it to the EMu user group agenda for discussion for power users. 
 https://docs.google.com/spreadsheets/d/1kpxAXh-_Y-54DmfuAOvTmFXckZsH2_VP1jFDLvCIUZw/
 
-2. Fractions and decimals 
+#### Fractions and decimals 
 Be aware that conversion from a written fraction e.g. ¼ to a decimal e.g. 0.5 can have unintended consequences with regard to precision i.e. 0.5 is not the same as 0.500. Any such conversions for the purpose of georeferencing should be noted on the lat/lon tab in the georeferencing remarks field. Note that TRS fractions should not be converted to decimals.
 
-3. Sentence Case and Capitalization 
+#### Sentence Case and Capitalization 
 Wherever possible use proper sentence structure and capitalization i.e. capitalize the first letter, end with a period.
 
-4. Hierarchical site information
+#### Hierarchical site information
 Be mindful of entering data from the most general to the most specific and use a consistent delimiter that is not a comma e.g. “Yellowstone Park; Pines Trail.” not “Pines Trail, Yellowstone Park”. This will assist greatly when data is parsed into its parent/child hierarchy.
 
-5. Parentheses/braces/brackets
+#### Parentheses/braces/brackets
 Square brackets “[]” are reserved for indicating a lack of legibility in the verbatim locality string. They should not be used in the precise locality
 Text contained within “()” in a precise locality should be used to indicate an additional piece of information relevant to the locality. They should not be used for qualifiers which belong in the Collection Event or or alternatives see the Uncertainty Standard.
 
-6. Repeated terms
+#### Repeated terms
 Do NOT repeat the field name in the value unless it is a part of the official place name e.g. county or co. 
 
-7. Verbatim label locality strings: 
+#### Verbatim label locality strings: 
 When digitizing specimens the original locality string as documented on the specimen and should be entered as seen.  
 
-8. Distance measurements
+#### Distance measurements
 Where there is a measurement of distance in the locality string put the distance first e.g. “1 mi. West of Chicago” not  “Chicago, 1mi. west”. 
 
-9. Geographic Ranks 
+#### Geographic Ranks 
 Should not be abbreviated. They should also not be entered into the state or county fields e.g. “Cook” not “Cook Co.”
 
-10. Use of the word “The” in a country name
+#### Use of the word “The” in a country name
 Unless it helps to disambiguate two country names then we will NOT include “The” in the name (at the beginning or end). So for example the country level record for “The Bahamas” will say “Bahamas”.
 
 Specific discussions where the rule may be reversed are documented here: https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA  
 
 See [#51](https://github.com/fieldmuseum/EMu-Documentation/issues/51) for discussion
 
+## Continent names and codes
+https://planetarynames.wr.usgs.gov/Abbreviations
 
+Valid Options:
+* AF: Africa
+* AN: Antarctica
+* AS: Asia
+* EU: Europe
+* NA: North America
+* OC: Oceania
+* SA: South America
+
+##Ocean names
+Oceans should be entered WITHOUT the word Ocean at the end.
+
+Valid options:
+* Pacific
+** North Pacific 
+** South Pacific
+* Atlantic
+** North Atlantic
+** South Atlantic
+* Indian
+* Arctic
+* Southern
+
+## Country codes
+https://www.iso.org/iso-3166-country-codes.html
+
+UN Ocean Data Standards Volume 1: Recommendation to Adopt ISO 3166-1 and 3166-3 Country Codes as the Standard for Identifying Countries in Oceanographic Data Exchange
+
+## City lists
+http://www.unece.org/fileadmin/DAM/cefact/locode/usa.htm
+
+## Uncertainty
+* Continent should never be NULL use “International Waters for places that are in the sea but outside of any national boundary.
+* It is acceptable to have multiple values in Continent/PD2/PD3 or Ocean. Use (lowercase)
+ “and” or “or” as a separator however for continent and ocean values MUST be from one of the valid Continent Names list 
+
+## TRS data
+### Township
+-  Integer[N or S]
+### Range 
+- Integer[E or W]
+### Section 
+- Integer(1-36) 
+### Quarter
+- [SE, SW, NE or NW] + “ “ + “¼”
+- [N, S, E, W] + “ “ + “½” 
+- “Corner” [Southwest corner of section 28 or Northeast corner of NE¼ of Section 6]
+- “Centerline” [East-West centerline of Section 29 or North-South Center line of …]
+### Meridian 
+- Name of Meridian from List of Principal Meridians http://www.pmproject.org/ https://www.blm.gov/sites/blm.gov/files/meridianmap09_1.jpg
+- Fraction values - Use ¼ or ½ NOT a decimal value 
+
+References: Jacksonville State University Dept of Geology Definitions | Wisconsin DNR  | (USGS)
+
+## Georeferencing Best Practices
+Follow these guidelines and best practices where possible:
+
+https://docs.gbif-uat.org/georeferencing-best-practices/1.0/en/
 
 
 
