@@ -19,6 +19,8 @@ When it’s necessary to create an address for a Collaboration (multi people fro
 ColCollaborationName conventions for Expeditions:
 - Field Museum Expeditions will be recorded in historical detail in Events, but will exist as a Collaboration record in Parties where the word “Expedition” will appear in the ColCollaborationName field.  The Parties record will be attached to the corresponding Events record with role Expedition.
 
+# Where to put information about collecting specialites/regions of interest. 
+Specialities/regions/topics or interest for a person or organisation are recorded in the Specialities field on the Roles tab and in a more narrative format on Biography tab.
 
 # How to document a Person’s institutional affiliation history and address changes
 In the Person record’s Associations tab:
@@ -26,7 +28,7 @@ In the Person record’s Associations tab:
 - Attach to one or more Organisation and/or address records.
 - Include dates in the start and end fields
 - Include job titles in the role field.
--- Note that specialities are recorded on the Roles tab.
+-- See also 'Specialities workflow"
 - Indicate the current position by setting Preferred = Yes
 - - If someone is affiliated with multiple institutions/organizations, set preferred = "Yes" only for the associated organization that represents their physical address / for shipping.
 - - If you detach the Preferred associated Organisation, the values in the Person’s Address and Organisation fields will not erase. You either have to attach a replacement Preferred Organisation/Address record, or delete the fields manually.
