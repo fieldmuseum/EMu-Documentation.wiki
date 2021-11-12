@@ -59,11 +59,11 @@ If PolPD1 = United States of America THEN Replace with USA
 
 if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
 
-+ “ [LL], “
+'+ “ [LL], “
 
 if MapTRSTownship_tab is not NULL 
 
-+ “ [TRS], “
+'+ “ [TRS], “
 
 If PolPD1 = LocIslandGrouping OR LocIslandName DO NOT display PolPD1
 
