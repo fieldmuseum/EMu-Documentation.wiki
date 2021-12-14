@@ -20,11 +20,11 @@ Hierarchical; Is a special case of a Parent/Child: Here there is a parent/child 
 
 You can use them in combinations to fully document the place you are describing. There are four:
 * 2 Terrestrial
-** Political
-** Island
+* * Political
+* * Island
 * 2 Aquatic
-** Freshwater
-** Aquatic (Nautical/Maritime)
+* * Freshwater
+* * Aquatic (Nautical/Maritime)
 
 ## Resources -> Tools
 * [Search GeoLocate - County/City](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/esites/search_geolocate_countycity)
