@@ -21,7 +21,15 @@ The Parties module holds information about individuals, groups of individuals, a
 ## Resources -> Tools
 * [Search ORCiD](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/eparties/search_orcid)
 
-# STRUCTUAL CHANGES - Rationale
+# STRUCTUAL CHANGES - Rationale (Most recent first)
+## Reason(s) for Change Request [version 0](https://docs.google.com/document/d/1SVa3fAmbOY28rwy0JQ8SXLHm2tErqTSE)
+Community proposal from Axiell User Special Interest Group to develop a specification for a standard eparties module that encompasses current and future needs.
+
+### Status
+* Version 8
+* Axiell - In Discussion
+* Axiell Clientwide customisation
+
 ## Reason(s) for Change Request [version 3.1](https://drive.google.com/file/d/1JP9RictLKSq1rh3MZDFMQrSXHgETeImx/view?usp=sharing)
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
 
@@ -38,11 +46,5 @@ Standardise the use of the module to make it more efficient and reflect consolid
 * De-couple automatic taxonomic name generation to handle botanical author abbreviations from Brummit and Powell separately.
 
 
-## Reason(s) for Change Request [version 0](https://docs.google.com/document/d/1SVa3fAmbOY28rwy0JQ8SXLHm2tErqTSE)
-Community proposal from Axiell User Special Interest Group to develop a specification for a standard eparties module that encompasses current and future needs.
 
-### Status
-* Version 8
-* Axiell - In Discussion
-* Axiell Clientwide customisation
 
