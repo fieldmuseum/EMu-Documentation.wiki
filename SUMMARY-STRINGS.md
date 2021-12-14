@@ -6,8 +6,8 @@ NarTitle + “: “ + SumSubtitle + DesPurpose + “ - “ + NarDate0(1) + “ [
 
 If EveEventsRef_tab.EveEventNumber NOT=EveEventsRef_tab.EveShortName + “: “ + EveEventsRef_tab.EveShortName + “]”
 
-> e.g.(6377) Plants Biabo Cordillera Azul, Inventory - 2000 [RI-2]
-> e.g. (2294) Exhibit Label - Catalog No. : 125985, Exhibition - 2015 [EX-1921.1: Old China Hall]
+    e.g.(6377) Plants Biabo Cordillera Azul, Inventory - 2000 [RI-2]
+    e.g. (2294) Exhibit Label - Catalog No. : 125985, Exhibition - 2015 [EX-1921.1: Old China Hall]
 
 
 Other(s):
