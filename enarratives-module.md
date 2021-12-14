@@ -31,13 +31,13 @@ A Narrative record WILL BE REQUIRED to have a narrative body.
 
 
 # STRUCTURAL CHANGES - Rationale
-## Reason(s) for Change Request [Phase 1 v2](https://docs.google.com/document/d/11K94jTVGHVBXdy4Bhp6-P1caJHk5-xhdehMRnwoImoY); [Phase 2](https://docs.google.com/document/d/1HlM4JkRW-AC0Xd_yYSiqsYIA6QUylT_9hvk1aLzgils)
+## Reason(s) for Change Request [Consolidated phase 1 & 2](https://docs.google.com/document/d/1cOyPkXBSS01NdjX9eRbAUARUWG9D7XLaXUSbAKqTayg)
 
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
 
 ### Status
 * Version 5.1
-* Funded - No
+* Funded - TBD
 * FMNH specific customisation
 
 
