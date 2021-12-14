@@ -30,7 +30,6 @@ Standardise the use of the module to make it more efficient and reflect consolid
 * Funded - In Live
 * FMNH specific customisation
 
-
 ## Details
 * To allow for the recording of changes of address, institution, department or role without having to maintain multiple records for the same person
 * To update contact information to allow more flexibility for electronic identifiers and multiple emails.
@@ -38,4 +37,12 @@ Standardise the use of the module to make it more efficient and reflect consolid
 * Ability to record deceased without knowing date of death.
 * De-couple automatic taxonomic name generation to handle botanical author abbreviations from Brummit and Powell separately.
 
+
+## Reason(s) for Change Request [version 0](https://docs.google.com/document/d/1SVa3fAmbOY28rwy0JQ8SXLHm2tErqTSE)
+Community proposal from Axiell User Special Interest Group to develop a specification for a standard eparties module that encompasses current and future needs.
+
+### Status
+* Version 8
+* Axiell - In Discussion
+* Axiell Clientwide customisation
 
