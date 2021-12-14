@@ -10,12 +10,14 @@ If EveEventsRef_tab.EveEventNumber NOT=EveEventsRef_tab.EveShortName
 
 + “]”
 
-e.g.(6377) Plants Biabo Cordillera Azul, Inventory - 2000 [RI-2]
-e.g. (2294) Exhibit Label - Catalog No. : 125985, Exhibition - 2015 [EX-1921.1: Old China Hall]
+	e.g.(6377) Plants Biabo Cordillera Azul, Inventory - 2000 [RI-2]
+	e.g. (2294) Exhibit Label - Catalog No. : 125985, Exhibition - 2015 [EX-1921.1: Old China Hall]
+
 Other(s):
 
 ## Other(s): None
 
+***
 
 # eparties
 Requests and updates to the summary string should be submitted as issues and tagged `eparties`. When approved they should be documented in structural changes.
