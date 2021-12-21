@@ -17,7 +17,7 @@
 [Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.3xzzygsb73y4)
 
 ## Collaboration records
-[Googledoc worflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.f80pjdh39b10)
+[Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.f80pjdh39b10)
 
 ## Cultural Group records
 When/Why to Use a Cultural Group Record Record
@@ -49,13 +49,17 @@ Only when multiple (more than 2) individuals are unknown should the “et al.”
 
 ***
 
-# How to enter a Collaboration record?
+# How to enter a Collaboration/Consortium/Group record?
 Attach individuals to “ColCollaboratorsRef_tab” - this makes the record searchable by individuals. Do not use “ColCollaborationName” as a shortcut for this.
 
 When it’s necessary to create an address for a Collaboration (multi people from the same Organization or Company) attach an Address type record with all of the information for all of the associated parties and mark as Preferred, as you would for a Party type record.
 
 ColCollaborationName conventions for Expeditions:
 - Field Museum Expeditions will be recorded in historical detail in Events, but will exist as a Collaboration record in Parties where the word “Expedition” will appear in the ColCollaborationName field.  The Parties record will be attached to the corresponding Events record with role Expedition.
+
+
+
+See also [Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.f80pjdh39b10)
 
 ***
 
