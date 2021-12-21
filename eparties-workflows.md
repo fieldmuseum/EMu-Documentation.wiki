@@ -44,11 +44,6 @@ Records whose status is “Retired” (on the Security tab) are intended to be t
 
 ***
 
-# How to handle _et al._
-Only when multiple (more than 2) individuals are unknown should the “et al.” Party record (irn 5645) be attached in collector, author or other party-attachment fields.
-
-***
-
 # How to enter a Collaboration/Consortium/Group record?
 Attach individuals to “ColCollaboratorsRef_tab” - this makes the record searchable by individuals. Do not use “ColCollaborationName” as a shortcut for this.
 
