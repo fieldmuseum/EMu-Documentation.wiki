@@ -11,7 +11,9 @@ For example:
 
 For people with only a single name e.g. Cher
 1) Create a Person record with only NamFirst 
-2) Set ‘Automatic’ fields to ‘No’ see also eparties Topic 26: How to handle Person records with only 1 legal name? #85
+2) Set ‘Automatic’ fields to ‘No’ see also eparties Topic 26: How to handle Person records with only 1 legal name? 
+
+[For discussion See Issue 85](https://github.com/fieldmuseum/EMu-Documentation/issues/85)
 
 ## Language
 We use the ISO 639 Language List for acceptable values. See also ebibiliography.
