@@ -7,12 +7,11 @@ For example:
 * role
 * position
 * description
-
-- Create an FMNH Master ‘Person’ record with NamBriefName = [what’s on the label]
+1) Create an FMNH Master ‘Person’ record with NamBriefName = [what’s on the label]
 
 For people with only a single name e.g. Cher
-- Create a Person record with only NamFirst 
-- Set ‘Automatic’ fields to ‘No’ see also eparties Topic 26: How to handle Person records with only 1 legal name? #85
+1) Create a Person record with only NamFirst 
+2) Set ‘Automatic’ fields to ‘No’ see also eparties Topic 26: How to handle Person records with only 1 legal name? #85
 
 ## Language
 We use the ISO 639 Language List for acceptable values. See also ebibiliography.
