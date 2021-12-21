@@ -1,6 +1,4 @@
 # Workflows by Record Type
-## Useful Master Records
-[Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.v4hdf7j0bwcw)
 
 ## How to make a new Party record
 [Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.q9uojfap8km6)
