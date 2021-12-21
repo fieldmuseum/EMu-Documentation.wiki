@@ -1,9 +1,14 @@
 # eparties
 
+## How to handle "et al"
+
+Only when multiple (more than 2) individuals are unknown should the “et al.” Party record (irn 5645) be attached in collector, author or other party-attachment fields.
+
+
+
 ## Names with articles (e.g., “Thaís de Agostini”)
 
 Make sure the article is in the Last Name field (e.g., irn 205778)
-
 
 
 ## Recording people when no name is given (non-name records)
