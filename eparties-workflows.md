@@ -1,7 +1,14 @@
-# Workflows by Record Type
+#Useful Master Records
+[Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.v4hdf7j0bwcw)
 
-## How to make a new Party record
+***
+
+# How to make a new Party record
 [Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.q9uojfap8km6)
+
+***
+
+# Workflows by Record Type
 
 ## Person records
 [Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.hgkbn3yol3m4)
@@ -21,6 +28,7 @@ When/Why to Use a Cultural Group Record Record
 ## Address records
 [Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.skzpu8vn10yt)
 
+***
 
 # What are recommended/required fields for a Party record?
 ## Mandatory
@@ -29,11 +37,17 @@ When/Why to Use a Cultural Group Record Record
 - Depends on the Party type (NamPartyType value)
 - See Example records in Structural Changes
 
+***
+
 # How/What/When to Retire (security) records?
 Records whose status is “Retired” (on the Security tab) are intended to be taken out of use or ultimately deleted. (i.e., “Retired” does not indicate that the person represented by the party record is themselves retired or deceased)
 
+***
+
 # How to handle _et al._
 Only when multiple (more than 2) individuals are unknown should the “et al.” Party record (irn 5645) be attached in collector, author or other party-attachment fields.
+
+***
 
 # How to enter a Collaboration record?
 Attach individuals to “ColCollaboratorsRef_tab” - this makes the record searchable by individuals. Do not use “ColCollaborationName” as a shortcut for this.
@@ -43,11 +57,14 @@ When it’s necessary to create an address for a Collaboration (multi people fro
 ColCollaborationName conventions for Expeditions:
 - Field Museum Expeditions will be recorded in historical detail in Events, but will exist as a Collaboration record in Parties where the word “Expedition” will appear in the ColCollaborationName field.  The Parties record will be attached to the corresponding Events record with role Expedition.
 
+***
+
 # Where to put information about collecting specialites/regions of interest. 
 Specialities/regions/topics or interest for a person or organisation are recorded in the Specialities field on the Roles tab and in a more narrative format on Biography tab.
 
 A persons job title belongs on the Associations tab.
 
+***
 
 # How to document a Person’s institutional affiliation history and address changes
 In the Person record’s Associations tab:
