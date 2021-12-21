@@ -1,5 +1,11 @@
 # eparties
 
+## Names with articles (e.g., “Thaís de Agostini”)
+
+Make sure the article is in the Last Name field (e.g., irn 205778)
+
+
+
 ## Recording people when no name is given (non-name records)
 
 For example:
