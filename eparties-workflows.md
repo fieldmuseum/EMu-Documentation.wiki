@@ -1,3 +1,29 @@
+#Workflows by Record Type
+## Useful Master Records
+[Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.v4hdf7j0bwcw)
+
+## How to make a new Party record
+[Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.q9uojfap8km6)
+
+## Person records
+[Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.hgkbn3yol3m4)
+
+## Organisation records
+[Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.3xzzygsb73y4)
+
+## Collaboration records
+[Googledoc worflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.f80pjdh39b10)
+
+## Cultural Group records
+When/Why to Use a Cultural Group Record Record
+- To set up Repatriation-related events
+- To use the Collaboration tab to document coalitions of tribes/nations
+[Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.89ltb9778ujg)
+
+## Address records
+[Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.skzpu8vn10yt)
+
+
 # What are recommended/required fields for a Party record?
 ## Mandatory
 - **NamSource**
