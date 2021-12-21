@@ -23,6 +23,7 @@
 When/Why to Use a Cultural Group Record Record
 - To set up Repatriation-related events
 - To use the Collaboration tab to document coalitions of tribes/nations
+
 [Googledoc workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.89ltb9778ujg)
 
 ## Address records
