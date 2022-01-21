@@ -66,8 +66,6 @@ If ColDateVisited NOT= ColDateVisitedFrom
 
 	e.g.(2900121) - Sagástegui Alva [14929]; 28 Jul 1993 - South America, Peru, Cajamarca
 
-
-
 ***
 
 # STRUCTURAL CHANGES: Rationale
