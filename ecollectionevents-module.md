@@ -62,7 +62,7 @@ Requests and updates to the summary string should be submitted as issues and tag
 ColParticipant_tab.NamLast(ALL) where ColParticipantRole_tab(ALL) = “Principal Collector” +“ [“ + ColCollectionEventCode + “]; ” + ColDateVisitedFrom 
 If ColDateVisited NOT= ColDateVisitedFrom
 + ” - “ + ColDateVisitedTo 
-+ “ - “ + ColSite.SummaryData + “ “ + NEW FIELD: Site Qualifier
++ “ - “ + ColSite.SummaryData + “ “ + ColSiteQualifier
 
 	e.g.(2900121) - Sagástegui Alva [14929]; 28 Jul 1993 - South America, Peru, Cajamarca
 
