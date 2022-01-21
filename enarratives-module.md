@@ -9,10 +9,14 @@ A narrative is a story that informs the viewer about the associated attached rec
 
 A Narrative record WILL BE REQUIRED to have a narrative body.
 
+***
+
 ## Tab Switching:
 * Column Name: DesPurpose
 * Lookup List: Purpose
 * Tab switching: Yes
+
+***
 
 ## Record Types: 
 * **Archive** - DEPRECATED
