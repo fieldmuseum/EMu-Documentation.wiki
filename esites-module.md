@@ -40,7 +40,7 @@ You can use them in combinations to fully document the place you are describing.
 
 ***
 ## Summary String(s)
-Requests and updates to the sunmary string should be submitted as issues and tagged `esites`. When approved they should be documented in structural changes.
+Requests and updates to the summary string should be submitted as issues and tagged `esites`. When approved they should be documented in structural changes.
 
 ### Default
 PolContinent + “, “ + PolPD1 +  “ (“ + NEW FIELD Current NameRef.PolPD1 + “), ” + PolPD2  + “, “ + PolPD3 + “, “ + LocIslandGrouping + ”: “ + LocPreciseLocation 
