@@ -51,7 +51,7 @@ There are no attachments to records of the same module.
 Requests and updates to the summary string should be submitted as issues and tagged `esites`. When approved they should be documented in structural changes.
 
 ### Default
-“[“ + ColCollectionEventCode + “] ” + ColSite.SummaryData + “ “ + NEW FIELD: Site Qualifier + ColParticipant_tab.NamLast(ALL) where ColParticipantRole_tab(ALL) = “Collector” + “; ” + ColDateVisitedFrom 
+“[“ + ColCollectionEventCode + “] ” + ColSite.SummaryData + “ “ + ColSiteQualifier + ColParticipant_tab.NamLast(ALL) where ColParticipantRole_tab(ALL) = “Collector” + “; ” + ColDateVisitedFrom 
 
 	e.g.(1688334) - [DSB 4087] Asia, Philippines, Luzon, Camarines Norte Prov: Labo Municipality, Barangay Tulay na Lupa, 0.25 km N, 0.25 km W East peak Mt Labo. 1413m [LL]; Balete; 10 May 2006
 
