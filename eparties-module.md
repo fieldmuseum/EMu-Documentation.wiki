@@ -1,10 +1,14 @@
 # What does an eparties record represent? 
 The Parties module holds information about individuals, groups of individuals, and organizations.
 
+***
+
 ## Tab Switching:
 * Column Name: NamPartyType
 * Lookup List: Party Type
 * Tab switching: Yes
+
+***
 
 ## Record Types: 
 * **Address**- physical or postal address. These can be used on the Associations Tab to further document person records with no organizational affiliation (e.g. donors) or collaborations (e.g. movements).
@@ -15,11 +19,54 @@ The Parties module holds information about individuals, groups of individuals, a
 * **Organization** - company or organization
 * **Person**- a single individual
 
+***
+
 ## Record Structure: 
 **Network or Flat**:  Parties records can have a network structure for associations (e.g., “Person” records associated with an “Organization” or “Collaboration”)
 
+***
+
 ## Resources -> Tools
 * [Search ORCiD](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/eparties/search_orcid)
+
+*** 
+
+## eparties
+Requests and updates to the summary string should be submitted as issues and tagged `eparties`. When approved they should be documented in structural changes.
+
+### Default
+Summary String = “[“ + NamPartyType + “] “ + NamFullName  +  “ : “  +  NamOrganization
+
+	e.g.(irn 175266) = [Person] Dr. Caleb D. McMahan : Field Museum of Natural History - Fishes
+
+
+### Party Type (NamParType)
+#### = Address 
+Summary String =  “[“ + NamPartyType + “] “ +  AddPostStreet + “, “ + AddPostCity + “, “ + AddPostState + “, “ + AddPostCountry
+
+	e.g. (irn 204848) = [Address] P.O. Box 281, North Newton, KS, U.S.A
+
+#### = Person
+Summary String = NamFullName  +  “ : “  +  NamOrganization + “ - “ + NamDepartment
+
+	e.g. (irn 7124) = Ms Sharon D. Grant : Field Museum of Natural History - Technology
+
+#### = Organization
+Summary String = NamOrganization + “ - “ + NamDepartment
+
+	e.g. (irn 199177) = University of Guelph - Biodiversity Institute of Ontario
+
+###3 = Cultural Group
+Summary String = NamOrganization
+
+	e.g., (irn 1827) = Mohegan Indian Tribe of Connecticut
+
+#### = Collaboration
+Summary String = ColCollaborationName
+
+	e.g. (irn 199889) = RI-30 Team
+
+***
 
 # STRUCTUAL CHANGES - Rationale (Most recent first)
 ## Reason(s) for Change Request [version 0](https://docs.google.com/document/d/1SVa3fAmbOY28rwy0JQ8SXLHm2tErqTSE)
