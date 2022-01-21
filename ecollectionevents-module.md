@@ -71,7 +71,7 @@ If ColDateVisited NOT= ColDateVisitedFrom
 ***
 
 # STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request [[version 2](https://drive.google.com/file/d/1maErNTZXzSOOG-GoT0Q73l-0DD0fNWHa/view?usp=sharing)]
+## Reason(s) for Change Request [[version X]()]
 ### Status
 * Version 5.1
 * Funded - []
