@@ -31,7 +31,7 @@ The Parties module holds information about individuals, groups of individuals, a
 
 *** 
 
-## eparties
+## Summary String(s)
 Requests and updates to the summary string should be submitted as issues and tagged `eparties`. When approved they should be documented in structural changes.
 
 ### Default
