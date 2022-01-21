@@ -25,9 +25,32 @@ A Narrative record WILL BE REQUIRED to have a narrative body.
 * **Transcription** -- Text that is on a physical item eg book plates, illustrations, exhibition graphics. If necessary qualify this with the Sub-type field.
 * **Web Narrative** -- Content created for inclusion in a Field Museum science website.
 
+***
+
 ## Record Structure: 
 * **Parent/Child**; There are fields that allow you to make parent/child attachment but NO data is derived from them into the record itself.
 * **Network**; There are attachments to records of the same type but no hierarchy exists ie they are lateral attachments.
+
+***
+
+## Summary String(s)
+Requests and updates to the summary string should be submitted as issues and tagged `enarratives`. When approved they should be documented in structural changes.
+### Default
+
+NarTitle + “: “ + SumSubtitle + DesPurpose + “ - “ + NarDate0(1) + “ [“ + EveEventsRef_tab(1).EveEventNumber 
+
+If EveEventsRef_tab.EveEventNumber NOT=EveEventsRef_tab.EveShortName + “: “ + EveEventsRef_tab.EveShortName + “]”
+
+    e.g.(6377) Plants Biabo Cordillera Azul, Inventory - 2000 [RI-2]
+    e.g. (2294) Exhibit Label - Catalog No. : 125985, Exhibition - 2015 [EX-1921.1: Old China Hall]
+
+
+Other(s):
+
+### Other(s): None
+
+***
+
 
 
 # STRUCTURAL CHANGES - Rationale
