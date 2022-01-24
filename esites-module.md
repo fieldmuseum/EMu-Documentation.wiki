@@ -43,7 +43,7 @@ You can use them in combinations to fully document the place you are describing.
 Requests and updates to the summary string should be submitted as issues and tagged `esites`. When approved they should be documented in structural changes.
 
 ### Default
-PolContinent + “, “ + PolPD1 +  “ (“ + NEW FIELD Current NameRef.PolPD1 + “), ” + PolPD2  + “, “ + PolPD3 + “, “ + LocIslandGrouping + ”: “ + LocPreciseLocation 
+PolContinent + “, “ + PolPD1 +  “ (“ + ClaCurrentNameRef.PolPD1 + “), ” + PolPD2  + “, “ + PolPD3 + “, “ + LocIslandGrouping + ”: “ + LocPreciseLocation 
 
 if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
 
@@ -64,7 +64,7 @@ If PolPD1 = United States of America THEN Replace with USA
 ### Record Classification (SitRecordClassification) 
 #### = Aquatic
  	
-“[“+ SitSiteNumber +“] ” + LocOcean_tab + “, “ + PolContinent + “, “ +  PolPD1 + “ (“ + NEW FIELD Current NameRef.PolPD1 + “), “ + LocIslandGrouping + “, “ + LocIslandName + “: “ + LocPreciseLocation 
+“[“+ SitSiteNumber +“] ” + LocOcean_tab + “, “ + PolContinent + “, “ +  PolPD1 + “ (“ + ClaCurrentNameRef.PolPD1 + “), “ + LocIslandGrouping + “, “ + LocIslandName + “: “ + LocPreciseLocation 
 
 if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
 
@@ -83,7 +83,7 @@ If PolPD1 = LocIslandGrouping OR LocIslandName DO NOT display PolPD1
 
 Default summary string (comma = primary separator except for site number which is enclosed by parentheses):
 
-CulCulturalRegion + “, “ + LocSpecialGeographicUnit_tab + “, “ + LocIslandGrouping + “, “ + LocIslandName + “, “ + PolPD1 “ (“ + NEW FIELD Current NameRef.PolPD1 + “), “ + PolPD2 + “, “ + PolPD3 + “, “ + PolPopn + “, “ + LocNearestNamedPlace_tab +  “, [“ + SitSiteName_tab + “ - “ + SitSiteNumber + “]: “ + LocPreciseLocation
+CulCulturalRegion + “, “ + LocSpecialGeographicUnit_tab + “, “ + LocIslandGrouping + “, “ + LocIslandName + “, “ + PolPD1 “ (“ + ClaCurrentNameRef.PolPD1 + “), “ + PolPD2 + “, “ + PolPD3 + “, “ + PolPopn + “, “ + LocNearestNamedPlace_tab +  “, [“ + SitSiteName_tab + “ - “ + SitSiteNumber + “]: “ + LocPreciseLocation
 
 if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL 
 
