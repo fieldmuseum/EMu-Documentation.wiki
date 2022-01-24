@@ -67,9 +67,9 @@ If PolPD1 = United States of America THEN Replace with USA
 “[“+ SitSiteNumber +“] ” + ClaWaterbodyOcean + “, “ + ClaWaterbodyWB1 + “, “ + ClaWaterbodyWB2 + “, “ + ClaWaterbodyWB3 + “, “ + AquRiverBasin + “, “ + ClaFreshwaterRiver + “, “ + PolContinent + “, “ + PolPD1 + “ (“ + NEW FIELD Current NameRef.PolPD1 + “), “ + LocIslandGrouping + “, “ + LocIslandSubgroup + “, “ + LocIslandName + “: “ + LocPreciseLocation
 
 if LatCentroidLatitude0 OR LatCentroidLongitude0 is not NULL
-+ “ [LL], “
+THEN + “ [LL], “
 if MapTRSTownship_tab is not NULL
-+ “ [TRS], “
+THEN + “ [TRS], “
 
 If PolPD1 = LocIslandGrouping OR LocIslandName DO NOT display PolPD1
 
