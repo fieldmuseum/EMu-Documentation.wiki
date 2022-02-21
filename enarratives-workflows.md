@@ -7,16 +7,16 @@
 ***
 
 # How to Paste formatted text in the Narratives Field (2 tabs.)
-**Used By:**All
-**In Use?:**Yes
+**Used By:** All
+**In Use?:** Yes
 
 [Googledoc workflow](https://docs.google.com/document/d/1sHIeLmZ0QwU9zHw-2wh1Afy6B96kDheRtEsLnDgnIQg/edit#heading=h.w00fzj6g13hr)
 
 ***
 
 # Exhibition Label Transcriptions
-**Used By:**Anthropology
-**In Use?:**Has current and desired workflows
+**Used By:** Anthropology
+**In Use?:** Has current and desired workflows
 
 [Googledoc workflow](https://docs.google.com/document/d/1dAlc3cuTjXVFKn9S06vmq86mDcuaURxyzV763ZAnch8)
 
