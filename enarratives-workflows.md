@@ -23,6 +23,14 @@
 [GitHub link](https://github.com/fieldmuseum/Philippines)
 
 
+# Plant ID Tools
+**Used By:** Action-RRCUser, ActionUser
+**In Use?:** Yes
+
+[Googledoc workflow](https://docs.google.com/document/d/1knf192RIFNru9VGZCKRbBZKlnEZLh0XauFQBnnfb9-o) 
+
+[GitHub link](https://github.com/fieldmuseum/Plant-ID-Tools)
+
 
 
 
