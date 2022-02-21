@@ -6,8 +6,12 @@ A narrative is a story that informs the viewer about the associated attached rec
 * Transect/Plot experimental design and statistics
 * Archived social/public media
 * A place to hang on to data where your focal piece of information is textual, e.g. a story.
+* A Narrative record WILL BE REQUIRED to have a narrative body.
 
-A Narrative record WILL BE REQUIRED to have a narrative body.
+## Mandatory Fields
+* NarTitle
+* NarNarrative
+* DesPurpose (Record Type)
 
 ***
 
