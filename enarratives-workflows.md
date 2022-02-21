@@ -14,16 +14,13 @@
 
 ***
 
-#Exhibition Label Transcriptions
+# Exhibition Label Transcriptions
 **Used By:**Anthropology
 **In Use?:**Has current and desired workflows
 
 [Googledoc workflow](https://docs.google.com/document/d/1dAlc3cuTjXVFKn9S06vmq86mDcuaURxyzV763ZAnch8)
 
-
-
-
-
+***
 
 # Philippines Collections Website
 **Used By:** Anthropology-AnthroMgr, Mammals-MammalsMgr
