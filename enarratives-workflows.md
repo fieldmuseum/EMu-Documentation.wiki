@@ -14,6 +14,14 @@
 
 ***
 
+# Philippines Collections Website
+**Used By: Anthropology (AnthroMgr), Mammals, (MammalsMgr)
+**In Use?: Yes
+
+[Googledoc workflow](https://docs.google.com/document/d/1llRIYZlHXk6XAOYEwFR-lCea7af1TKdQ2FXo9bctblE) 
+[GitHub link](https://github.com/fieldmuseum/Philippines)
+
+
 
 
 
