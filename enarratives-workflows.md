@@ -2,7 +2,7 @@
 **Used By:** Action
 **In Use?:** Yes
 ## Documentation
-**[Classification Type ](https://github.com/fieldmuseum/EMu-Documentation/blob/master/lookuplists/enarratives/Classification%20Level) luts currently used to hold counts for this project
+[Classification Type](https://github.com/fieldmuseum/EMu-Documentation/blob/master/lookuplists/enarratives/Classification%20Level) luts currently used to hold counts for this project
 
 [Googledoc workflow](https://docs.google.com/document/d/1J29pYAzsm7TkdRpIZV7uLLMzCOBJ4AfD_YJsT2d58uI/)
 
