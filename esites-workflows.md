@@ -38,7 +38,7 @@ Preferred = No
 
 because it is an id unique only to the Field Museum not any canonical reference source.
 
-# How to document no site information?:
+# How to document no site information:
 **Used By:** ALL
 **In Use?:** Yes
 
