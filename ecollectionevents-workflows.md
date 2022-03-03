@@ -1,4 +1,4 @@
-# How to record Vertical Stratification for Terrestrial events
+# How to Record Vertical Stratification for Terrestrial Events
 **Used By**: All
 **In Use?**: Yes
 
