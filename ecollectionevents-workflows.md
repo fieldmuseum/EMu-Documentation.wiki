@@ -1,3 +1,11 @@
+# How to document collecting permits
+**Used By**: All
+**In Use?**: Yes
+
+* [Goolgedoc Workflow: How to document Collecting Permits in EMu](https://docs.google.com/document/d/1RW58Q-HFJI9j888lA3xF7ddZKeSOHI1PqziKVEA2OII)
+
+*** 
+
 # How to Document Geologic Core Samples:
 **Used By**: Geology/All
 **In Use?**: Yes
