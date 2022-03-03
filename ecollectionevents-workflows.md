@@ -1,3 +1,22 @@
+# How to Document Geologic Core Samples:
+**Used By**: Geology/All
+**In Use?**: Yes
+
+Where depth should be recorded, follow convention that Site itself is either terrestrial or aquatic. (e.g., if core was collected from sea floor, via boat or submarine, Site = Aquatic). On the corresponding Collection Event, the collection type = Excavation, and fill in the Terrestrial and/or Excavation tab
+
+See esites Topic 10: https://github.com/fieldmuseum/EMu-Documentation/issues/10 
+
+***
+
+# Sightings and Observations
+**Used By:** Action/All
+**In Use?:** Yes
+## Documentation
+* [Goolgedoc Workflow: How to Catalog a Sighting “Observation” in EMu](https://docs.google.com/document/d/1vhZKr5xJNUGxyClhQD9Cgg8JZfVCMM0Kpr02zeDgXgA)
+* [Googledoc: Sightings Notes Jan 2016](https://docs.google.com/document/d/1I858-F-ssKqE5tgLdTwr1oaoJFQOq9ZDJCLWGSFpm-o)
+
+***
+
 # Darwin Core - Sampling Event Data
 **Used By:** All
 **In Use?:** Yes
