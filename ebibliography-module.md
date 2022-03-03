@@ -39,20 +39,9 @@ Based on user feedback and conversations with librarian colleagues, we are propo
 
 ### Status
 * Version tbd
-* Funded : Pending Axiell Review
+* Funded : In development by Axiell
 * Joint FMNH NMNH customisation
 
-
 ***
-
-# Lookup Lists
-## Publication Type
-* **Column Names Affected**: 
-* **Lookup Level**: 1
-* **Security**:  “Locked + Admin” 
-* **Usage**: 
-* **Values**: 
-
-> _Level 1_: `Article` `Book` `Chapter` `Citation` `Journal` `Manuscript` `Map` `Web Page`
 
 
