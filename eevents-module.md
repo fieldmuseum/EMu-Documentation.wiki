@@ -35,6 +35,7 @@ If an Event record represents a Travelling Exhibit, each venue the exhibit trave
 > Exhibit - Travelling
 * Exhibition created by the Field Museum which will be re-used at one or more other venues e.g. Mammoths and Mastadons.
 > Expedition/Field Trip
+* Field-organized research trip or project, e.g. Rapid Inventories. See http://intranet.fieldmuseum.org/sites/default/files/ExpeditionDAMu.pdf for information about when and how to record Expeditions in EMu between the Events and Parties modules.
 > GIS Project
 * An archivable Field Museum project which produces spatial data products such as shapefiles. This may be a sub-event of a Research Project event.
 > Incident Report Non-Personnel 
