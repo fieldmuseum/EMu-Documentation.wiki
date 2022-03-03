@@ -1,3 +1,16 @@
+# all modules
+## How to interpret qualifier field values in EMu
+
+There are a number of places in EMu (e.g. collection events and taxonomy that make use of qualifiers. It is good practice NOT to put these into the module that houses the canonical data, rather they belong in module that is describing the object. So for example if you need to say that you are not sure that a specimen was collected in a particular location, rather than create a site record with a question mark in it, you should attach to the real site record and put the qualifier into the collection event module. 
+
+It is also not recommended to use special characters like "?" as they make it hard to search. Instead, for consistency the FMNH EMu users have agreed to use these general terms in the following way.
+
+- **Uncertain**: It could be possible or probable but  not sure replaces the use of the question mark [?]. A question mark will show in the summary if this value is used. 
+- **Possible**: I know it is similar to value "x" but it might not be "x".  
+- **Probable**: I'm pretty sure it’s value is "x";  
+- **Confirmed**: For specific attributions, you know it's value is "x" by scientific analysis. For general attributions (e.g wood, ceramic, etc.), you know it’s value “x” by expert or someone knowledgeable. 
+- **NULL**: Most will not have a qualifier value for this field
+
 # eparties
 
 ## How to handle "et al"
