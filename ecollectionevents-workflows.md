@@ -1,4 +1,4 @@
-# How to document collecting permits
+# How to Document Collecting Permits
 **Used By**: All
 **In Use?**: Yes
 
