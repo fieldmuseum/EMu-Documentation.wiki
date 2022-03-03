@@ -70,6 +70,15 @@ If an Event record represents a Travelling Exhibit, each venue the exhibit trave
 ## Record Structure: 
 Parent/Child; linking to an event in the EveMasterEvent (Master Event) field will place an event above the current one. All events with the same Master Event will show in the EveSubEvents_tab (Sub Event) field.
 
+## Mandatory Fields
+* EveEventNumber
+* EveEventTitle
+* EveTypeOfEvent 
+* EveEventDescription 
+* DatCommencementDate
+
+***
+
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request [[version 3](https://drive.google.com/file/d/1zndaWjzhFgrSbmGVeJChjxqO-zo-bo8r/view?usp=sharing)]
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
