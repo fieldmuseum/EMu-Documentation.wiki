@@ -1,3 +1,13 @@
+# How to record Vertical Stratification for Terrestrial events
+**Used By**: All
+**In Use?**: Yes
+
+Use the Additional Terrestrial Details multivalued fields to record meters above ground for terrestrial Collection Events. 
+* Measurement belongs in the HabTerrestrialDescription_tab field 
+* “meters above ground” belongs in HabTerrestrialKind_tab field
+
+***
+
 # How to Document Collecting Permits
 **Used By**: All
 **In Use?**: Yes
