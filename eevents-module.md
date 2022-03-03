@@ -13,7 +13,7 @@ If an Event record represents a Travelling Exhibit, each venue the exhibit trave
 
 ## Record Types: 
 > Animation
-*
+* Production of an animated digital entity.
 > Community Science 
 * A public engagement project or event whose purpose is specifically to generate data e.g. A zooniverse project. Formerly “Citizen Science”
 > Collections
@@ -25,7 +25,7 @@ If an Event record represents a Travelling Exhibit, each venue the exhibit trave
 > EAF 
 * Use this to document records created by the elemental analysis facility.
 > Education
-*
+* Event held by or primarily featuring Field Museum Education/Learning department.
 >Exhibit
 * Non Field Museum exhibition where FM specimens are shown/displayed. Generally short-term e.g. ESCONI.
 > Exhibit - Permanent
