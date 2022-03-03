@@ -2,7 +2,7 @@
 **Used By**: All
 **In Use?**: Yes
 
-* [Goolgedoc Workflow: How to document Collecting Permits in EMu](https://docs.google.com/document/d/1RW58Q-HFJI9j888lA3xF7ddZKeSOHI1PqziKVEA2OII)
+* Googledoc Workflow: [How to document Collecting Permits in EMu](https://docs.google.com/document/d/1RW58Q-HFJI9j888lA3xF7ddZKeSOHI1PqziKVEA2OII)
 
 *** 
 
@@ -20,7 +20,7 @@ See esites Topic 10: https://github.com/fieldmuseum/EMu-Documentation/issues/10
 **Used By:** Action/All
 **In Use?:** Yes
 ## Documentation
-* [Goolgedoc Workflow: How to Catalog a Sighting “Observation” in EMu](https://docs.google.com/document/d/1vhZKr5xJNUGxyClhQD9Cgg8JZfVCMM0Kpr02zeDgXgA)
+* [Googledoc Workflow: How to Catalog a Sighting “Observation” in EMu](https://docs.google.com/document/d/1vhZKr5xJNUGxyClhQD9Cgg8JZfVCMM0Kpr02zeDgXgA)
 * [Googledoc: Sightings Notes Jan 2016](https://docs.google.com/document/d/1I858-F-ssKqE5tgLdTwr1oaoJFQOq9ZDJCLWGSFpm-o)
 
 ***
