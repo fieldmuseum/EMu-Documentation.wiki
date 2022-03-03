@@ -11,6 +11,8 @@ It is also not recommended to use special characters like "?" as they make it ha
 - **Confirmed**: For specific attributions, you know it's value is "x" by scientific analysis. For general attributions (e.g wood, ceramic, etc.), you know it’s value “x” by expert or someone knowledgeable. 
 - **NULL**: Most will not have a qualifier value for this field
 
+You can find fields that use this lookup list in the [Qualifiers](https://github.com/fieldmuseum/EMu-Documentation/blob/master/lookuplists/shared/Qualifiers) file .
+
 # eparties
 
 ## How to handle "et al"
