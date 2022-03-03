@@ -27,6 +27,8 @@ You must indicate if a latitude and longitude pair is the centroid of polygon us
 * Include an error radius and units, that incompasses the entire area of the polygon.
 * Include the term "Centroid" in the Determination Method field and also the term "Country" if the Political Rank of the record = Country
 
+*** 
+
 # Location Record Identifiers
 **Used By:** ALL
 **In Use?:** Yes
@@ -38,6 +40,8 @@ Preferred = No
 
 because it is an id unique only to the Field Museum not any canonical reference source.
 
+*** 
+
 # How to document no site information:
 **Used By:** ALL
 **In Use?:** Yes
@@ -45,6 +49,7 @@ because it is an id unique only to the Field Museum not any canonical reference 
 _**DESCRIPTION:**_
 Where there is genuinely no known location site information attach to the appropriate NONE record. There is one for Terrestrial (irn 587709) and one for Aquatic (26166). 
 
+***
 
 # How to Redact Locality and Lat/Long Data
 **Used By:** ALL
@@ -53,6 +58,7 @@ Where there is genuinely no known location site information attach to the approp
 _**DESCRIPTION:**_
 Location (URL) https://docs.google.com/document/d/188v_jRiBW2ktoKavGxXuH48iML_JbsExyir0WLDOwRI/
 
+***
 
 # How to Handle Non-collection Sites [document, post-dev]
 **Used By:** [Group Names]
