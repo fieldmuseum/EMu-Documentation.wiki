@@ -1,7 +1,11 @@
-# all modules
+# Shared between modules
+## Contributor Role
+### ebibliography; emultimedia
+We limit these to values in the Dublin Core role list/definitions. See also emultimedia. 
+* http://memory.loc.gov/diglib/loc.terms/relators/dc-contributor.html
+
 
 ## Language
-
 ### ebibliography; eparties
 We use the ISO 639 Language List for acceptable values.
 * https://www.iso.org/iso-639-language-codes.html
@@ -40,11 +44,6 @@ examples:
 
 The name of the city in which the journal was published. For US publications enter City, State abbreviation, for non-US enter City, Country from ISO list
 examples: Chicago, IL;  Paris, France.
-
-## Contributor Role
-
-We limit these to values in the Dublin Core role list/definitions. See also emultimedia. 
-* http://memory.loc.gov/diglib/loc.terms/relators/dc-contributor.html
 
 ## Cataloguing PDFs
 
