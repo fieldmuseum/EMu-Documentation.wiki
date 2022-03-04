@@ -7,4 +7,6 @@ Exhibitions ALWAYS needs a catalogue record to attach to events. Records for spe
 ***
 
 ## Exhibition EMu workflow
-Intranet pdf [DRAFT](http://intranet.fieldmuseum.org/sites/default/files/WCE_KEmu_Workflow.pdf)
+Intranet pdfs
+* [Exhibits Registration Event Creation Workflow pdf pre-2018](http://intranet.fieldmuseum.org/sites/default/files/WCE_KEmu_Workflow.pdf)
+* [Exhibits Registration Event Creation Workflow Powerpoint pre-2018](http://intranet.fieldmuseum.org/sites/default/files/KEmu_Presentation.pptx)
