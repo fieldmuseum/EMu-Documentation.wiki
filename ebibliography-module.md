@@ -34,25 +34,24 @@ Requests and updates to the summary string should be submitted as issues and tag
 
 ### BibRecordType = Article
  “[“+BibRecordType+”] ” +
-    (JouAuthors_tab (
+(JouAuthors_tab (
       
-    if count (JouAuthors_tab) = 1 then [ NamCitedName]
+if count (JouAuthors_tab) = 1 then [ NamCitedName]
       
-       else if count (JouAuthors_tab) = 2 
+else if count (JouAuthors_tab) = 2 
         
-         then [ NamCitedName+ “, “ + NamCitedName] +
+then [ NamCitedName+ “, “ + NamCitedName] +
  
-       else if count (JouAuthors_tab) > 2 
+else if count (JouAuthors_tab) > 2 
   
-          then [ NamCitedName+ “, “ + “et. al.“])) +
+then [ NamCitedName+ “, “ + “et. al.“])) +
     
-     ” “+ yyyy (JouPublicationDates)  + “. “ + JouTitle + “. “ + BooVolume + “ (“ + ArtIssue + “): “ + Pages + “.”
+” “+ yyyy (JouPublicationDates)  + “. “ + JouTitle + “. “ + BooVolume + “ (“ + ArtIssue + “): “ + Pages + “.”
 
 	e.g.(1214) - [Article] Pilsbry, Henry & Hubricht, Leslie. 1956. Beach drift Polygyridae from southern Texas. The Nautilus. 69 (3): 93-96.
 	e.g.(842) - [Article] Natarajan, R., et al. 1966. Chromosomes of eight species of Succineidae (Gastropoda, Stylommatophora) from the southern United States. Acta biol. hung. 17 (1): 105-120.
 
 ### BibRecordType = Book
-
 “[“+BibRecordType+”] ” +
 
 (JouAuthors_tab (
@@ -72,7 +71,6 @@ then [ NamCitedName+ “, “ + “et. al.“])) +
 	e.g.(20079) - [Book] Horie, C. V. Materials for Conservation, Organic Consolidants, Adhesives and Coatings.
 
 ### BibRecordType = Chapter
-
 “[“+BibRecordType+”] ” +
 
 (JouAuthors_tab (
