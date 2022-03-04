@@ -26,8 +26,6 @@ examples:
 * 1-999 should be entered as “999”
 * 517-520 should be entered as “517-520”
 
-***
-
 ## Publication City
 
 The name of the city in which the journal was published. For US publications enter City, State abbreviation, for non-US enter City, Country from ISO list
