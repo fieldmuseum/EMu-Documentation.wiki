@@ -1,4 +1,4 @@
-# A Guide to Unlicensed Publications
+# A Guide to Unlicensed Publications in EMu
 **Used By**: All
 **In Use?**: Yes
 
