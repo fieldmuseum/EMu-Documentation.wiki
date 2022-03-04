@@ -11,7 +11,6 @@ A specimen-/data-gathering event that occurs at some defined location at some de
 ** Lookup List: Collection Type: Level 1
 *** Value: Terrestrial
 **** Tabs: +AllTerTab
-
 *** Value: Aquatic
 **** Tabs: +AllAquTab, +AllAqu2Tab
 
