@@ -13,6 +13,51 @@ It is also not recommended to use special characters like "?" as they make it ha
 
 You can find fields that use this lookup list in the [Qualifiers](https://github.com/fieldmuseum/EMu-Documentation/blob/master/lookuplists/shared/Qualifiers) file .
 
+***
+#ebibliography
+
+## Citation Numbering
+
+The Field Museum follows the [Chicago manual of style (2017) for citation formatting](https://www.chicagomanualofstyle.org/tools_citationguide.html). All numbers EXCEPT page numbers which are printed as roman numerals should be converted to Arabic.
+
+Enter different sequences of page numbers separated by comma, space. If a range starts at the first number in a sequence, it is not entered as a range. 
+examples:  
+* xvi should be entered as “xvi”
+* 1-999 should be entered as “999”
+* 517-520 should be entered as “517-520”
+
+***
+
+## Publication City
+
+The name of the city in which the journal was published. For US publications enter City, State abbreviation, for non-US enter City, Country from ISO list
+examples: Chicago, IL;  Paris, France.
+
+***
+
+## Contributor Role
+
+We limit these to values in the Dublin Core role list/definitions. See also emultimedia. 
+* http://memory.loc.gov/diglib/loc.terms/relators/dc-contributor.html
+
+***
+
+# Language
+
+We use the ISO 639 Language List for acceptable values. See also eparties.
+https://www.iso.org/iso-639-language-codes.html
+http://id.loc.gov/vocabulary/languages.html 
+
+***
+
+## Cataloguing PDFs
+
+* [For publications not available online] (http://intranet.fieldmuseum.org/sites/default/files/BibliogPDF04.pdf)
+* [Publications in EMu (Bibliography Records)](http://intranet.fieldmuseum.org/sites/default/files/Biblio_PubsOnline03.pdf)
+* How to catalog publications
+
+*** 
+
 # eparties
 
 ## How to handle "et al"
