@@ -84,10 +84,6 @@ For people with only a single name e.g. Cher
 
 [For discussion See Issue 85](https://github.com/fieldmuseum/EMu-Documentation/issues/85)
 
-## Language
-We use the ISO 639 Language List for acceptable values. See also ebibiliography.
-https://www.iso.org/iso-639-language-codes.html 
-
 ## Personal names
 - http://viaf.org/ links to national name authority files from around the world (including LC) and testing links to others (wikidata, ISNI)
 - http://id.loc.gov/authorities/names.html Library of Congress name authority file
