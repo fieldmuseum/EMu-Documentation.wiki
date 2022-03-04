@@ -31,7 +31,7 @@ A specimen-/data-gathering event that occurs at some defined location at some de
 > Terrestrial 
 * Collection event occurred on land, but not below surface-level. Corresponds to the collection of one or more physical specimens and may be related to an observation.
 > Excavation
-**Collection event occurred below ground. Such as a geological core or archaeological excavation. Depth is relative to surface-level of the dig.
+* Collection event occurred below ground. Such as a geological core or archaeological excavation. Depth is relative to surface-level of the dig.
 
 ***
 
