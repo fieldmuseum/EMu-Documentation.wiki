@@ -3,7 +3,8 @@
 ### ebibliography; emultimedia
 We limit these to values in the Dublin Core role list/definitions. 
 * http://memory.loc.gov/diglib/loc.terms/relators/dc-contributor.html
-
+#### Lookup List
+* https://github.com/fieldmuseum/EMu-Documentation/blob/master/lookuplists/shared/Contributor%20Role
 
 ## Language
 ### ebibliography; eparties
