@@ -1,4 +1,16 @@
 # all modules
+
+## Language
+
+### ebibliography
+We use the ISO 639 Language List for acceptable values.
+* https://www.iso.org/iso-639-language-codes.html
+* http://id.loc.gov/vocabulary/languages.html 
+### eparties
+We use the ISO 639 Language List for acceptable values. 
+* https://www.iso.org/iso-639-language-codes.html
+
+
 ## How to interpret qualifier field values in EMu
 
 There are a number of places in EMu (e.g. collection events and taxonomy that make use of qualifiers. It is good practice NOT to put these into the module that houses the canonical data, rather they belong in module that is describing the object. So for example if you need to say that you are not sure that a specimen was collected in a particular location, rather than create a site record with a question mark in it, you should attach to the real site record and put the qualifier into the collection event module. 
@@ -35,12 +47,6 @@ examples: Chicago, IL;  Paris, France.
 
 We limit these to values in the Dublin Core role list/definitions. See also emultimedia. 
 * http://memory.loc.gov/diglib/loc.terms/relators/dc-contributor.html
-
-## Language
-
-We use the ISO 639 Language List for acceptable values. See also eparties.
-https://www.iso.org/iso-639-language-codes.html
-http://id.loc.gov/vocabulary/languages.html 
 
 ## Cataloguing PDFs
 
