@@ -42,7 +42,7 @@ We limit these to values in the Dublin Core role list/definitions. See also emul
 
 ***
 
-# Language
+## Language
 
 We use the ISO 639 Language List for acceptable values. See also eparties.
 https://www.iso.org/iso-639-language-codes.html
