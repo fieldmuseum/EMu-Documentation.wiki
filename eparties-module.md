@@ -4,9 +4,10 @@ The Parties module holds information about individuals, groups of individuals, a
 ***
 
 ## Tab Switching:
-* Column Name: NamPartyType
-* Lookup List: Party Type
 * Tab switching: Yes
+* Column Name: NamPartyType
+* * Lookup List: Party Type
+
 
 ***
 
