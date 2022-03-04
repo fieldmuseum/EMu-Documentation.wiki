@@ -33,7 +33,7 @@ Requests and updates to the summary string should be submitted as issues and tag
 
 	e.g.(11847) - [Journal] Mammalian Biology
 
-### BibRecordType = Article
+#### = Article
  “[“+BibRecordType+”] ” +
 (JouAuthors_tab (
       
