@@ -64,3 +64,22 @@ Understanding when PDFs can/can't go into EMu.
 * How to catalog publications
 
 ***
+
+# PROPOSED Workflows
+
+## Adding data to a record automatically
+You may validate a citation string against an external bibliographic resource and bring the parsed data back into EMu using the “Validate Reference Tool”.
+
+## Adding data to a record manually
+If no online tool has the citation in question manual parsing will be necessary.  
+Add the citation text to the citation string field either:
+As it should appear in reports etc.
+As it was given to you.
+For all types below Book and Journal attach to the appropriate Parent. This will autofill fields on Reference 1 and 2 tabs. Otherwise go to step 3.
+Enter the rest of the data as necessary.
+
+
+
+
+
+
