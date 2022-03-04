@@ -9,6 +9,7 @@ A specimen-/data-gathering event that occurs at some defined location at some de
 
 ** Column Name: ColCollectionType 
 *** Lookup List: Collection Type: Level 1
+
 Value: Terrestrial
 Tabs: +AllTerTab
 
@@ -17,9 +18,9 @@ Tabs: +AllAquTab, +AllAqu2Tab
 
 ** Column Name: ColCollectionMethod
 *** Lookup List: Collection Method: Level 1
+
 Value: Excavation
 Tabs: +AllExcTab
-
 
 ***
 
