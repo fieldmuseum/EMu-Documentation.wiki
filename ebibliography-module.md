@@ -27,7 +27,8 @@ Requests and updates to the summary string should be submitted as issues and tag
 ### Default
  “[“+BibRecordType+”] ” + CitCitingText
 
-### BibRecordType = Journal
+### Record Type (BibRecordType)
+#### = Journal
  “[“+BibRecordType+”] ” + JouTitle	
 
 	e.g.(11847) - [Journal] Mammalian Biology
@@ -51,7 +52,7 @@ then [ NamCitedName+ “, “ + “et. al.“])) +
 	e.g.(1214) - [Article] Pilsbry, Henry & Hubricht, Leslie. 1956. Beach drift Polygyridae from southern Texas. The Nautilus. 69 (3): 93-96.
 	e.g.(842) - [Article] Natarajan, R., et al. 1966. Chromosomes of eight species of Succineidae (Gastropoda, Stylommatophora) from the southern United States. Acta biol. hung. 17 (1): 105-120.
 
-### BibRecordType = Book
+#### = Book
 “[“+BibRecordType+”] ” +
 
 (JouAuthors_tab (
@@ -70,7 +71,7 @@ then [ NamCitedName+ “, “ + “et. al.“])) +
 
 	e.g.(20079) - [Book] Horie, C. V. Materials for Conservation, Organic Consolidants, Adhesives and Coatings.
 
-### BibRecordType = Chapter
+#### = Chapter
 “[“+BibRecordType+”] ” +
 
 (JouAuthors_tab (
@@ -89,7 +90,7 @@ then [ NamCitedName+ “, “ + “et. al.“])) +
 
 	e.g.(20122) - [Chapter] Buck, P. H. Section XII, Ornaments and personal adornment. in Arts and Crafts of Hawaii. 553-561.
 
-### BibRecordType = Citation
+#### = Citation
 “[“+BibRecordType+”] ” +
 
 (JouAuthors_tab (
@@ -108,7 +109,7 @@ then [ NamCitedName+ “, “ + “et. al.“])) +
 
 	e.g.(1426) - [Citation] Bieler, Rüdiger. 2004. Zoological Journal of the Linnean Society. 140: 312, 313, fig. 14, 23-25.
 
-### BibRecordType = Website
+#### = Website
 “[“+BibRecordType+”] ” +
 
 (JouAuthors_tab (
@@ -129,7 +130,7 @@ if (WebIdentifier is not NULL) then + “ [URL]”
 
 	e.g.(11814) - [Web Site] Faber, Marien. Mollus.nl. [URL]
 
-### BibRecordType = Other
+#### = Other
 “[“+BibRecordType+”] ” +
 
 (JouAuthors_tab (
@@ -148,7 +149,7 @@ then [ NamCitedName+ “, “ + “et. al.“])) +
 
 	e.g.(11822) - [Other] Robba, E. Supplement to No. 309:  Tailandia:  Holocene and Recent shallow soft-bottom mollusks fromt he northern Gulf of Thailand area:  Scaphopoda, Gastropoda, additions to Bivalvia.
 
-### BibRecordType = Manuscript
+#### = Manuscript
 “[“+BibRecordType+ “] ” +
 
 (JouAuthors_tab (
