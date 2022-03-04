@@ -35,11 +35,17 @@ Requests and updates to the summary string should be submitted as issues and tag
 ### BibRecordType = Article
  “[“+BibRecordType+”] ” +
     (JouAuthors_tab (
-      if count (JouAuthors_tab) = 1 then [ NamCitedName]
-      else if count (JouAuthors_tab) = 2 
-        then [ NamCitedName+ “, “ + NamCitedName] +
-      else if count (JouAuthors_tab) > 2 
-        then [ NamCitedName+ “, “ + “et. al.“])) +
+      
+    if count (JouAuthors_tab) = 1 then [ NamCitedName]
+      
+       else if count (JouAuthors_tab) = 2 
+        
+         then [ NamCitedName+ “, “ + NamCitedName] +
+ 
+       else if count (JouAuthors_tab) > 2 
+  
+          then [ NamCitedName+ “, “ + “et. al.“])) +
+    
      ” “+ yyyy (JouPublicationDates)  + “. “ + JouTitle + “. “ + BooVolume + “ (“ + ArtIssue + “): “ + Pages + “.”
 
 	e.g.(1214) - [Article] Pilsbry, Henry & Hubricht, Leslie. 1956. Beach drift Polygyridae from southern Texas. The Nautilus. 69 (3): 93-96.
