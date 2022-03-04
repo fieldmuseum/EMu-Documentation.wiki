@@ -66,7 +66,7 @@ If ColDateVisited NOT= ColDateVisitedFrom
 
 ***
 
-# STRUCTURAL CHANGES: Rationale
+# STRUCTURAL CHANGES - Rationale (Most recent first)
 ## Reason(s) for Change Request [[version 3](https://drive.google.com/drive/u/0/folders/1LP_UVmb2uiXHzT6rhaTzPqnRJMNNQVkw)]
 ### Status
 * Version 5.1
