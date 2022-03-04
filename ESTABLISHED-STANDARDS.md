@@ -14,7 +14,7 @@ It is also not recommended to use special characters like "?" as they make it ha
 You can find fields that use this lookup list in the [Qualifiers](https://github.com/fieldmuseum/EMu-Documentation/blob/master/lookuplists/shared/Qualifiers) file .
 
 ***
-#ebibliography
+# ebibliography
 
 ## Citation Numbering
 
