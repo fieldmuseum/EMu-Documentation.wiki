@@ -1,3 +1,44 @@
+# How to Document a Citation in Bibliography
+**Used By**: All
+**In Use?**: Yes
+
+* Googledoc Workflow [Bibliography Module Citations](https://docs.google.com/document/d/1iy2nIOq3B5-BSJjF_KpZ2hMKpGeGIa_NfoIUG_4EPYk/edit#heading=h.qgkqaqlcst4j)
+
+***
+
+# How to cross-reference/check a citation against an online resource.
+**Used By**: All
+**In Use?**: Yes
+
+There are Resource->Tools set up so that you can cross reference the citation/article that you have entered against one of 4 external services. See Tools->Resources section for the current list.
+
+***
+
+# How to document a URL 
+**Used By**: All
+**In Use?**: Yes
+
+For example for use with/in an FMNH Website or when you just want to record a URL for reference purposes. 
+Using a stable URL is recommended. These are sometimes labeled as "Permalink" or "Stable URL" on BHL and elsewhere.
+If the URL is also a resolvable DOI it should also be entered on the Admin Tab in the GUID field of the bibliography record.
+
+Type = “Web site”
+URL should go in the Web Site Identifier field.
+
+![howtoddocumentaURL2](https://user-images.githubusercontent.com/702709/156678748-254827a5-f4dc-4eae-8582-3fa56e8a5d2b.jpg)
+
+***
+
+# Workflow for linking journals/books to urls.
+**Used By**: All
+**In Use?**: Yes
+
+For Citation and Article records ensure that you fill in the “Published In” field. This will then autofill the Author, Role and Language fields for you.
+
+![ForlinkingjournalstoURLS2](https://user-images.githubusercontent.com/702709/156678901-33c987c9-da40-4d87-b720-12526324a395.jpg)
+
+***
+
 # How to catalog publications
 **Used By**: All
 **In Use?**: Yes
