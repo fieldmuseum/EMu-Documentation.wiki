@@ -5,7 +5,7 @@ A specimen-/data-gathering event that occurs at some defined location at some de
 
 ## Tab Switching:
 * Tab switching: Yes
-** Default: Tabs: AllCol1Tab, AllCol2Tab, AllHabTab, AllTasTab, AllMedTab, AllSecTab, AllAdtTab, AllAdmTab
+* * Default: Tabs: AllCol1Tab, AllCol2Tab, AllHabTab, AllTasTab, AllMedTab, AllSecTab, AllAdtTab, AllAdmTab
 
 * Column Name: ColCollectionType 
 * * Lookup List: Collection Type: Level 1
