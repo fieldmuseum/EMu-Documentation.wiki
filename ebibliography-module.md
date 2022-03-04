@@ -173,7 +173,7 @@ then [ NamCitedName+ “, “ + “et. al.“])) +
 ***
 # STRUCTURAL CHANGES - Rationale [version ?]
 ## Reason(s) for Change Request 
-Axiell in collaboration with EMu user SIG rework of FNMH/NMHN proposal for distribution as bas model.
+Axiell in collaboration with EMu user SIG rework of FNMH/NMHN proposal for distribution as base client module. Includes automated connection to external sources.
 
 ### Status
 * Version 8
