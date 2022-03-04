@@ -7,7 +7,7 @@ We use the ISO 639 Language List for acceptable values.
 * https://www.iso.org/iso-639-language-codes.html
 * http://id.loc.gov/vocabulary/languages.html 
 #### Lookup List
-https://github.com/fieldmuseum/EMu-Documentation/blob/master/lookuplists/shared/Language
+* https://github.com/fieldmuseum/EMu-Documentation/blob/master/lookuplists/shared/Language
 
 ## How to interpret qualifier field values in EMu
 
