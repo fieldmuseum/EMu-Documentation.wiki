@@ -52,118 +52,120 @@ Requests and updates to the summary string should be submitted as issues and tag
 	e.g.(842) - [Article] Natarajan, R., et al. 1966. Chromosomes of eight species of Succineidae (Gastropoda, Stylommatophora) from the southern United States. Acta biol. hung. 17 (1): 105-120.
 
 ### BibRecordType = Book
-  “[“+BibRecordType+”] ” +
 
-    (JouAuthors_tab (
+“[“+BibRecordType+”] ” +
 
-    if count (JouAuthors_tab) = 1 then [ NamCitedName]
+(JouAuthors_tab (
 
-    else if count (JouAuthors_tab) = 2 
+if count (JouAuthors_tab) = 1 then [ NamCitedName]
 
-      then [ NamCitedName+ “, “ + NamCitedName] +
+else if count (JouAuthors_tab) = 2 
 
-    else if count (JouAuthors_tab) > 2 
+then [ NamCitedName+ “, “ + NamCitedName] +
+ 
+else if count (JouAuthors_tab) > 2 
 
-      then [ NamCitedName+ “, “ + “et. al.“])) +
+then [ NamCitedName+ “, “ + “et. al.“])) +
 
-    “. “ + JouTitle + “. “ + ArtPages + ”.”
+“. “ + JouTitle + “. “ + ArtPages + ”.”
 
 	e.g.(20079) - [Book] Horie, C. V. Materials for Conservation, Organic Consolidants, Adhesives and Coatings.
 
 ### BibRecordType = Chapter
+
 “[“+BibRecordType+”] ” +
 
-  (JouAuthors_tab (
+(JouAuthors_tab (
  
- if count (JouAuthors_tab) = 1 then [ NamCitedName]
+if count (JouAuthors_tab) = 1 then [ NamCitedName]
 
-    else if count (JouAuthors_tab) = 2 
+else if count (JouAuthors_tab) = 2 
 
-      then [ NamCitedName+ “, “ + NamCitedName] +
+then [ NamCitedName+ “, “ + NamCitedName] +
 
-    else if count (JouAuthors_tab) > 2 
+else if count (JouAuthors_tab) > 2 
 
-      then [ NamCitedName+ “, “ + “et. al.“])) +
+then [ NamCitedName+ “, “ + “et. al.“])) +
 
-   “. “ +JouTitle + “ in “ + (ParentRef (SummaryData - [BibRecordType])) + “. “ + ChaPages + “.”
+“. “ +JouTitle + “ in “ + (ParentRef (SummaryData - [BibRecordType])) + “. “ + ChaPages + “.”
 
 	e.g.(20122) - [Chapter] Buck, P. H. Section XII, Ornaments and personal adornment. in Arts and Crafts of Hawaii. 553-561.
 
 ### BibRecordType = Citation
 “[“+BibRecordType+”] ” +
 
-  (JouAuthors_tab (
+(JouAuthors_tab (
 
-  if count (JouAuthors_tab) = 1 then [ NamCitedName]
+if count (JouAuthors_tab) = 1 then [ NamCitedName]
 
-    else if count (JouAuthors_tab) = 2 
+else if count (JouAuthors_tab) = 2 
 
-      then [ NamCitedName+ “, “ + NamCitedName] +
+then [ NamCitedName+ “, “ + NamCitedName] +
 
-    else if count (JouAuthors_tab) > 2 
+else if count (JouAuthors_tab) > 2 
 
-      then [ NamCitedName+ “, “ + “et. al.“])) +
+then [ NamCitedName+ “, “ + “et. al.“])) +
 
-   “. ” + yyyy (ParentRef.JouPublicationDates) + “. ” + ParentRef (ParentRef (JouTitle)) + “. ” + ParentRef (ArtVolume) + “: “ + CitPages +”, ”+ ArtFiguresPlates +”.”
+“. ” + yyyy (ParentRef.JouPublicationDates) + “. ” + ParentRef (ParentRef (JouTitle)) + “. ” + ParentRef (ArtVolume) + “: “ + CitPages +”, ”+ ArtFiguresPlates +”.”
 
 	e.g.(1426) - [Citation] Bieler, Rüdiger. 2004. Zoological Journal of the Linnean Society. 140: 312, 313, fig. 14, 23-25.
 
 ### BibRecordType = Website
 “[“+BibRecordType+”] ” +
 
-   (JouAuthors_tab (
+(JouAuthors_tab (
 
-  if count (JouAuthors_tab) = 1 then [ NamCitedName]
+if count (JouAuthors_tab) = 1 then [ NamCitedName]
 
-    else if count (JouAuthors_tab) = 2 
+else if count (JouAuthors_tab) = 2 
 
-      then [ NamCitedName+ “, “ + NamCitedName] +
+then [ NamCitedName+ “, “ + NamCitedName] +
 
-    else if count (JouAuthors_tab) > 2 
+else if count (JouAuthors_tab) > 2 
 
-      then [ NamCitedName+ “, “ + “et. al.“])) +
+then [ NamCitedName+ “, “ + “et. al.“])) +
 
-   “. “ +JouTitle + “. “ +
+“. “ +JouTitle + “. “ +
 
-   if (WebIdentifier is not NULL) then + “ [URL]”
+if (WebIdentifier is not NULL) then + “ [URL]”
 
 	e.g.(11814) - [Web Site] Faber, Marien. Mollus.nl. [URL]
 
 ### BibRecordType = Other
 “[“+BibRecordType+”] ” +
 
-   (JouAuthors_tab (
+(JouAuthors_tab (
 
-  if count (JouAuthors_tab) = 1 then [ NamCitedName]
+if count (JouAuthors_tab) = 1 then [ NamCitedName]
 
-    else if count (JouAuthors_tab) = 2 
+else if count (JouAuthors_tab) = 2 
 
-      then [ NamCitedName+ “, “ + NamCitedName] +
+then [ NamCitedName+ “, “ + NamCitedName] +
 
-    else if count (JouAuthors_tab) > 2 
+else if count (JouAuthors_tab) > 2 
 
-      then [ NamCitedName+ “, “ + “et. al.“])) +
+then [ NamCitedName+ “, “ + “et. al.“])) +
 
-   “. “ +JouTitle+”.”
+“. “ +JouTitle+”.”
 
 	e.g.(11822) - [Other] Robba, E. Supplement to No. 309:  Tailandia:  Holocene and Recent shallow soft-bottom mollusks fromt he northern Gulf of Thailand area:  Scaphopoda, Gastropoda, additions to Bivalvia.
 
 ### BibRecordType = Manuscript
 “[“+BibRecordType+ “] ” +
 
-   (JouAuthors_tab (
+(JouAuthors_tab (
 
-  if count (JouAuthors_tab) = 1 then [ NamCitedName]
+if count (JouAuthors_tab) = 1 then [ NamCitedName]
 
-    else if count (JouAuthors_tab) = 2 
+else if count (JouAuthors_tab) = 2 
 
-      then [ NamCitedName+ “, “ + NamCitedName] +
+then [ NamCitedName+ “, “ + NamCitedName] +
 
-    else if count (JouAuthors_tab) > 2 
+else if count (JouAuthors_tab) > 2 
 
-      then [ NamCitedName+ “, “ + “et. al.“])) +
+then [ NamCitedName+ “, “ + “et. al.“])) +
 
-   ” “ + yyyy (JouPublicationDates)   + “. “ +JouTitle +”.”
+” “ + yyyy (JouPublicationDates)   + “. “ +JouTitle +”.”
 
 	e.g.(13837) - [Manuscript] Field, Henry. Human Remains from Kish, Iraq.
 
