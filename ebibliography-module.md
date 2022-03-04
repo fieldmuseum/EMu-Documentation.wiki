@@ -171,10 +171,25 @@ then [ NamCitedName+ “, “ + “et. al.“])) +
 	e.g.(13837) - [Manuscript] Field, Henry. Human Remains from Kish, Iraq.
 
 ***
+# STRUCTURAL CHANGES - Rationale [version ?]
+## Reason(s) for Change Request 
+Axiell in collaboration with EMu user SIG rework of FNMH/NMHN proposal for distribution as bas model.
+
+### Status
+* Version 8
+* Axiell - In Development
+* Axiell Clientwide customisation
+
+*** 
 
 # STRUCTURAL CHANGES - Rationale [version 1](https://docs.google.com/document/d/1X53UXN715t0r-hSYboqNeQnPfwDNO2eFdrYRTs9wNR4)
 ## Reason(s) for Change Request 
 Essentially, we want Bibliography to be easier to use, so that users will be more willing and able to enter bibliographic data into EMu.
+
+### Status
+* Version 5.1
+* Axiell - Discussion Closed
+* Joint FMNH NMNH customisation proposal
 
 ## Details
 Both NMNH and FMNH have designed proposals to make the Bibliography module in EMu easier to use for both intake of data and export of data.  This is a combination of both proposals that we think combine the best of both designs.  The background on each proposal can be found here.
@@ -190,10 +205,7 @@ Based on user feedback and conversations with librarian colleagues, we are propo
 
 **In these cases the institutional instance of EMu IS the authority record for the work, and needs to hold enough information to accurately describe it.**
 
-### Status
-* Version tbd
-* Funded : In development by Axiell
-* Joint FMNH NMNH customisation
+
 
 ***
 
