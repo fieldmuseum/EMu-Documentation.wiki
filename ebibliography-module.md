@@ -171,8 +171,8 @@ then [ NamCitedName+ “, “ + “et. al.“])) +
 	e.g.(13837) - [Manuscript] Field, Henry. Human Remains from Kish, Iraq.
 
 ***
-# STRUCTURAL CHANGES - Rationale [version ?]
-## Reason(s) for Change Request 
+# STRUCTURAL CHANGES - Rationale (Most recent first)
+## Reason(s) for Change Request [version ?]
 Axiell in collaboration with EMu user SIG rework of FNMH/NMHN proposal for distribution as base client module. Includes automated connection to external sources.
 
 ### Status
@@ -182,8 +182,7 @@ Axiell in collaboration with EMu user SIG rework of FNMH/NMHN proposal for distr
 
 *** 
 
-# STRUCTURAL CHANGES - Rationale [version 1](https://docs.google.com/document/d/1X53UXN715t0r-hSYboqNeQnPfwDNO2eFdrYRTs9wNR4)
-## Reason(s) for Change Request 
+## Reason(s) for Change Request [version 1](https://docs.google.com/document/d/1X53UXN715t0r-hSYboqNeQnPfwDNO2eFdrYRTs9wNR4)
 Essentially, we want Bibliography to be easier to use, so that users will be more willing and able to enter bibliographic data into EMu.
 
 ### Status
