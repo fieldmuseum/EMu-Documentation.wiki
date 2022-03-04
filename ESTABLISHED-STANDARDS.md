@@ -1,7 +1,7 @@
 # Shared between modules
 ## Contributor Role
 ### ebibliography; emultimedia
-We limit these to values in the Dublin Core role list/definitions. See also emultimedia. 
+We limit these to values in the Dublin Core role list/definitions. 
 * http://memory.loc.gov/diglib/loc.terms/relators/dc-contributor.html
 
 
