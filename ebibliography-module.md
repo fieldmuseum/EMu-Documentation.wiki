@@ -27,6 +27,8 @@ Requests and updates to the summary string should be submitted as issues and tag
 ### Default
  “[“+BibRecordType+”] ” + CitCitingText
 
+### NEW FIELD Citation Summary Automatic
+#### = No
 ### Record Type (BibRecordType)
 #### = Journal
  “[“+BibRecordType+”] ” + JouTitle	
