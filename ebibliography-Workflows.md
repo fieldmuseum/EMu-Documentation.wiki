@@ -1,3 +1,11 @@
+# How to catalog publications
+**Used By**: All
+**In Use?**: Yes
+
+* Intranet pdf [Publications in EMu (Bibliography Records)](http://intranet.fieldmuseum.org/sites/default/files/Biblio_PubsOnline03.pdf)
+
+***
+
 # A Guide to Unlicensed Publications in EMu
 **Used By**: All
 **In Use?**: Yes
