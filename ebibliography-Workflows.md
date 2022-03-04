@@ -4,6 +4,6 @@
 
 Understanding when PDFs can/can't go into EMu.
 
-* [Intranet pdf](http://intranet.fieldmuseum.org/sites/default/files/UnlicensedPDFguide.pdf)
+* Intranet pdf[Unlicensed Publications in EMu: Guidelines](http://intranet.fieldmuseum.org/sites/default/files/UnlicensedPDFguide.pdf)
 
 ***
