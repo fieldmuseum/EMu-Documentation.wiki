@@ -213,7 +213,8 @@ Follow these guidelines and best practices where possible:
 https://docs.gbif-uat.org/georeferencing-best-practices/1.0/en/
 
 ## How to document dual place names
-Some place names are in two languages that have equal status. For example [some official place names in New Zealand are dual names](https://enwik.org/dict/List_of_dual_place_names_in_New_Zealand), incorporating both the original Māori place names and the English names given since European settlement. (https://enwik.org/dict/List_of_dual_place_names_in_New_Zealand), incorporating both the original Māori place names and the English names given since European settlement. , incorporating both the original Māori place names and the English names given since European settlement. 
+Some place names are in two languages that have equal status. For example [some official place names in New Zealand are dual names](https://enwik.org/dict/List_of_dual_place_names_in_New_Zealand), incorporating both the original Māori place names and the English names given since European settlement, incorporating both the original Māori place names and the English names given since European settlement.
+
 - In EMu these should be placed in the field as written following the rules of that place so for example `Ahukawakawa (Sphagnum Moss Swamp)`
 
 
