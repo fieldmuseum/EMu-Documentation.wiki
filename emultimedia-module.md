@@ -13,8 +13,8 @@ Born Digital Museum Collections and the Multimedia Module
 Emultimedia is the home HUB module for collections which are born digital.  Examples include the Photo Archives Department Collection. For these units of the museum ecatalogue has a secondary role and is where documentation of physical objects (film, specimen, artefact etc.) related to the media asset is done. Connection to the physical object is made on the multimedia tab of the catalogue record.
 
 ## Tab Switching:
-* Column Name: XXXXX
-* Lookup List: XXXX
+* Column Name: MulDocumentType [hidden field]
+* Lookup List: _(Is there a lookup list tied to the MulDocumentType field?)_
 * Tab switching: Yes/No
 
 ## Record Types: 
@@ -27,7 +27,7 @@ Emultimedia is the home HUB module for collections which are born digital.  Exam
 
 
 ## Record Structure: 
-Flat, Network, or Hierarchical; Most Multimedia records have a flat structure -- e.g., a stand-alone image asset with no derivatives. Multimedia can have a network structure to associate assets and URL or storage-references -- e.g., a URL record for the published location of a multimedia asset can be associated with that asset’s Multimedia record.
+_**Flat, Network, or Hierarchical;**_ Most Multimedia records have a flat structure -- e.g., a stand-alone image asset with no derivatives. Multimedia can have a network structure to associate assets and URL or storage-references -- e.g., a URL record for the published location of a multimedia asset can be associated with that asset’s Multimedia record.
 Multimedia records can have hierarchical (parent/child) structure for derivatives (e.g., A record for a full-resolution CT dataset is the parent of a derivative lower-resolution dataset.)
 
 
