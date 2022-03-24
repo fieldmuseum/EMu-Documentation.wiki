@@ -27,9 +27,7 @@ Emultimedia is the home HUB module for collections which are born digital.  Exam
 
 
 ## Record Structure: 
-Flat, Network, or Hierarchical 
-Most Multimedia records have a flat structure -- e.g., a stand-alone image asset with no derivatives.
-Multimedia can have a network structure to associate assets and URL or storage-references -- e.g., a URL record for the published location of a multimedia asset can be associated with that asset’s Multimedia record.
+Flat, Network, or Hierarchical; Most Multimedia records have a flat structure -- e.g., a stand-alone image asset with no derivatives. Multimedia can have a network structure to associate assets and URL or storage-references -- e.g., a URL record for the published location of a multimedia asset can be associated with that asset’s Multimedia record.
 Multimedia records can have hierarchical (parent/child) structure for derivatives (e.g., A record for a full-resolution CT dataset is the parent of a derivative lower-resolution dataset.)
 
 
