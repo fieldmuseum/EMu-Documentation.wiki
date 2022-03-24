@@ -68,7 +68,7 @@ If an Event record represents a Travelling Exhibit, each venue the exhibit trave
 * A set of EMu data that is collated for submission to a non-Field Museum website or online project eg Google Cultural Institute
 
 ## Record Structure: 
-Parent/Child; linking to an event in the EveMasterEvent (Master Event) field will place an event above the current one. All events with the same Master Event will show in the EveSubEvents_tab (Sub Event) field.
+**_Parent/Child;_** linking to an event in the EveMasterEvent (Master Event) field will place an event above the current one. All events with the same Master Event will show in the EveSubEvents_tab (Sub Event) field.
 
 ## Mandatory Fields
 * EveEventNumber
