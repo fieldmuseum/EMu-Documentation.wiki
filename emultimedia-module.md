@@ -32,8 +32,10 @@ Multimedia records can have hierarchical (parent/child) structure for derivative
 
 
 ## Mandatory Fields
-* fieldname1
-* fieldname2
+* MulTitle [Title]
+* MulDescription [Description]
+* DetMediaRightsRef [Rights]
+* Multimedia [Multimedia or Supplementary_tab]: At least one must not be null by 1 week from insert date (See decision under topic 6.)
 
 ***
 
