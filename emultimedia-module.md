@@ -9,14 +9,22 @@ What is the DAMS
 * Archive for digitized Museum media
 * Web-serving 
 
+Born Digital Museum Collections and the Multimedia Module
+Emultimedia is the home HUB module for collections which are born digital.  Examples include the Photo Archives Department Collection. For these units of the museum ecatalogue has a secondary role and is where documentation of physical objects (film, specimen, artefact etc.) related to the media asset is done. Connection to the physical object is made on the multimedia tab of the catalogue record.
+
 ## Tab Switching:
 * Column Name: XXXXX
 * Lookup List: XXXX
 * Tab switching: Yes/No
 
 ## Record Types: 
-> TYPE
-* Description
+> File 
+* A record for a file that occupies storage space (e.g., an image or audio file)
+> URL
+* A record for a URL (e.g., http://www.youtube.com/watch?v=7CEvRNWk0WA)
+> Reference 
+* A record for a directory (e.g., a filepath on networked storage)
+
 
 ## Record Structure: 
 Flat, Network, or Hierarchical 
