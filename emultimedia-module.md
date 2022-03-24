@@ -51,7 +51,7 @@ Multimedia records can have hierarchical (parent/child) structure for derivative
 * ChaRepository_tab : “KE EMu Repository”
 * DetLanguage_tab : “English”
 
-## Query Deafults
+## Query Defaults
 * NONE
 
 ***
