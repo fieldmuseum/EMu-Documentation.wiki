@@ -77,11 +77,19 @@ MulTitle + “. [“ + ChaImageWidth + “x” + ChaImageHeight + “]. “ +
 “(“ + MulMimeType + “/” +MulMimeFormat + “). “ + 
 “[Supp]” if Supplementary_tab is not null
 
-
 	e.g. (irn 1441744) - CL-0020 | 158911 - 158911 stone bladelet, medial. [1600x1200]. (image/jpeg). [Supp]
 
 ### Other(s)
 NONE
+
+### Indicators and Icons
+
+A warning indicator will display if a value in these fields indicates some type of restricted usage
+* Department (Security tab - SecDepartment_tab)
+* Record-level security (Security tab - top left)
+* Publish on Internet (Security tab - AdmPublishWebNoPassword)
+* Attached Rights (Details tab - DetMediaRightsRef) 
+* * if irn is not 46 [©-FMNH-CC-BY-NC] or 55/224/267 [Public Domain], show warning
 
 ***
 
