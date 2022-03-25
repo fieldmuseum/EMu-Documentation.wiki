@@ -36,6 +36,22 @@ You can use them in combinations to fully document the place you are describing.
 * * Aquatic (Nautical/Maritime)
 
 ***
+## Fields
+### Mandatory
+* 
+### Unique
+* 
+### Ditto Skip
+*
+### Insert Deafults
+*
+### Query Defaults
+
+***
+## Software Dependancies
+*
+
+***
 
 ## Resources -> Tools
 * [Search GeoLocate - County/City](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/esites/search_geolocate_countycity)
