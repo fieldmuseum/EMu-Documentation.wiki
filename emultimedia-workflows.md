@@ -92,7 +92,7 @@ Pre-dev, the workflow for cataloguing newly created digital assets when there is
 
 2. Does the existing Multimedia record have a **low-res jpeg + dng**?
 * Did you create the the new hi-res jpeg from the dng in the existing multimedia record?
-* * **A: No **- Create a new multimedia record with the hi-res jpeg and its corresponding dng. Then attach it on the associated tab of the existing multimedia record, "Relationship" = Rescan. This will allow it to be searchable and if it relates to a catalogue record then the collections folks can attach it (or not) as they see fit.
+* * **A: No**- Create a new multimedia record with the hi-res jpeg and its corresponding dng. Then attach it on the associated tab of the existing multimedia record, "Relationship" = Rescan. This will allow it to be searchable and if it relates to a catalogue record then the collections folks can attach it (or not) as they see fit.
 * * **A: Yes** - Move the low-res jpeg to the Supplementary tab with "Notes" = "New Resolution" and upload the hi-res jpeg to the multimedia tab.
 
 3. Does the existing Multimedia record have **no jpeg + dng**?
