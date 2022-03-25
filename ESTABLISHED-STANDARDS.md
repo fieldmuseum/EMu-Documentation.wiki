@@ -28,7 +28,20 @@ It is also not recommended to use special characters like "?" as they make it ha
 
 You can find fields that use this lookup list in the [Qualifiers](https://github.com/fieldmuseum/EMu-Documentation/blob/master/lookuplists/shared/Qualifiers) file .
 
+*** 
+# emultimedia
+
+## General DAMS standards
+[Intranet page](http://intranet.fieldmuseum.org/emu/node/5970)
+## General Imaging standards:
+[Intranet page](http://intranet.fieldmuseum.org/it/node/6308)
+## File Naming Conventions:  
+[Intranet page](http://intranet.fieldmuseum.org/emu/node/7069)
+## File Type & Format standards:  
+[Intranet page](http://intranet.fieldmuseum.org/emu/node/5969)
+
 ***
+
 # ebibliography
 
 ## Citation Numbering
