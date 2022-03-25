@@ -1,3 +1,23 @@
+# General Considerations
+
+1. **Pre-EMu multimedia checklist**
+* Do you have the media/files already? (Or are you about to create it?)
+* Does it belong to the Field Museum? Can we use & archive it?
+> Permissions should be obtained using the Field Museum Media Agreement [draft] if no other contract/license otherwise exists for Multimedia generated for a Field Museum project.
+* What type of file is it?  [Format → workflow]
+* What does its filename look like?  [Follow a standard]
+* How big is it?  [May need file-space-request workflow?]
+* Once it’s in EMu, what do you need to do with it?
+* Do you need to serve/publish it somewhere else?
+
+2. **4 required Audubon Core terms**
+* identifier [defaults to multimedia GUID]
+* type [EMu/Resource Type needs to use the DCMI controlled vocab]
+* rights [we need to check defaults + existing mm records]
+* metadataLanguage [“English” - default for now]
+
+*** 
+
 # Illustrations with documented permission: 
 **Used By**: All
 **In Use?**: Yes
