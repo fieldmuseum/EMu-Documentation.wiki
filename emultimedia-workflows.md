@@ -77,7 +77,7 @@ Reverse attachments via a Catalogue record will read-through to Audubon Core fie
 **Used By**: All
 **In Use?**: Yes
 
-[Googledoc worflow](https://docs.google.com/document/d/1sdEsz6qjWxLCBi9xmnq2kOnsE9MxX-fEYE1k6gy2LyY)
+[Googledoc workflow](https://docs.google.com/document/d/1sdEsz6qjWxLCBi9xmnq2kOnsE9MxX-fEYE1k6gy2LyY)
 
 ***
 
