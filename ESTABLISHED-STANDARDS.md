@@ -35,8 +35,6 @@ You can find fields that use this lookup list in the [Qualifiers](https://github
 [Intranet page](http://intranet.fieldmuseum.org/emu/node/5970)
 ## General Imaging standards:
 [Intranet page](http://intranet.fieldmuseum.org/it/node/6308)
-## File Naming Conventions:  
-[Intranet page](http://intranet.fieldmuseum.org/emu/node/7069)
 ## File Type & Format standards:  
 [Intranet page](http://intranet.fieldmuseum.org/emu/node/5969)
 ## EMu Databasing Standards and Appropriate Use
@@ -47,7 +45,11 @@ You can find fields that use this lookup list in the [Qualifiers](https://github
 [Intranet page](http://intranet.fieldmuseum.org/emu/node/6308)
 ## File Naming conventions
 [Intranet page](http://intranet.fieldmuseum.org/emu/node/7069)
+## 2D Still images
 
+
+
+## 3D Media
 
 
 
