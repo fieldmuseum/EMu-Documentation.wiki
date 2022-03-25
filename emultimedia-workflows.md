@@ -71,6 +71,35 @@ Reverse attachments via a Catalogue record will read-through to Audubon Core fie
 
 ***
 
+# Cataloguing rescans of a photograph asset
+**Used By**: All
+**In Use?**: Yes
+
+Pre-development workflow for cataloguing newly created digital assets when there is existing EMu multimedia record for that photographic asset.
+
+Each time you scan one of your physical photo assets to create a new digital file, it's a point in time of that slide, negative etc. The subject in photograph won't change of course ie. if the wombat was missing a leg when the photo was taken then it is still a photo of a 3-legged wombat regardless of the resolution of the new digital image (unless someone in mammals sewed it back on in the meantime and that is a whole different set of crazy).
+
+Some reasons for not simply replacing the jpegs everytime you/we rescan are:
+
+1. The physical asset itself may have been damaged/deteriorated in between.
+2. The lower resolution image may have been used in a publication either paper or online.
+3. Every mm record has a unique GUID that refers specifically the that jpeg as uploaded.
+
+Pre-dev, the workflow for cataloguing newly created digital assets when there is exisiting EMu multimedia record for that photograph covers three scenarios. Follow the one that matches your situation:
+
+1. Does the existing Multimedia record have a **low-res jpeg + NO dng**?
+* Create a new multimedia record with the hi-res jpeg and its corresponding dng. Then attach it on the associated tab of the existing multimedia record, "Relationship" = Rescan. This will allow it to be searchable and if it relates to a catalogue record then the collections folks can attach it (or not) as they see fit.
+
+2. Does the existing Multimedia record have a **low-res jpeg + dng**?
+* Did you create the the new hi-res jpeg from the dng in the existing multimedia record?
+* * **A: No **- Create a new multimedia record with the hi-res jpeg and its corresponding dng. Then attach it on the associated tab of the existing multimedia record, "Relationship" = Rescan. This will allow it to be searchable and if it relates to a catalogue record then the collections folks can attach it (or not) as they see fit.
+* * **A: Yes** - Move the low-res jpeg to the Supplementary tab with "Notes" = "New Resolution" and upload the hi-res jpeg to the multimedia tab.
+
+3. Does the existing Multimedia record have **no jpeg + dng**?
+* Did you create the the new hi-res jpeg from the dng in the existing multimedia record?
+* * A: Upload the hi-res jpeg to the multimedia tab.
+
+***
 
 
 
