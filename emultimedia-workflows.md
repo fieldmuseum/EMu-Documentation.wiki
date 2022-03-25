@@ -2,7 +2,7 @@
 **Used By**: All
 **In Use?**: Yes
 
-Archive the illustration/s, and attach the appropriate Rights record that includes any indicated in the license/contract/agreement. (follow instructions for [How to use a Template Rights record](https://docs.google.com/document/d/157SWEKKDpBi0dQQlsMNfoJJnmer1oVlcfQKyX5UUndU/edit#heading=h.2jfbpablhrtm) to set up a new record)
+Archive the illustration/s, and attach the appropriate Rights record that includes any indicated in the license/contract/agreement. (follow instructions for [How to use a Template Rights record](http://intranet.fieldmuseum.org/sites/default/files/rightstemplates03_0.pdf) to set up a new record)
 
 ***
 
@@ -17,14 +17,14 @@ Archive the illustration/s, and attach the appropriate Rights record that includ
 
 ***
 
-#Embargoed media 
+# Embargoed media 
 
 **Used By**: All
 **In Use?**: Yes
 
 Embargoed media can be archived in EMu if it’s ownership/licensing to the Field Museum is documented.
 
-1. Attach a rights record following [How to use a Template Rights record](https://docs.google.com/document/d/157SWEKKDpBi0dQQlsMNfoJJnmer1oVlcfQKyX5UUndU/edit#heading=h.2jfbpablhrtm)
+1. Attach a rights record following [How to use a Template Rights record](http://intranet.fieldmuseum.org/sites/default/files/rightstemplates03_0.pdf)
 2. Set the Multimedia to  “Publish on Inter/Intranet” = “No” until the embargo period ends.  If the embargo specifies further access restriction, set record-level security as needed. 
 (Tasks can be used to remind users to update record security settings when the embargo period ends.)
 
