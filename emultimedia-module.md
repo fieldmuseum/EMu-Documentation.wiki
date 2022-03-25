@@ -72,8 +72,13 @@ Multimedia records can have hierarchical (parent/child) structure for derivative
 ## Summary Strings(s)
 
 ### Default
+MulOtherNumber_tab (delimit with “ | “ if multiple) + “ - “
++ MulTitle + “. [“ + ChaImageWidth + “x” + ChaImageHeight + “]. “ 
++ “(“ + MulMimeType + “/” +MulMimeFormat + “). “ 
++ “[Supp]” if Supplementary_tab is not null
 
-
+e.g.(irn 1441744):
+CL-0020 | 158911 - 158911 stone bladelet, medial. [1600x1200]. (image/jpeg). [Supp]
 
 ### Other(s)
 
