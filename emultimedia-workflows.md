@@ -46,21 +46,31 @@ Reverse attachments via a Catalogue record will read-through to Audubon Core fie
 *** 
 
 # Uploading CT Scans
-https://docs.google.com/document/d/15hgHwASqC-gSn9ijVF3sztK1RoJwpiXMr4TSG--rHTw
+**Used By**: All
+**In Use?**: Yes
+
+[Googledoc workflow](https://docs.google.com/document/d/15hgHwASqC-gSn9ijVF3sztK1RoJwpiXMr4TSG--rHTw)
 
 ***
 
 # Importing and Attaching Multimedia to the Catalogue
-https://docs.google.com/document/d/1sdEsz6qjWxLCBi9xmnq2kOnsE9MxX-fEYE1k6gy2LyY
+**Used By**: All
+**In Use?**: Yes
+
+[Googledoc worflow](https://docs.google.com/document/d/1sdEsz6qjWxLCBi9xmnq2kOnsE9MxX-fEYE1k6gy2LyY)
 
 ***
 
 # Google Cultural Institute
-Folder: https://drive.google.com/drive/u/1/folders/0B6uzbOIbrx9CN0dfVDVpaUd4dFE
-https://docs.google.com/document/d/175kOfk-PoQF_YFXZaH6DQDqgu8LkgaE-yj7jsBPniDM
-https://docs.google.com/document/d/1itRkpOjo1D4KChXma6hWh5lkY3D_B5bdIZMYVK0uXIo
+**Used By**: Technology
+**In Use?**: Rarely
+
+- Folder: https://drive.google.com/drive/u/1/folders/0B6uzbOIbrx9CN0dfVDVpaUd4dFE
+- https://docs.google.com/document/d/175kOfk-PoQF_YFXZaH6DQDqgu8LkgaE-yj7jsBPniDM
+- https://docs.google.com/document/d/1itRkpOjo1D4KChXma6hWh5lkY3D_B5bdIZMYVK0uXIo
 
 ***
+
 
 
 
