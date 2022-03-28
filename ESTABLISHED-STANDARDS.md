@@ -71,6 +71,10 @@ You can find fields that use this lookup list in the [Qualifiers](https://github
 ## 3D Media
 * Community Standards [CS3DP](https://osf.io/ewt2h/) (Community Standards for 3D Data Preservation) -- overlaps w/ Audubon Core
 
+### Audio/Video
+
+[National Archives Audio and Video Guidance: Resources](www.archives.gov/preservation/formats/audio-video-resources)
+
 
 
 
