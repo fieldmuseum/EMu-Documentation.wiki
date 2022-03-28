@@ -85,27 +85,27 @@ You can find fields that use this lookup list in the [Qualifiers](https://github
 Only make Multimedia records for URLs that reference online resources -- i.e., NOT for online publications (which go in Bibliography) or resolvable specimen GUIDs (which go in Catalogue / as Associated records)
 
 ## Standard File Formats permitted in EMu
-*** Datasets**
+* **Datasets**
 * * Dataset = CSV, ODS, ZIP* or TAR*
 * * Dataset | Sequence = ZIP* or TAR*
-* Images
+* **Images**
 * * Image | 3D model = PLY, STL, or OBJ 
 * * Image | CT Data = ZIP* or TAR* containing folder for 1 scan dataset (set of TIFF or BMP) 
 * * Image | Image Set = ZIP* or TAR* containing folder for 1 image set (set of JPG, TIFF, or BMP files)
-*** Still Images**
+* **Still Images**
 * * StillImage = JPG, DNG
 * * StillImage | X-ray = DCM or 16-bit grayscale TIFF
 * InteractiveResource
 * * InteractiveResource = ZIP* or TAR*
 * * InteractiveResource = qr-code 
-*** Moving Image**
+* **Moving Image**
 * * MovingImage | Video = mp4 or mov
 * * MovingImage | Animation = mp4 or mov
-*** Software**
+* **Software**
 * * Software = ZIP* or TAR*
-*** Sound**
+* **Sound**
 * * Sound = MP3, WAV
-*** Text**
+* **Text**
 * * Text | Document = TXT, PDF, or ODT
 * * Text | Permit = PDF
 
