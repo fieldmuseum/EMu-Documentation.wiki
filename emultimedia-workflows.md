@@ -18,6 +18,12 @@
 
 *** 
 
+# How to Create a URL multimedia record
+[Googledoc Workflow](https://drive.google.com/drive/u/0/search?q=EMu_batch_add_URL_links.pdf)
+
+# Searching documents in EMu
+[Axiell help](https://help.emu.axiell.com/v5.1/en/Topics/Common/How%20to%20search.htm?Highlight=searching%20multimedia)
+
 # Illustrations with documented permission: 
 **Used By**: All
 **In Use?**: Yes
