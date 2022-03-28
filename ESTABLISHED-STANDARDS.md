@@ -1,7 +1,7 @@
 # Shared between modules
 ## Data Norms
 * [Why we think it's a good idea](https://db.fieldmuseum.org/)
-* [Use of Collections Data and Images at the Field Museum[(https://www.fieldmuseum.org/science/research/use-collections-data-and-images)
+* [Use of Collections Data and Images at the Field Museum](https://www.fieldmuseum.org/science/research/use-collections-data-and-images)
 
 ## Contributor Role
 ### ebibliography; emultimedia
