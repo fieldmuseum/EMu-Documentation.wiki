@@ -17,12 +17,22 @@
 * metadataLanguage [“English” - default for now]
 
 *** 
+# Photo requests
+How to Document things like Photo Requests, Photo Shoots and Scanning Projects when you have them.
+
+[Google doc workflow](https://docs.google.com/document/d/1WTQlsqCuiir4Xckf_vuQSgS6HEqRvI-E4eDtrhrFDtY)
+
+***
 
 # How to Create a URL multimedia record
 [Googledoc Workflow](https://drive.google.com/drive/u/0/search?q=EMu_batch_add_URL_links.pdf)
 
+***
+
 # Searching documents in EMu
 [Axiell help](https://help.emu.axiell.com/v5.1/en/Topics/Common/How%20to%20search.htm?Highlight=searching%20multimedia)
+
+***
 
 # Illustrations with documented permission: 
 **Used By**: All
