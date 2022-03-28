@@ -120,6 +120,10 @@ NOTE: ZIP or TAR files should include a readme file (PDF or TXT format) describi
 
 # ebibliography
 
+## APA Citation Standards
+* Library of Congress - http://www.loc.gov/teachers/usingprimarysources/apa.html
+
+
 ## Citation Numbering
 
 The Field Museum follows the [Chicago manual of style (2017) for citation formatting](https://www.chicagomanualofstyle.org/tools_citationguide.html). All numbers EXCEPT page numbers which are printed as roman numerals should be converted to Arabic.
