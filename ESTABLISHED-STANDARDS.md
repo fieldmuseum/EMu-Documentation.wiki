@@ -45,11 +45,32 @@ You can find fields that use this lookup list in the [Qualifiers](https://github
 [Intranet page](http://intranet.fieldmuseum.org/emu/node/6308)
 ## File Naming conventions
 [Intranet page](http://intranet.fieldmuseum.org/emu/node/7069)
+
 ## 2D Still images
 
+### [Audubon Core ](https://terms.tdwg.org/wiki/Audubon_Core_Term_List)
+(Natural History Media Standard based on Dublin Core)
+* Mapping fields between EMu emultimedia & Audubon Core [Googledoc mapping](https://docs.google.com/spreadsheets/d/1ET4g6uCXSjWQTa6HPJIV2Qs7643tq8h_cAw_BPR_GAQ)
 
+### Embedded Metadata for Images
+1. Rights - “(c) FMNH - CC BY NC” + Year  [KW]
+2. WebStatement = URL for online licensing terms 
+ - This will pull from the rights record (new field for URL for WebStatement)
+ - For collections images this URL is https://www.fieldmuseum.org/preferred-citations-collections-data-and-images
+3. GUID (Multimedia ac:identifier) - 
+ - Occurrence ID: catalog GUID 
+4. Resource Type
+5. Date Created
+6. Language of Metadata (Details tab -- DetLanguage_tab )
+7. Title
+8. Creator
+
+### International Image Interoperability Framework 
+- http://iiif.io/ 
 
 ## 3D Media
+* Community Standards [CS3DP](https://osf.io/ewt2h/) (Community Standards for 3D Data Preservation) -- overlaps w/ Audubon Core
+
 
 
 
