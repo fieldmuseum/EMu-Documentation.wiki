@@ -122,7 +122,7 @@ Pre-dev, the workflow for cataloguing newly created digital assets when there is
 ***
 
 ## 3D Data at the Field Museum
-Googledoc workflow [Workflow and Standards for Generating and Publishing Field Museum 3D Data](https://docs.google.com/document/d/19haoJ700tumwk9YMBUHLZkynq1v1EP54nigy_cSEmYo)
+[Googledoc workflow](https://docs.google.com/document/d/19haoJ700tumwk9YMBUHLZkynq1v1EP54nigy_cSEmYo) - Workflow and Standards for Generating and Publishing Field Museum 3D Data
 
 
 
