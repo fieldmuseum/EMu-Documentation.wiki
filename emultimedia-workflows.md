@@ -10,7 +10,7 @@
 * Once it’s in EMu, what do you need to do with it?
 * Do you need to serve/publish it somewhere else?
 
-2. **4 required Audubon Core terms**
+2. **Four required Audubon Core terms**
 * identifier [defaults to multimedia GUID]
 * type [EMu/Resource Type needs to use the DCMI controlled vocab]
 * rights [we need to check defaults + existing mm records]
