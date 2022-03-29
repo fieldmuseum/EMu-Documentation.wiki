@@ -27,14 +27,16 @@
 
 ***
 
-# Footage / Media Backup (on FMNH Networked Storage)
+# Video
+## Footage / Media Backup (on FMNH Networked Storage)
 Media Storage - guidelines for backing up on FMNH Networked Storage
 [Googledoc](https://docs.google.com/document/d/1t5jm1_OFIIrpKsihak5l6JYfGXfCvTDnF-yA5RHSlGI)
 
-***
-
-# Video Footage archive file format instructions
+## Video Footage archive file format instructions
 [googledoc workflow](https://docs.google.com/document/d/1IIbHv2hHaAVUdhKNl3ga5glb2OJ9DsqijGqGbfO3HhU)
+
+## How to Catalog Raw Video Footage in EMu
+[Googledoc](https://docs.google.com/document/d/1wy4Nf4vfsO78x8fNi2vz5qjT7-XG94kSp3Lu-y0Yg5g)
 
 ***
 
@@ -102,14 +104,6 @@ Reverse attachments via a Catalogue record will read-through to Audubon Core fie
 
 *** 
 
-# Uploading CT Scans
-**Used By**: All
-**In Use?**: Yes
-
-[Googledoc workflow](https://docs.google.com/document/d/15hgHwASqC-gSn9ijVF3sztK1RoJwpiXMr4TSG--rHTw)
-
-***
-
 # Importing and Attaching Multimedia to the Catalogue
 **Used By**: All
 **In Use?**: Yes
@@ -167,6 +161,14 @@ Pre-dev, the workflow for cataloguing newly created digital assets when there is
 
 ## How to Catalog CT Scans in EMu
 [Googledoc](https://docs.google.com/document/d/15hgHwASqC-gSn9ijVF3sztK1RoJwpiXMr4TSG--rHTw)
+
+## How to Catalog Photogrammetry Image Sets in EMu
+[Googledoc](https://docs.google.com/document/d/1zjOO4x3SOs8QGgu2Mu4v3n6HZoUiZ2nLpo9MOQM32YA)
+
+## Uploading CT Scans
+[Googledoc workflow](https://docs.google.com/document/d/15hgHwASqC-gSn9ijVF3sztK1RoJwpiXMr4TSG--rHTw)
+
+***
 
 ***
 
