@@ -17,6 +17,10 @@
 * metadataLanguage [“English” - default for now]
 
 ***
+# How to Catalog External Repository URLs in EMu
+[Googledoc](https://docs.google.com/document/d/1GH8r82d6Idi9F64AM7S_pvwg8_SrsyXGr11KFEkVEoQ)
+
+*** 
 
 # How to Catalog an Interactive in EMu
 [Googledoc](https://docs.google.com/document/d/19YgHSZEndGlUGOzIjTls3-UZT7F1AuqSpEQvQkvArfo)
