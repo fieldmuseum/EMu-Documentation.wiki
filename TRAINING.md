@@ -4,3 +4,7 @@
 # Reporting 
 * [Emu Basic Report Writing Video](https://palmer.fieldmuseum.org/assets/2289701) 
 * [EMu Basic Report Writing Slide Show](https://palmer.fieldmuseum.org/assets/2289700)
+# IPT
+* [Background Reading](http://intranet.fieldmuseum.org/it/node/5781)
+* [How to update an FMNH ipt resource](http://intranet.fieldmuseum.org/it/node/6560)
+* [Who has access to the IPT?](http://intranet.fieldmuseum.org/it/node/7247)
