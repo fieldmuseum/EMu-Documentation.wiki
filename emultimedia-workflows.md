@@ -18,8 +18,16 @@
 
 *** 
 
+# Footage / Media Backup (on FMNH Networked Storage)
+Media Storage - guidelines for backing up on FMNH Networked Storage
+[Googledoc](https://docs.google.com/document/d/1t5jm1_OFIIrpKsihak5l6JYfGXfCvTDnF-yA5RHSlGI)
+
+***
+
 # Video Footage archive file format instructions
 [googledoc workflow](https://docs.google.com/document/d/1IIbHv2hHaAVUdhKNl3ga5glb2OJ9DsqijGqGbfO3HhU)
+
+***
 
 # Photo requests
 How to Document things like Photo Requests, Photo Shoots and Scanning Projects when you have them.
