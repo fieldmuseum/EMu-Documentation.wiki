@@ -17,6 +17,11 @@
 * metadataLanguage [“English” - default for now]
 
 ***
+# How to convert TIFF to DNG with Photoshop
+[Googledoc](https://docs.google.com/document/d/14GxwaCet7Gen3Tn20UG_y83j8hwpQbx0BDBGbLTNVPo)
+
+***
+
 # How to Catalog External Repository URLs in EMu
 [Googledoc](https://docs.google.com/document/d/1GH8r82d6Idi9F64AM7S_pvwg8_SrsyXGr11KFEkVEoQ)
 
