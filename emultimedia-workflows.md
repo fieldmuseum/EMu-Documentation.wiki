@@ -18,6 +18,8 @@
 
 *** 
 
+# Video Footage archive file format instructions
+[googledoc workflow](https://docs.google.com/document/d/1IIbHv2hHaAVUdhKNl3ga5glb2OJ9DsqijGqGbfO3HhU)
 
 # Photo requests
 How to Document things like Photo Requests, Photo Shoots and Scanning Projects when you have them.
