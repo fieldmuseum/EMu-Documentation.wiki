@@ -17,6 +17,20 @@
 * metadataLanguage [“English” - default for now]
 
 ***
+# How to Export Multimedia
+[Googledoc Workflow](https://docs.google.com/document/d/1TGW4iffHOfdqYUJ7qFZy-YjcUxKQWVDYT9Vyieo4er0)
+
+***
+
+# How to Document Images in EMu
+[Googledoc Workflow](https://docs.google.com/document/d/1wQlmbCk-Q4vDzvZOU-dl7VyNWwQVfiDyrsu00_ySW3I)
+
+***
+
+# How to document a Release Form for images of people in EMu
+[Googledoc Workflow](https://docs.google.com/document/d/1xens8hha4yYjNtw2Nhkn6LmWe_1VqvDz51aLpHTiiOI)
+
+***
 # How to convert TIFF to DNG with Photoshop
 [Googledoc](https://docs.google.com/document/d/14GxwaCet7Gen3Tn20UG_y83j8hwpQbx0BDBGbLTNVPo)
 
@@ -35,10 +49,11 @@
 # Video
 ## Footage / Media Backup (on FMNH Networked Storage)
 Media Storage - guidelines for backing up on FMNH Networked Storage
-[Googledoc](https://docs.google.com/document/d/1t5jm1_OFIIrpKsihak5l6JYfGXfCvTDnF-yA5RHSlGI)
+
+[Googledoc Workflow](https://docs.google.com/document/d/1t5jm1_OFIIrpKsihak5l6JYfGXfCvTDnF-yA5RHSlGI)
 
 ## Video Footage archive file format instructions
-[googledoc workflow](https://docs.google.com/document/d/1IIbHv2hHaAVUdhKNl3ga5glb2OJ9DsqijGqGbfO3HhU)
+[Googledoc Workflow](https://docs.google.com/document/d/1IIbHv2hHaAVUdhKNl3ga5glb2OJ9DsqijGqGbfO3HhU)
 
 ## How to Catalog Raw Video Footage in EMu
 [Googledoc](https://docs.google.com/document/d/1wy4Nf4vfsO78x8fNi2vz5qjT7-XG94kSp3Lu-y0Yg5g)
