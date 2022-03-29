@@ -16,7 +16,12 @@
 * rights [we need to check defaults + existing mm records]
 * metadataLanguage [“English” - default for now]
 
-*** 
+***
+
+# How to Catalog an Interactive in EMu
+[Googledoc](https://docs.google.com/document/d/19YgHSZEndGlUGOzIjTls3-UZT7F1AuqSpEQvQkvArfo)
+
+***
 
 # Footage / Media Backup (on FMNH Networked Storage)
 Media Storage - guidelines for backing up on FMNH Networked Storage
@@ -149,8 +154,15 @@ Pre-dev, the workflow for cataloguing newly created digital assets when there is
 
 ***
 
-## 3D Data at the Field Museum
-[Googledoc workflow](https://docs.google.com/document/d/19haoJ700tumwk9YMBUHLZkynq1v1EP54nigy_cSEmYo) - Workflow and Standards for Generating and Publishing Field Museum 3D Data
+# 3D Data at the Field Museum
+## Workflow and Standards for Generating and Publishing Field Museum 3D Data
+[Googledoc workflow](https://docs.google.com/document/d/19haoJ700tumwk9YMBUHLZkynq1v1EP54nigy_cSEmYo) - 
+
+## How to Catalog a 3D Model (PLY or OBJ) in EMu
+[Googledoc](https://docs.google.com/document/d/1SEQWVmiwaLvKOyFfYjyjLqULLROAgVXSL5XUJNFpL_A)
+
+## How to Catalog CT Scans in EMu
+[Googledoc](https://docs.google.com/document/d/15hgHwASqC-gSn9ijVF3sztK1RoJwpiXMr4TSG--rHTw)
 
 ***
 
