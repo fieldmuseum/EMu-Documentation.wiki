@@ -17,6 +17,8 @@
 * metadataLanguage [“English” - default for now]
 
 *** 
+
+
 # Photo requests
 How to Document things like Photo Requests, Photo Shoots and Scanning Projects when you have them.
 
@@ -93,7 +95,7 @@ Reverse attachments via a Catalogue record will read-through to Audubon Core fie
 **Used By**: All
 **In Use?**: Yes
 
-[Googledoc workflow](https://docs.google.com/document/d/1sdEsz6qjWxLCBi9xmnq2kOnsE9MxX-fEYE1k6gy2LyY)
+[Googledoc workflow](https://docs.google.com/document/d/1T42fcRV3r8paQHZw_00M2cwn2dmzaJpEJPZzorxtmec)
 
 ***
 
