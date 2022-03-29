@@ -159,6 +159,7 @@ Pre-dev, the workflow for cataloguing newly created digital assets when there is
 Backend scripts for Legacy Image Importer Functionality
 [Googledoc workflow](https://docs.google.com/document/d/1SMSoVQEO6NJuJbYB1w8HAtTacjEbzIA6t6MrmccCI7k)
 
-
+## Footage Log - Terminal Cheat Sheet
+[Googledoc](https://docs.google.com/document/d/1lqNPVlRD5nxYmPoozLlcEzNGbI36puuiiIFQdAcoOec)
 
 
