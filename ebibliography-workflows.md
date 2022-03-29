@@ -1,8 +1,5 @@
 # How to Document a Citation in Bibliography
-**Used By**: All
-**In Use?**: Yes
-
-* Googledoc Workflow [Bibliography Module Citations](https://docs.google.com/document/d/1iy2nIOq3B5-BSJjF_KpZ2hMKpGeGIa_NfoIUG_4EPYk/edit#heading=h.qgkqaqlcst4j)
+* https://github.com/fieldmuseum/EMu-Documentation/discussions/268
 
 ***
 
