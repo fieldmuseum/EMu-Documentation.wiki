@@ -1,5 +1,4 @@
-# How to Document a Citation in Bibliography
-* https://github.com/fieldmuseum/EMu-Documentation/discussions/268
+# [How to Document a Citation in Bibliography](https://github.com/fieldmuseum/EMu-Documentation/discussions/268)
 
 ***
 
