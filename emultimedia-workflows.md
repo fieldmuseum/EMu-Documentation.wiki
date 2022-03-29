@@ -144,7 +144,12 @@ Pre-dev, the workflow for cataloguing newly created digital assets when there is
 ## 3D Data at the Field Museum
 [Googledoc workflow](https://docs.google.com/document/d/19haoJ700tumwk9YMBUHLZkynq1v1EP54nigy_cSEmYo) - Workflow and Standards for Generating and Publishing Field Museum 3D Data
 
+***
 
+# EMu Admin access
+## FMNH Image Import into KE EMu
+Backend scripts for Legacy Image Importer Functionality
+[Googledoc workflow](https://docs.google.com/document/d/1SMSoVQEO6NJuJbYB1w8HAtTacjEbzIA6t6MrmccCI7k)
 
 
 
