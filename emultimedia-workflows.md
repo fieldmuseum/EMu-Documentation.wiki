@@ -50,8 +50,7 @@
 
 ***
 
-# Photo Requests
-## [How to Document things like Photo Requests, Photo Shoots and Scanning Projects when you have them.](https://github.com/fieldmuseum/EMu-Documentation/discussions/324)
+# [Photo Requests](https://github.com/fieldmuseum/EMu-Documentation/discussions/324)
 
 ***
 
