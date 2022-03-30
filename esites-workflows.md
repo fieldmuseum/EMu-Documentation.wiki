@@ -10,7 +10,7 @@
 
 ***
 
-[# How to Redact Locality and Lat/Long Data](https://github.com/fieldmuseum/EMu-Documentation/discussions/313)
+# [How to Redact Locality and Lat/Long Data](https://github.com/fieldmuseum/EMu-Documentation/discussions/313)
 
 ***
 
