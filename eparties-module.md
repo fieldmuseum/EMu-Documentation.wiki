@@ -34,6 +34,24 @@ The Parties module holds information about individuals, groups of individuals, a
 
 ***
 
+## Fields
+### Mandatory
+* 
+### Unique
+* 
+### Ditto Skip
+*
+### Insert Deafults
+*
+### Query Defaults
+
+***
+
+## Software Dependencies
+*
+
+***
+
 ## Resources -> Tools
 * [Search ORCiD](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/eparties/search_orcid)
 
