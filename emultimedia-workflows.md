@@ -42,8 +42,7 @@
 ***
 
 # Video
-## Footage / Media Backup (on FMNH Networked Storage)
-[Media Storage - guidelines for backing up on FMNH Networked Storage](https://github.com/fieldmuseum/EMu-Documentation/discussions/321)
+## Footage / Media Backup (on FMNH Networked Storage](https://github.com/fieldmuseum/EMu-Documentation/discussions/321)
 
 ## [Video Footage archive file format instructions](https://github.com/fieldmuseum/EMu-Documentation/discussions/322)
 
@@ -53,9 +52,11 @@
 
 # Photo Requests
 ## [How to Document things like Photo Requests, Photo Shoots and Scanning Projects when you have them.](https://github.com/fieldmuseum/EMu-Documentation/discussions/324)
+
 ***
 
 # [How and When to Create a URL multimedia record](https://github.com/fieldmuseum/EMu-Documentation/discussions/325)
+
 ***
 
 # [Searching documents in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/326)
