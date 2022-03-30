@@ -20,7 +20,23 @@ A record in the Bibliography module represents a single published (or publishabl
 * **Parent/Child -> Hierarchical**: Bibliography records below the Book, Journal level should always have a “Published In” “Parent” attachment, this will them auto-generate data in the following fields: Summary string (all parent record information, Including Book (BooTitle), Journal (JouAbreviatedTitle), Dates (ArtPublicationDates, ChaPublicationDates) Volumes, Issues and Editions). In Citation type records: Authors ( CitAuthors_tab, CitRole_tab) and the complete summary string.  In the Taxonomy record when a bibliography record is chosen as the Primary Citation and the field AutAuthorsSame = Yes, the CitAuthors_tab, CitRole_tab values autofill the appropriate Authors fields and roles on the Authors tab (AllAutTab).
 
 ***
+***
 ## Fields
+### Mandatory
+* 
+### Unique
+* 
+### Ditto Skip
+*
+### Insert Deafults
+*
+### Query Defaults
+
+***
+## Software Dependancies
+*
+
+***
 
 ***
 
