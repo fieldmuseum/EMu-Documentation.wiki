@@ -34,6 +34,31 @@ A Transaction module record represents the flow of specimens/Objects into and ou
 ## Record Structure: 
 Network; There are attachments to records of the same module (but different actions) but no hierarchy exists ie they are lateral attachments eg new Deaccession action can be attached to a Accession record.
 
+***
+
+## Fields
+### Mandatory
+* 
+### Unique
+* 
+### Ditto Skip
+*
+### Insert Deafults
+*
+### Query Defaults
+
+***
+
+## Software Dependencies
+*
+
+***
+
+## Resources -> Tools
+*
+
+***
+
 # STRUCTURAL CHANGES - Rationale
 ## Reason(s) for Change Request [version 3]
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
