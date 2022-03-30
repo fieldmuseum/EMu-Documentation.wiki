@@ -48,7 +48,7 @@ You can use them in combinations to fully document the place you are describing.
 ### Query Defaults
 
 ***
-## Software Dependancies
+## Software Dependencies
 *
 
 ***
