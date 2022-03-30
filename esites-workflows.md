@@ -1,4 +1,4 @@
-# (How to document Centroid lat lons](https://github.com/fieldmuseum/EMu-Documentation/discussions/310)
+# [How to document Centroid lat lons](https://github.com/fieldmuseum/EMu-Documentation/discussions/310)
 
 *** 
 
