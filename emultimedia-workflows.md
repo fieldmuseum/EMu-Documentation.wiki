@@ -104,8 +104,7 @@
 ***
 
 # EMu Admin access
-## FMNH Image Import into KE EMu
-[Backend scripts for Legacy Image Importer Functionality](https://github.com/fieldmuseum/EMu-Documentation/discussions/339)
+## [FMNH Image Import into KE EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/339)
 
 ## [Footage Log - Terminal Cheat Sheet](https://github.com/fieldmuseum/EMu-Documentation/discussions/340)
 
