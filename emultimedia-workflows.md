@@ -42,7 +42,7 @@
 ***
 
 # Video
-## Footage / Media Backup (on FMNH Networked Storage](https://github.com/fieldmuseum/EMu-Documentation/discussions/321)
+## [Footage / Media Backup (on FMNH Networked Storage](https://github.com/fieldmuseum/EMu-Documentation/discussions/321)
 
 ## [Video Footage archive file format instructions](https://github.com/fieldmuseum/EMu-Documentation/discussions/322)
 
@@ -83,7 +83,7 @@
 
 ***
 
-# (Google Cultural Institute](https://github.com/fieldmuseum/EMu-Documentation/discussions/332)
+# [Google Cultural Institute - GCI](https://github.com/fieldmuseum/EMu-Documentation/discussions/332)
 
 ***
 
