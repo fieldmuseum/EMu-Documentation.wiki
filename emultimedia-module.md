@@ -1,3 +1,6 @@
+# [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aemultimedia++) 
+# [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aemultimedia)
+
 # What does an emultimedia record represent? 
 A multimedia record is the place to link external files to EMu and add data about the files that make them searchable. These files can include things like images, videos, word docs, pdfs, etc. They do not include URLs or documents that are published and available through the bibliography module.
 
