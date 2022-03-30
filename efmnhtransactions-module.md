@@ -1,3 +1,6 @@
+# [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aefmnhtransactions++) 
+# [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aefmnhtransactions)
+
 # What does an efmnhtransactions record represent? 
 A Transaction module record represents the flow of specimens/Objects into and out of the museum.  It contains Acquisition (for Exhibitions), Accessions, some Deaccessions (if involved in a transfer of multiple objects/specimens out of museum) and Loans.
 
