@@ -1,27 +1,23 @@
-# [General Rights module standards]()
+# [General Rights module standards](https://github.com/fieldmuseum/EMu-Documentation/discussions/457)
 
 ***
 
-# [How to use a “Template” Rights record (for work produced by non-Field Museum creators)]()
+# [How to use a “Template” Rights record (for work produced by non-Field Museum creators)](https://github.com/fieldmuseum/EMu-Documentation/discussions/460)
 
 ***
 
-# [How to archive images of people with image release forms in EMu]()
+# [How to archive images of people with image release forms in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/459)
 
 ***
 
-# [When to use the “Public Domain/No Copyright” Rights record]()
+# [When to use the “Public Domain/No Copyright” Rights record](https://github.com/fieldmuseum/EMu-Documentation/discussions/462)
 
 ***
 
-# [Correspondence multimedia records]()
+# [How to archive signed Media Agreements](https://github.com/fieldmuseum/EMu-Documentation/discussions/465)
 
 ***
 
-# [How to archive signed Media Agreements]()
-
-***
-
-# [How to document Collecting Permits in EMu]()
+# [How to document Collecting Permits in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/466)
 
 ***
