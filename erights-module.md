@@ -83,7 +83,7 @@ A Rights Template - is used for generating one of the other types of Rights reco
 
  	e.g. (irn 224):  [Public Domain] - URL
 
-### LookupListNameXX (RigType) 
+### Rights Type (RigType) 
 #### = Copyright
 
 “(c)” + RigOwner.NamFullName + “ - “ + RigOtherNumber + Year from RigDate
