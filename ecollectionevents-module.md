@@ -41,6 +41,24 @@ There are no attachments to records of the same module.
 
 ***
 
+## Fields
+### Mandatory
+* 
+### Unique
+* 
+### Ditto Skip
+*
+### Insert Deafults
+*
+### Query Defaults
+
+***
+
+## Software Dependencies
+*
+
+***
+
 ## Resources -> Tools
 * NONE
 
