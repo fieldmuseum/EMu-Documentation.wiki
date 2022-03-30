@@ -1,3 +1,6 @@
+# [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aecatalogue++) 
+# [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aecatalogue)
+
 # What does a record in the Catalogue module represent?
 
 A catalogue record represents one identification history. For Natural History collections this includes type status. A record cannot be both a record of a single individual AND a record of multiple individuals at the same time.
