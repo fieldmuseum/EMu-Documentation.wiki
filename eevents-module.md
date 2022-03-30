@@ -70,12 +70,33 @@ If an Event record represents a Travelling Exhibit, each venue the exhibit trave
 ## Record Structure: 
 **_Parent/Child;_** linking to an event in the EveMasterEvent (Master Event) field will place an event above the current one. All events with the same Master Event will show in the EveSubEvents_tab (Sub Event) field.
 
-## Mandatory Fields
+***
+
+## Fields
+### Mandatory
 * EveEventNumber
 * EveEventTitle
 * EveTypeOfEvent 
 * EveEventDescription 
 * DatCommencementDate
+
+### Unique
+* 
+### Ditto Skip
+*
+### Insert Deafults
+*
+### Query Defaults
+
+***
+
+## Software Dependencies
+*
+
+***
+
+## Resources -> Tools
+*
 
 ***
 
