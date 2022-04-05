@@ -64,6 +64,7 @@ Multimedia records can have hierarchical (parent/child) structure for derivative
 * 7zip (https://www.7-zip.org/download.html) -- to .tar (similar to zip) a folder of files
 * Adobe Reader or Acrobat (https://get.adobe.com/reader/) -- to autoconvert pdf’s to txt
 * Ghostscript (\\filer01\emu\supporting_software) -- allows EMu to preview PDFs
+* K-Lite Codec Pack 1035 Basic -- for uploading .mov files
 
 ***
 
