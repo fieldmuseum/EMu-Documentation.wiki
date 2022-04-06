@@ -98,8 +98,11 @@ Summary String = ColCollaborationName
 ***
 
 # STRUCTUAL CHANGES - Rationale (Most recent first)
+
 ## Reason(s) for Change Request [version 0](https://docs.google.com/document/d/1SVa3fAmbOY28rwy0JQ8SXLHm2tErqTSE)
-Community proposal from Axiell User Special Interest Group to develop a specification for a standard eparties module that encompasses current and future needs.
+Community proposal from Axiell User Special Interest Group to develop a specification for a standard eparties module that encompasses current and future needs. 
+
+11 Oct 2021: [Original FMNH Rethinking the Parties Module document](https://docs.google.com/document/d/12huOIMxHPQfVga-RybxvNtqckWbqdGJxx1owUV_XAE4)
 
 ### Status
 * Version 8
