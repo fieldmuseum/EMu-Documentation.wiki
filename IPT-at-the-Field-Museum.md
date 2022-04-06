@@ -18,9 +18,11 @@ The data standard upon which the IPT is based is Darwin Core (Dwc) and data is p
 
 The Field Museums hosted resources are available through its IPT https://fmipt.fieldmuseum.org/ipt/
 
-* [How to update an FMNH ipt resource](https://docs.google.com/document/d/1ss-8VxaYz16jy0GLtf-YjZxmLUrqERlex37sP7q_9Kg) : **NEED UPDATING TO INCLUDE ADMIN json steps**
+* [How to update an FMNH ipt resource](https://docs.google.com/document/d/1ss-8VxaYz16jy0GLtf-YjZxmLUrqERlex37sP7q_9Kg)
+** WORKFLOW NEEDS UPDATING TO INCLUDE ADMIN json steps**
 
 * [Who has access to the IPT?](http://intranet.fieldmuseum.org/it/node/7247)
+
 * [FMNH IPT User Access and Permissions](http://intranet.fieldmuseum.org/it/node/7246)
 
 Department Cheat Sheets
