@@ -1,4 +1,4 @@
-# [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aeevents++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aeevents)
+# [FAQ]() | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aeevents++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aeevents)
 
 # What does an eevents record represent? 
 An Event record represents a discrete Field Museum operation, exhibit, work task, or project. Events have time and space boundaries (eg. commencement date, geographic/internal location/virtual), and may have Master/Sub relationships. Event records may have supporting collections objects, parties, venues, transactions/loans, and multimedia.
