@@ -53,7 +53,7 @@ You can use them in combinations to fully document the place you are describing.
 ***
 
 ## Resources -> Tools
-* [Search GeoLocate - County/City](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/esites/search_geolocate_countycity)
+* [Search GeoLocate - County/City](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/esites/search_geolocate_countycity.csv)
 * [Search GeoLocate - Precise Locality](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/esites/search_geolocate_preciselocality)
 
 ***
