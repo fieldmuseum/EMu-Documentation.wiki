@@ -20,10 +20,10 @@ Taxonomy records are used as a specimen “description” in the Catalogue, and 
 ***
 
 ## Record Types: 
-> ICZN | ICZN-P
-> ICN | ICBN-P | ICBN
-> Minerals
-> Meteorites
+* ICZN | ICZN-P
+* ICN | ICBN-P | ICBN
+* Minerals
+* Meteorites
 
 ***
 
