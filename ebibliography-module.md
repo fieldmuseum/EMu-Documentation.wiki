@@ -42,7 +42,11 @@ A record in the Bibliography module represents a single published (or publishabl
 ***
 
 ## Resources -> Tools
-*
+* [Resource Search JSTOR Title](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/ebibliography/eregistry_Resource_Search_JSTORtitle.csv)
+* [Search BHL title](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/ebibliography/eregistry_Search_BHL_title.csv)
+* [Search Google guid](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/ebibliography/eregistry_Search_Google_guid.csv)
+* [Search WorldCat title](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/ebibliography/eregistry_Search_Worldcat_title.csv)
+* [Search oclc](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/ebibliography/eregistry_Search_oclc.csv)
 
 ***
 
