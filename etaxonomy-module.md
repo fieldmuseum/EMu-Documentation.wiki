@@ -51,13 +51,15 @@ Taxonomy records are used as a specimen “description” in the Catalogue, and 
 ### Query Defaults
 
 ***
-Attachment Field Display Values
+
+## Attachment Field Display Values
+* AutBasionymAuthorsRef_tab.NamTaxonomicName
+* AutCombAuthorsRef_tab.NamTaxonomicName
 
 ***
 
 ## Software Dependencies
-* AutBasionymAuthorsRef_tab.NamTaxonomicName
-* AutCombAuthorsRef_tab.NamTaxonomicName
+*
 
 ***
 
