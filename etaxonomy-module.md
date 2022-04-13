@@ -64,7 +64,12 @@ Taxonomy records are used as a specimen “description” in the Catalogue, and 
 ***
 
 ## Resources -> Tools
-* NONE
+* [Search EOL](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/etaxonomy/eregistry_Search_EOL.csv)
+* [Search IPNI FamilyNo](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/etaxonomy/eregistry_Search_IPNI_familyNo.csv)
+* [Search IUCN RedList](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/etaxonomy/eregistry_Search_IUCN_RedList.csv)
+* [Search Sealifebase](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/etaxonomy/eregistry_Search_Sealifebase.csv)
+* [Search TROPICOS](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/etaxonomy/eregistry_Search_TROPICOS_plantname.csv)
+* [Search WORMS](https://github.com/fieldmuseum/EMu-Documentation/blob/master/registry/etaxonomy/eregistry_Search_WORMs.csv)
 
 ***
 
