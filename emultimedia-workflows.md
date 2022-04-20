@@ -99,8 +99,6 @@
 
 ## [How to Catalog Photogrammetry Image Sets in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/337)
 
-## [Uploading CT Scans](https://github.com/fieldmuseum/EMu-Documentation/discussions/338)
-
 ***
 
 # EMu Admin access
