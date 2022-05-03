@@ -29,10 +29,12 @@ Traveling shows contracts represented as a Transaction Record attached to the ap
 
 
 # Expeditions: 
-http://intranet.fieldmuseum.org/sites/default/files/ExpeditionDAMu.pdf
-Standardization Discussion:
+[intranet pdf](http://intranet.fieldmuseum.org/sites/default/files/ExpeditionDAMu.pdf)
+
+* Standardization Discussion:
 https://docs.google.com/document/d/1F8tBQLRZXOtGnmeNwWFYXUVHM61lRvg6-uKuT_yOWyY
-Web site Workflows:
+ 
+# Web site Workflows:
 How to set up an Event record for the philippines.fieldmuseum.org website
 Featured Projects on collections sites
 
