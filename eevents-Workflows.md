@@ -47,7 +47,7 @@ If you need to make a research project and its associated data and assets public
 https://docs.google.com/document/d/1JCAA45IlyLZJVBDb-XWqjPlcSMJPGTwwFMcMNGKZmnU
 
 * Research projects [googledoc](https://docs.google.com/document/d/1JCAA45IlyLZJVBDb-XWqjPlcSMJPGTwwFMcMNGKZmnU)
-> How to the published research data into EMu(https://docs.google.com/document/d/1dR5vcRaqt5eE7Rv8zbTiF6X6NxOKMs50ZJuB7uDQ5TQ)
+> How to get published research data into EMu [googledoc](https://docs.google.com/document/d/1dR5vcRaqt5eE7Rv8zbTiF6X6NxOKMs50ZJuB7uDQ5TQ)
 
 # Elemental Analysis Facility - Analysis Records  
 Used by: EAF Lab staff, Anthropology
