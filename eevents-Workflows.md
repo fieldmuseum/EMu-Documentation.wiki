@@ -44,9 +44,7 @@ Create a group and attach to Associated Records field on Event 2 tab.  Given tha
 # How to Document a Research Project
 If you need to make a research project and its associated data and assets public (for example for inclusion in a publication. Follow this workflow:
 
-https://docs.google.com/document/d/1JCAA45IlyLZJVBDb-XWqjPlcSMJPGTwwFMcMNGKZmnU
-
-* Research projects [googledoc](https://docs.google.com/document/d/1JCAA45IlyLZJVBDb-XWqjPlcSMJPGTwwFMcMNGKZmnU)
+* How document a research projects [googledoc](https://docs.google.com/document/d/1JCAA45IlyLZJVBDb-XWqjPlcSMJPGTwwFMcMNGKZmnU)
 > How to get published research data into EMu [googledoc](https://docs.google.com/document/d/1dR5vcRaqt5eE7Rv8zbTiF6X6NxOKMs50ZJuB7uDQ5TQ)
 
 # Elemental Analysis Facility - Analysis Records  
