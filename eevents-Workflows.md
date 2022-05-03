@@ -1,27 +1,31 @@
 # How to document annual special events at the Museum.
 Used by: Action, Photo Archives
-https://docs.google.com/document/d/1p0ujGf8ihyuGI8izuFBJfZenJEcOZsLpuiTvH1APQs8/edit#heading=h.r0mwvk5tr8ja
+[googledoc](https://docs.google.com/document/d/1p0ujGf8ihyuGI8izuFBJfZenJEcOZsLpuiTvH1APQs8/edit#heading=h.r0mwvk5tr8ja)
 
 # A Guide to the Wonderful World of EMu
 Used by: Exhibits Development:
-Location: http://intranet.fieldmuseum.org/sites/default/files/exhibitions_emu_guide_1-9-18.doc
+Location: [intranet word doc](http://intranet.fieldmuseum.org/sites/default/files/exhibitions_emu_guide_1-9-18.doc)
 In Use? : Yes
 
 # Exhibits Registration:
-http://intranet.fieldmuseum.org/sites/default/files/WCE_KEmu_Workflow.pdf
+[googledoc](http://intranet.fieldmuseum.org/sites/default/files/WCE_KEmu_Workflow.pdf)
 Traveling shows contracts represented as a Transaction Record attached to the appropriate eevent record.
 
 # Anthropology:
-http://intranet.fieldmuseum.org/sites/default/files/documenting_anthropology_events_in_emu_20160714.pdf (This is being updated 10/24/18)
+[intranet pdf](http://intranet.fieldmuseum.org/sites/default/files/documenting_anthropology_events_in_emu_20160714.pdf) This is being updated 10/24/18
 
 # General: 
-(http://intranet.fieldmuseum.org/emu/node/6287 )
-How to attach Multimedia records to an Event record? 
-if < 25 records, attach on the Multimedia tab
-if 25+ records, make a Group, share it, and attach it on the Event 2 tab
-How to Catalogue Media Projects (e.g., Edited Videos, Raw Footage)
-(what are special circumstances -- e.g., Web projects)
-Events Prefix assignment rules
+(http://intranet.fieldmuseum.org/emu/node/6287)
+
+# How to attach Multimedia records to an Event record? 
+* if < 25 records, attach on the Multimedia tab
+* if 25+ records, make a Group, share it, and attach it on the Event 2 tab
+
+
+# How to Catalogue Media Projects
+* Edited Videos [Intranet pdf](http://intranet.fieldmuseum.org/sites/default/files/VideosDAMu.pdf)
+* Raw Footage [Intranet pdf](http://intranet.fieldmuseum.org/sites/default/files/RawFootageDAMu.pdf)
+* Events Prefix assignment rules [Intranet page](http://intranet.fieldmuseum.org/emu/node/6022)
 
 
 # Expeditions: 
