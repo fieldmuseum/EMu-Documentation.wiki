@@ -1,3 +1,6 @@
+# [How to Enter Data into the Narratives Module - Anthropology](https://docs.google.com/document/d/0B3JKGzq-gXhvY2FfNFlOVmg3LU9oUUFCRzk5VjNKTTl4WEVr)
+***
+
 # [Rapid Inventories in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/292)
 
 ***
