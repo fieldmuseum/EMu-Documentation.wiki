@@ -10,6 +10,10 @@
 
 ***
 
+(Creating basic Narratives for Field Guides - for Volunteers)[https://docs.google.com/document/d/1PDP8SbsaW6R3NwOP3ZBhZJpgtDfCBBtIw0dMtJ5wslQ]
+
+***
+
 # [How to Paste formatted text in the Narratives Field (2 tabs.)](https://github.com/fieldmuseum/EMu-Documentation/discussions/293)
 
 ***
