@@ -1,4 +1,4 @@
-# [Interviews in EMu - 2015](https://drive.google.com/file/d/18sk5Fuhu0WzCWeFkr1Ntpv3JgEMMOQpk/view?usp=sharing)
+# [Interviews in EMu - 2015](https://github.com/fieldmuseum/EMu-Documentation/discussions/577)
 
 ***
 
