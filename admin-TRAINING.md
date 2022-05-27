@@ -1,3 +1,7 @@
+# rights
+* [Multimedia + Licenses in EMu - The how to bit](https://docs.google.com/presentation/d/1lVCeOL8cDSk1oqU-5kOrAzCyz89e_H_HldpSC1f0KdE/)
+
+
 # github
 * [Basics and an introduction to EMu on github](https://github.com/fieldmuseum/EMu-Documentation/discussions/542)
 
