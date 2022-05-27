@@ -1,4 +1,4 @@
-# [How to put a Standard Media Agreement in EMu](https://docs.google.com/document/d/1C-U9iwm-nr7epO5L16vcj1xc6OVTusZKa5rZfgv7RNo)
+# [How to put a Standard Media Agreement in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/589)
 
 ***
 
