@@ -6,7 +6,7 @@
 
 *** 
 
-# [General Rights module standards](https://github.com/fieldmuseum/EMu-Documentation/discussions/457)
+# [General info about public domain](https://github.com/fieldmuseum/EMu-Documentation/discussions/457)
 
 ***
 
