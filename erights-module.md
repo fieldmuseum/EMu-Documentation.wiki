@@ -26,8 +26,7 @@ A Rights Template - is used for generating one of the other types of Rights reco
 * Possession Permit
 * Restricted Collecting Permit
 
-Useful rights records can be found here:
-
+There is more information on when and how to create new rights records [here](https://github.com/fieldmuseum/EMu-Documentation/discussions/588)
 
 ***
 
