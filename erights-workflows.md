@@ -1,4 +1,4 @@
-# [How to document a Release Form for images of people in EMu](https://docs.google.com/document/d/1xens8hha4yYjNtw2Nhkn6LmWe_1VqvDz51aLpHTiiOI)
+# [How to document a Release Form for images of people in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/459)
 
 *** 
 
