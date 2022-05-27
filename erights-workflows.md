@@ -1,3 +1,7 @@
+# [How to document a Release Form for images of people in EMu](https://docs.google.com/document/d/1xens8hha4yYjNtw2Nhkn6LmWe_1VqvDz51aLpHTiiOI)
+
+*** 
+
 # [General Rights module standards](https://github.com/fieldmuseum/EMu-Documentation/discussions/457)
 
 ***
