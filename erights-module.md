@@ -3,14 +3,14 @@
 # What does an erights record represent? 
 A Rights record represents the legal or ethical documentation related to a given set of museum work or collections (For help with legal terms, consider [this help doc](http://intranet.fieldmuseum.org/sites/default/files/LegaleseDefinitionsforEMu_0.pdf). A rights record can represent one of the following:
 
-* An Agreement - an MOU or non-copyright agreement
-* That something is copyrighted by someone, and accompanied by a usage-license including non-exclusive licenses.
+* **An Agreement** - an MOU or non-copyright agreement
+* **That something is copyrighted by someone**, and accompanied by a usage-license including non-exclusive licenses.
    (e.g. irn 46 for “(c) Field Museum - CC BY-NC”)
-* A Permit - for permits that accompany transactions, exhibitions, projects, etc. 
+* **A Permit** - for permits that accompany transactions, exhibitions, projects, etc. 
    (e.g., irn’s 678 - 699)
-* That something is Public Domain - for records in the public domain/not under copyright
-* Restrictions - to document cultural or other restrictions or specify internal use only.
-* TK Label - Traditional Knowledge Labels.
+* **That something is Public Domain** - for records in the public domain/not under copyright
+* **Restrictions **- to document cultural or other restrictions or specify internal use only.
+* **TK Label** - [Traditional Knowledge Labels](https://localcontexts.org/).
 
 A Rights Template - is used for generating one of the other types of Rights records specified above.
  
