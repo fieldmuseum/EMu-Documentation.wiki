@@ -1,4 +1,4 @@
-# rights
+# erights
 * Multimedia + Licenses in EMu - The how to bit
 * * [google slides](https://docs.google.com/presentation/d/1lVCeOL8cDSk1oqU-5kOrAzCyz89e_H_HldpSC1f0KdE/)
 * * [pdf](https://drive.google.com/file/d/1DNeCqPj93Qizcmijm2YGlPr3aEUceXhm/view)
