@@ -4,8 +4,7 @@ EMu is FMNHs centralized collection management and DAM system used by staff in R
 The database is located on a server in the Technology Department data center and is accessed via a locally saved client on the users desktop computer. Currently there is no support by KE for running EMu natively on Macs, however the Technology Department supports [use of EMu on Macs via Parallels and VMWare](http://intranet.fieldmuseum.org/emu/node/5707).
 
 # Roles
-
-**Vendor ** [Ke/Axiell](http://www.kesoftware.com/)
+**Vendor** [Ke/Axiell](http://www.kesoftware.com/)
 **PP - Point Person.** Technology Department permanent staff member responsible for management of EMu and its associated systems.
 **DA - Departmental Administrator.** Non-Technology Department permanent staff member with registry level training in the use of EMu. Must have undergone formal EMu training either from Ke or the PP and be authorised by the PP, IT Admins and other DA's .
 **PU - Power User.** Non-Technology Department personnel with advanced knowledge and training in the use of EMu at a departmental level. Has undergone formal EMu training either from Axiell, IT Admins or the PP.
