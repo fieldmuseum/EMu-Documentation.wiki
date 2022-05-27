@@ -1,4 +1,8 @@
-# [How to document a Release Form for images of people in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/459)
+# [How to put a Standard Media Agreement in EMu](https://docs.google.com/document/d/1C-U9iwm-nr7epO5L16vcj1xc6OVTusZKa5rZfgv7RNo)
+
+***
+
+# [Documenting a Release Form for images of people in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/459)
 
 *** 
 
