@@ -1,6 +1,6 @@
 # ecatalogue
 
-Parasite TCN Workshop: Standardizing ‘Resource Relationship’ Fields in EMu [Fables of the How’s & Where’s](https://docs.google.com/presentation/d/1GTOlor70QCrMgKhLKqFbPmS-exuYCPnA-F0wce8AwAc)
+* Parasite TCN Workshop: Standardizing ‘Resource Relationship’ Fields in EMu [Fables of the How’s & Where’s](https://docs.google.com/presentation/d/1GTOlor70QCrMgKhLKqFbPmS-exuYCPnA-F0wce8AwAc)
 
 
 # erights
