@@ -22,5 +22,30 @@ A catalogue record represents one identification history. For Natural History co
 
 
 
+***
+
+# STRUCTURAL CHANGES: Rationale
+## Reason(s) for Change Request [[version 1.4](https://docs.google.com/document/d/1I0f-nP-LWfEogEmOo0ird8LPBRzgRxf_gEq3wqGrM5Y)]
+Development of a clientwide relationships tab to accommodate the related resources DwC extension.
+
+### Status
+* Version 5.1
+* Funded - In Live
+* FMNH Specific customisation
+
+## Details
+* Resource Relationship Extension Statement of Work Version 1.4
+The work required to provide a generic implementation of the Darwin Core Resource Relationship Extension along with specific changes required by FMNH, NMNH and MPM can be broken down into the following sections:
+* * Add DwC tabs to base Natural History catalogue (Generic - FMNH, NMNH)
+* * Add DwC tabs and back-end fields to Darwin Core module
+* * Add Relationship tab to base Natural History catalogue
+* * Customise Relationship tab for Parent/Child link (Specific) (No longer required)
+* * Add client-side fields outside the DwC standard (Generic/Specific?)
+* * Add client-side logic for Relationships tab (Generic/Specific)
+* * Add new fields to each back-end catalogue (Specific)
+* * Add server-side logic to each back-end catalogue (Specific)
+
+
+
 
 
