@@ -29,12 +29,15 @@ A catalogue record represents one identification history. For Natural History co
 * Development of a client-wide relationships tab to accommodate the related resources DwC extension.
 
 ### Status
-* Version 5.1
+* Version 5.1 / 6.2
 * Funded - In Live
 * FMNH Specific customisation
 
 ## Details
 Provide a generic implementation of the Darwin Core Resource Relationship Extension along with specific changes required by FMNH, NMNH and MPM for the TPT TCN. 
+
+All work will be carried out on the latest source code version of EMu. The current release is EMu 6.2. Hence FMNH, NMNH and MPM will be required to upgrade to EMu 6.2 to have the work incorporated. FMNH have indicated that due to current undertakings they are unable to upgrade to EMu 6.2. In order to implement the client changes for FMNH the Natural History Catalogue changes will have to be back ported to EMu 5.1.
+
 * Add DwC tabs to base Natural History catalogue (Generic - FMNH, NMNH)
 * Add DwC tabs and back-end fields to Darwin Core module
 * Add Relationship tab to base Natural History catalogue
