@@ -1,3 +1,7 @@
+# EMu and Arc at the Field Museum
+Used by: All
+[googledoc](https://docs.google.com/document/d/1GOA3xs4HbvTb0-Enbnvha_jUNypl-rCBqYqCfY_03U8)
+
 # How to document annual special events at the Museum.
 Used by: Action, Photo Archives
 [googledoc](https://docs.google.com/document/d/1p0ujGf8ihyuGI8izuFBJfZenJEcOZsLpuiTvH1APQs8/edit#heading=h.r0mwvk5tr8ja)
