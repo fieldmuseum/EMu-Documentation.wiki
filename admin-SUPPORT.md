@@ -1,7 +1,7 @@
 # Summary
 EMu is FMNHs centralized collection management and DAM system used by staff in Research, Collections (Anthropology, Botany, Geology, Zoology, Library, Photo Archives) and Action Centers as well as the Exhibitions departments. It provides those staff with a tool for the physical management of the collection (recording storage locations, loan/shipping information), as well as intellectual control of information about the objects (identifications, provenance, publications, and other research). As the primary media archive it provides a tool for the documentation, storage and backup of museum owned and licensed digital assets ([more information on media rights in EMu](https://github.com/fieldmuseum/EMu-Documentation/wiki/erights-module)).
 
-The database is located on a server in the Technology Department data center and is accessed via a locally saved client on the users desktop computer. Currently there is no support by KE for running EMu natively on Macs, however the Technology Department supports [use of EMu on Macs via Parallels and VMWare](http://intranet.fieldmuseum.org/emu/node/5707).
+The database is located on a server in the Technology Department data center and is accessed via a locally saved client on the users desktop computer. Currently there is no support by KE for running EMu natively on Macs, however the Technology Department recommends the use of EMu on Macs via the [Institutional Virtual Machines] (https://github.com/fieldmuseum/EMu-Documentation/discussions/419)( only in certain limited circumstances via Parallels and VMWare].
 
 # Roles
 1. **Vendor** [Ke/Axiell](http://www.kesoftware.com/)
