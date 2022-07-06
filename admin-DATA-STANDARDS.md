@@ -31,9 +31,8 @@ The Latimer Core (lc) collection descriptions standard will be a successor to th
 * Module: ecatalogue
 * Rationalise existing Relationship Tab and fields for use in the [Terrestrial Parasite Tracker NSF Funded Project](https://drive.google.com/file/d/1RpjHP7PZoadhlVN_j6TY00gzuZqRNXhn/view?usp=sharing)
 
-## Reason(s) for Change Request: estandards module
+## Reason(s) for Change Request: [estandards module version 1](https://docs.google.com/document/d/180fR6qG7haDGJWQiBcXQr9mIuOvrsreU)
 
-**CURRENT** [version 1](https://docs.google.com/document/d/180fR6qG7haDGJWQiBcXQr9mIuOvrsreU)
 ### Status
 * Version 8.2
 * Funded - In Development
