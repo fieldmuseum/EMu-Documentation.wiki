@@ -37,7 +37,7 @@ The Latimer Core (lc) collection descriptions standard will be a successor to th
 * Version 8.2
 * Funded - In Development (Available to all EMu Clients)
 * [Axiell-Ideas: Aha #48](https://emu.ideas.aha.io/ideas/EMU-I-48)
-* [version 0](https://docs.google.com/document/d/1phsu87Ko553Hgtm79-x-ZG9Ev9vZ1ygTce3asQh2m1I) **DEPRECATED**
+* [version 0](https://docs.google.com/document/d/1phsu87Ko553Hgtm79-x-ZG9Ev9vZ1ygTce3asQh2m1I) Status: DEPRECATED 2022
 * * Rationale: Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/standards/dwc/) in the catalogue fields to reflect the most recent ratified version of the Darwin Core standard.
 
 
