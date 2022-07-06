@@ -17,6 +17,11 @@
 - Davinci/Dell Compellent SAN
 - Filer02/Nasuni NF440-11 Gen2
 
+
+# Current OS
+* Ubuntu 18.04.5 LTS (GNU/Linux 4.15.0-144-generic x86_64)
+
+
 # Current Server Specifications
 
 ## shackleton - Purchased 2020
