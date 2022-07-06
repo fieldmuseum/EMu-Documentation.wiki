@@ -67,7 +67,7 @@
 * Hard Drive: 50GB Solid State Drive SATA Mainstream 2.5in HotPlug Hard Drive (341-9356)
 * Hard Drive Controller: PERC 6/i SAS RAID Controller 2x4 Connectors, Internal, PCIe256MB Cache, x8 Chassis (341-8712)
 
-** Additional Storage Products:**
+**Additional Storage Products:**
 * 50GB Solid State Drive SATA Mainstream 2.5in HotPlug Hard Drive (341-9356)
 * RAID 5 for H700 or PERC 6/i Controllers, SSD Hard Drives (341-9147)
 * Sliding Ready Rails With CableManagement Arm (330-3477)
