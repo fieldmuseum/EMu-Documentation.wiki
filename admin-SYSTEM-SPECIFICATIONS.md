@@ -50,8 +50,9 @@
 
 
 
-# Past Server Specifications
-## shackleton - Purchased 2016
+# Past Specifications
+## Servers
+### shackleton - Purchased 2016
 
 * PowerEdge R730 Server (210-ACXU) 1
 * PowerEdge R730/R730xd Motherboard (591-BBCH) 1
@@ -85,7 +86,7 @@
 * Standard Heatsink for PowerEdge R730/R730xd (374-BBHM) 1
 * Standard Heatsink for PowerEdge R730/R730xd (374-BBHM) 1
 
-## cornelia - Purchased 2010
+### cornelia - Purchased 2010
 
 * Manufacturer/Model: Dell R510
 * Support contract: Dell Enterprise Support
@@ -119,7 +120,7 @@
 * Qlogic 2460 4GB Optical Fiber Channel HBA, PCI-E Card (341-9093) - Quantity 2
 
 
-## fmnhdigir - Purchased 2008
+### fmnhdigir - Purchased 2008
 
 * Base Unit: Processor: Quad Core Xeon E5430 Processor2x6MB Cache, 2.66GHz, 1333MHz FSB, PE2950 (223-4489)
 * Memory: 4GB 667MHz (4X1GB), Dual Ranked Fully Buffered DIMMs (311-6154)
@@ -146,8 +147,8 @@
 * Mission Critical Package: 4-Hour 7x24 On-Site Service with Emergency Dispatch, Initial Year (987-2830)
 
 
-# Past Storage Solution
-## Davinci/Dell Compellent SC040 - Purchased 2011
+## Past Storage Solution
+### Davinci/Dell Compellent SC040 - Purchased 2011
 * Storage device used for EMu Multimedia, Field Museum File Storage, VMWare Datastore
 * 9 Drive enclosures controlled by two SC040 controllers in primary/secondary redundancy
 * 124TB of usable space
