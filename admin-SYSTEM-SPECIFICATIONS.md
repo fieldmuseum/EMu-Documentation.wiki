@@ -42,6 +42,13 @@
 * 300GB 6GB SAS 10K RPM HD: Cisco Systems - Part#: UCS-EZ7-300GB-HDD1
 * UCS 785GB MLC FUSION IODR 2 FOR C-SERIES: Cisco Systems - Part#: UCSC-F-FIO-785M=
 
+## SAN/Network Storage:
+
+* Filer02/Nasuni NF-440-11 Gen2 - Purchased 2015
+* Hybrid Cloud storage device used for EMu Multimedia (currently 24TB)
+* 1 Local server with 10TB of local cache and cloud snapshots taken every 4 hrs after 6PM to 6AM
+
+
 
 # Past Server Specifications
 ## shackleton - Purchased 2016
@@ -139,5 +146,11 @@
 * Mission Critical Package: 4-Hour 7x24 On-Site Service with Emergency Dispatch, Initial Year (987-2830)
 
 
+# Past Storage Solution
+## Davinci/Dell Compellent SC040 - Purchased 2011
+* Storage device used for EMu Multimedia, Field Museum File Storage, VMWare Datastore
+* 9 Drive enclosures controlled by two SC040 controllers in primary/secondary redundancy
+* 124TB of usable space
+* Required external 3rd party backup array (Exagrid)
 
 
