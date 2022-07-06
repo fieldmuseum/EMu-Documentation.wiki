@@ -147,7 +147,7 @@
 * Mission Critical Package: 4-Hour 7x24 On-Site Service with Emergency Dispatch, Initial Year (987-2830)
 
 
-## Past Storage Solution
+## Storage
 ### Davinci/Dell Compellent SC040 - Purchased 2011
 * Storage device used for EMu Multimedia, Field Museum File Storage, VMWare Datastore
 * 9 Drive enclosures controlled by two SC040 controllers in primary/secondary redundancy
