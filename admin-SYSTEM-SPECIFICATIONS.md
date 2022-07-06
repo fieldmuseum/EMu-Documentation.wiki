@@ -67,12 +67,12 @@
 * Hard Drive: 50GB Solid State Drive SATA Mainstream 2.5in HotPlug Hard Drive (341-9356)
 * Hard Drive Controller: PERC 6/i SAS RAID Controller 2x4 Connectors, Internal, PCIe256MB Cache, x8 Chassis (341-8712)
 
-*** Additional Storage Products: **
+** Additional Storage Products:**
 * 50GB Solid State Drive SATA Mainstream 2.5in HotPlug Hard Drive (341-9356)
 * RAID 5 for H700 or PERC 6/i Controllers, SSD Hard Drives (341-9147)
 * Sliding Ready Rails With CableManagement Arm (330-3477)
 
-*** Service:** 
+**Service:** 
 * Mission Critical Package: 4-Hour 7x24 On-Site Service with Emergency Dispatch, 2 Year Extended (992-8162)
 * ProSupport for IT: 7x24 HW / SW Tech Support and Assistance for Certified IT Staff, 3 Year (992-8352)
 * Mission Critical Package: 4-Hour 7x24 On-Site Service with Emergency Dispatch, Initial Year (993-2200)
@@ -80,7 +80,7 @@
 * Dell Hardware Limited Warranty Extended Year (993-8458)
 * MISSION CRITICAL PACKAGE: Enhanced Services, 3 Year (993-8518)
 
-*** Misc: **
+**Misc:**
 * High Output Power Supply Redundant, 870W (330-3475)
 * Power Cord, NEMA 5-15P to C13, 15 amp, wall plug, 10 feet / 3 meter (310-8509) - Quantity 2
 * 50GB Solid State Drive SATA Mainstream 2.5in HotPlug Hard Drive (341-9356) - Quantity 4
