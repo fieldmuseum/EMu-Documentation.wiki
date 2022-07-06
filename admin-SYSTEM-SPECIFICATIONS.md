@@ -17,6 +17,26 @@
 - Davinci/Dell Compellent SAN
 - Filer02/Nasuni NF440-11 Gen2
 
+# Current Server Specifications
+
+## shackleton - Purchased 2020
+* HPE ProLiant DL380 Gen10
+* 2 processors - Intel(R) Xeon(R) Gold 5220 CPU @ 2.20GHz - 18 cores; 36 threads
+* 512 GB DDR4 2666MHz ram
+* Adapter 1 - HPE Eth 10/25Gb 2p 640FLR-SFP28 Adapter
+* Adapter 2 - HPE Ethernet 10Gb 2-port 562SFP+ Adapter
+* Bonded connection to switch providing 40Gb throughput
+
+## ross - Purchased 2014
+* CTO UCS C240 M3 SFF W/O CPU MEM HD PCIE: Cisco Systems - Part#: UCSC-C240-M3S
+* 3.50 GHZ E5-2643 V2/130W 6C/25MB CACHE: Cisco Systems - Part#: UCS-CPU-E52643B
+* 32GB DDR3-1866-MHZ LR DIMM/PC3-14900: Cisco Systems - Part#: UCS-ML-1X324RZ-A
+* MEGARAID 9271 W/ 2 X4 INT SAS PORTS: Cisco Systems - Part#: UCS-RAID9271CV-8I
+* CTO QLOGIC QLE2562 8GB DUAL PT FC HBA: Cisco Systems - Part#: N2XX-AQPCI05
+* CTO 650W POWER SUPPLY FOR C-SERIES RACK: Cisco Systems - Part#: UCSC-PSU-650W
+* 300GB 6GB SAS 10K RPM HD: Cisco Systems - Part#: UCS-EZ7-300GB-HDD1
+* UCS 785GB MLC FUSION IODR 2 FOR C-SERIES: Cisco Systems - Part#: UCSC-F-FIO-785M=
+
 
 # Past Server Specifications
 ## shackleton - Purchased 2016
