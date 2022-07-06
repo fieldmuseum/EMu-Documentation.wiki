@@ -22,7 +22,7 @@
 ## OS
 * Ubuntu 18.04.5 LTS (GNU/Linux 4.15.0-144-generic x86_64)
 
-## Server Specifications
+## Servers
 
 ### shackleton - Purchased 2020
 * HPE ProLiant DL380 Gen10
