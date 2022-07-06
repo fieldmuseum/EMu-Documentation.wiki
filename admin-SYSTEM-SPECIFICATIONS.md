@@ -10,7 +10,8 @@
 - Ross (2016 - present)
 
 ## EMu IPT Server:  
-- fmnh-digir (vm)
+- fmnh-digir
+- fmnh-ipt
 
 ## SAN/Network Storage:  
 - Davinci/Dell Compellent SAN
