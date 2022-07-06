@@ -31,15 +31,15 @@ The Latimer Core (lc) collection descriptions standard will be a successor to th
 * Module: ecatalogue
 * Rationalise existing Relationship Tab and fields for use in the [Terrestrial Parasite Tracker NSF Funded Project](https://drive.google.com/file/d/1RpjHP7PZoadhlVN_j6TY00gzuZqRNXhn/view?usp=sharing)
 
-## Reason(s) for Change Request Updates to the functionality that EMu uses to generate standardised data
+## Reason(s) for Change Request: estandards module
 
-**CURRENT**[estandards module - version 1](https://docs.google.com/document/d/180fR6qG7haDGJWQiBcXQr9mIuOvrsreU)
+**CURRENT** [version 1](https://docs.google.com/document/d/180fR6qG7haDGJWQiBcXQr9mIuOvrsreU)
 ### Status
 * Version 8.2
 * Funded - In Development
 * [Axiell-Ideas: Aha #48](https://emu.ideas.aha.io/ideas/EMU-I-48)
 
-**PREVIOUS**[estandards module - version 0](https://docs.google.com/document/d/1phsu87Ko553Hgtm79-x-ZG9Ev9vZ1ygTce3asQh2m1I)
+**PREVIOUS** [version 0](https://docs.google.com/document/d/1phsu87Ko553Hgtm79-x-ZG9Ev9vZ1ygTce3asQh2m1I)
 Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/standards/dwc/) in the catalogue fields to reflect the most recent ratified version of the Darwin Core standard.
 ### Status
 * **DEPRECATED**
