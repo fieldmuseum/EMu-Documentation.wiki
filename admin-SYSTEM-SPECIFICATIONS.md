@@ -152,7 +152,6 @@
 - fmnh-ipt
 
 ## SAN/Network Storage
-- Davinci/Dell Compellent SAN
 - Filer02/Nasuni NF440-11 Gen2
-
+- Davinci/Dell Compellent SAN
 
