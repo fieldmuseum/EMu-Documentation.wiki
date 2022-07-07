@@ -1,23 +1,3 @@
-# Historical Overview
-## EMu Servers
-- Toby (pre 2014)
-- Ross (2014 - 2016)
-- Shackleton (2016 - present)
-
-## EMu Web Servers
-- emuweb
-- Cornelia
-- Ross (2016 - present)
-
-## EMu Data Sharing Servers 
-- fmnh-digir
-- fmnh-ipt
-
-## SAN/Network Storage
-- Davinci/Dell Compellent SAN
-- Filer02/Nasuni NF440-11 Gen2
-
-
 # Current Systems Specifications
 ## OS
 * Ubuntu 18.04.5 LTS (GNU/Linux 4.15.0-144-generic x86_64)
@@ -153,5 +133,26 @@
 * 9 Drive enclosures controlled by two SC040 controllers in primary/secondary redundancy
 * 124TB of usable space
 * Required external 3rd party backup array (Exagrid)
+
+***
+
+# Historical Overview
+## EMu Servers
+- Toby (pre 2014)
+- Ross (2014 - 2016)
+- Shackleton (2016 - present)
+
+## EMu Web Servers
+- emuweb
+- Cornelia
+- Ross (2016 - present)
+
+## EMu Data Sharing Servers 
+- fmnh-digir
+- fmnh-ipt
+
+## SAN/Network Storage
+- Davinci/Dell Compellent SAN
+- Filer02/Nasuni NF440-11 Gen2
 
 
