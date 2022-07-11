@@ -14,5 +14,7 @@
 
 ***
 
+# [Creating, Updating and Cleaning Site Records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q)
+
 # Proposed Workflows
 ## [How to Handle Non-collection Sites - document, post-dev](https://github.com/fieldmuseum/EMu-Documentation/discussions/314)
