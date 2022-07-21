@@ -18,7 +18,7 @@
 
 ***
 
-# [Country Codes](https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA)
+# [Country Name equivalents - Working document](https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA)
 
 # Proposed Workflows
 ## [How to Handle Non-collection Sites - document, post-dev](https://github.com/fieldmuseum/EMu-Documentation/discussions/314)
