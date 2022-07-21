@@ -16,5 +16,9 @@
 
 # [Creating, Updating and Cleaning Site Records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q)
 
+***
+
+# [Country Codes](https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA)
+
 # Proposed Workflows
 ## [How to Handle Non-collection Sites - document, post-dev](https://github.com/fieldmuseum/EMu-Documentation/discussions/314)
