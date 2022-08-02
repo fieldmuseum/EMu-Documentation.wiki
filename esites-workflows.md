@@ -16,9 +16,9 @@
 
 # [Creating, Updating and Cleaning Site Records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q)
 
-## [Filling in the UTM fields](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.b68vfsb4mmwc)
+1. ## [Filling in the UTM fields](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.b68vfsb4mmwc)
 
-## [Uncertainty](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.hvff9zzca30d)
+2. ## [Uncertainty](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.hvff9zzca30d)
 
 ## [The OLD Locality Tab(s)](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.s28ho5f76ukb)
 
