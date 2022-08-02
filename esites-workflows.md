@@ -16,22 +16,22 @@
 
 # [Creating, Updating and Cleaning Site Records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q)
 
-1. ## [Filling in the UTM fields](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.b68vfsb4mmwc)
+## [Filling in the UTM fields](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.b68vfsb4mmwc)
 
-2. ## [Uncertainty](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.hvff9zzca30d)
+## [Uncertainty](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.hvff9zzca30d)
 
 ## [The OLD Locality Tab(s)](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.s28ho5f76ukb)
 
 ## [Precise Locality records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.n7fc3b67b8bn)
 
 ## [City/Town records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.6jky863cwbe5)
-### [If you know that there is a city or town close to the site you want to document](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.pwushq8g250q)
-### [If the site you wish to document is a precise place in a city or town](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.3bm8xah728i8)
-### [If all you know is the name of the town or city.](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.8fgqco1yym55)
+* ### [If you know that there is a city or town close to the site you want to document](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.pwushq8g250q)
+* ### [If the site you wish to document is a precise place in a city or town](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.3bm8xah728i8)
+* ### [If all you know is the name of the town or city.](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.8fgqco1yym55)
 
 ## [Island/Island Group records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.xwvk1oz7ur76)
-### [Islands Only](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.wj4hwleu4j9j)
-### [Precise Locality with Island parent](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.vobxbfuzk959)
+* ### [Islands Only](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.wj4hwleu4j9j)
+* ### [Precise Locality with Island parent](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.vobxbfuzk959)
 
 ## [Rivers and Drainage Basins](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.8si6f6b1n581)
 ### Creating a new river record
