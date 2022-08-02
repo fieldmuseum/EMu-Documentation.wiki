@@ -34,15 +34,15 @@
 * ### [Precise Locality with Island parent](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.vobxbfuzk959)
 
 ## [Rivers and Drainage Basins](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.8si6f6b1n581)
-### Creating a new river record
-### Adding a river to a Precise Locality
+* ### Creating a new river record
+* ### Adding a river to a Precise Locality
 
 ## [Master records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.2zftqxjvxvfc)
-### [Searching for master records to use as parents](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.137ewgfbl66j)
+* ### [Searching for master records to use as parents](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.137ewgfbl66j)
 
 ## [Site Synonymy](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.aux68lr9iqu1)
-### [A place gets a new name - Historic](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.7oh9od1qabnt)
-### [Documenting names of equal status - Alternate](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.6iwshu4kpqpn)
+* ### [A place gets a new name - Historic](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.7oh9od1qabnt)
+* ### [Documenting names of equal status - Alternate](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.6iwshu4kpqpn)
 
 ***
 
