@@ -1,4 +1,4 @@
-Testing separate sidebars for each module
+# esites Documentation
 
-* [esites module](https://github.com/fieldmuseum/EMu-Documentation/wiki/esites-module)
+* [esites module overview](https://github.com/fieldmuseum/EMu-Documentation/wiki/esites-module)
 * [esites workflows](https://github.com/fieldmuseum/EMu-Documentation/wiki/esites-workflows)
