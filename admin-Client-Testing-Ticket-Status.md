@@ -30,4 +30,5 @@
 | --- | --- | --- | --- | --- |
 | FMNH-180 | OPEN | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | NOT RESOLVED | SG |
 | FMNH-187 | OPEN | FMNH efmnhtransactions: / Loan Return table rows | NOT RESOLVED | SG |
+| FMNH-380 | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG |
 
