@@ -6,4 +6,5 @@
 | IN00141565 | update | FMNH: ecatalogue provenience esites link | RESOLVED IN TEST | SG |
 | IN00126140 | update | FMNH Sites lookup list duplication | RESOLVED IN TEST | SG |
 | IN00119653 | update | FMNH: efmnhtransactions increase rows in object table | RESOLVED IN TEST | SG |
+| IN00099491 | resolved | FMNH: eexhibitobject StaDayOne search field mismapped | RESOLVED IN TEST | SG |
 
