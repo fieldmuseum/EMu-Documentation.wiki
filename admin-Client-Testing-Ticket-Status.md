@@ -19,3 +19,10 @@
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
 | FMNH-393 | OPEN | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | RESOLVED IN TEST | SG | 
+
+## NOT FIXED
+| Ticket  | Axiell status | Description | Status | Tester | 
+| --- | --- | --- | --- | --- |
+| FMNH-180 | OPEN | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | NOT RESOLVED | SG |
+
+
