@@ -21,6 +21,7 @@
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
 | FMNH-393 | OPEN | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | RESOLVED IN TEST | SG | 
+| FMNH-223 | IN PROGRESS | FMNH: ecatalogue BotanySQS tab erroneously appearing | RESOLVED IN LIVE | SG | 
 
 ## NOT FIXED
 | Ticket  | Axiell status | Description | Status | Tester | 
