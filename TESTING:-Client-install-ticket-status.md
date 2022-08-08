@@ -1,3 +1,6 @@
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
 | IN00141566 | update | FMNH erights: RigOtherNumber field mislabelled on query tab | RESOLVED IN TEST | SG |
+| IN00141565 | update | FMNH: ecatalogue provenience esites link | RESOLVED IN TEST | SG |
+
+
