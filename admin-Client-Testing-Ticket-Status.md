@@ -13,3 +13,9 @@
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
 | FMNH-395 | OPEN | FMNH: ecatalogue Paleo Darwin Core fields scrambled. | RESOLVED IN TEST | SG | 
+
+
+## RESOLVED: UPDATE REGISTRY
+| Ticket  | Axiell status | Description | Status | Tester | 
+| --- | --- | --- | --- | --- |
+| FMNH-393 | OPEN | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | RESOLVED IN TEST | SG | 
