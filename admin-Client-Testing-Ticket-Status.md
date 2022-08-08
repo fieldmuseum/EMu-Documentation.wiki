@@ -10,6 +10,8 @@
 | SR00084502 | update | FMNH: eexhibitobjects now allows you to insert records | RESOLVED IN TEST | SG |
 | FMNH-215 | OPEN | FMNH - emultimedia AllExhTab - open attachment button missing | RESOLVED IN TEST | SG |
 | FMNH-355 | OPEN | FMNH: S_C_1 - esites: Ref# 130. Aquatic Summary Update | RESOLVED IN TEST | SG |
+| IN00141565 | closed | FMNH: ecatalogue search field not returning values | RESOLVED IN TEST | SG |
+
 
 ## RESOLVED: REFRESH DATA
 | Ticket  | Axiell status | Description | Status | Tester | 
