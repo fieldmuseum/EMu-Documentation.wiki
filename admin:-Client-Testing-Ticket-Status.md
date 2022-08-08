@@ -5,4 +5,5 @@
 | IN00141566 | update | FMNH erights: RigOtherNumber field mislabelled on query tab | RESOLVED IN TEST | SG |
 | IN00141565 | update | FMNH: ecatalogue provenience esites link | RESOLVED IN TEST | SG |
 | IN00126140 | update | FMNH Sites lookup list duplication | RESOLVED IN TEST | SG |
+| IN00119653 | update | FMNH: efmnhtransactions increase rows in object table | RESOLVED IN TEST | SG |
 
