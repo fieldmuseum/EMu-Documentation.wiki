@@ -1,7 +1,11 @@
 # [FAQ]() | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aerights++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aerights) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/8)
 
+For an overview of documenting museum media licenses in EMu, see [this presentation](https://docs.google.com/presentation/d/1A6sVXLFisefHuhQ2SudTSqDYD-biNOpJpbJmnB8PJ5w).
+
 # What does an erights record represent? 
-A Rights record represents the legal or ethical documentation related to a given set of museum work or collections (For help with legal terms, consider [this help doc](https://drive.google.com/file/d/186GzaDgJ0OWbfVdB5qc45WeMgRPUg578/view?usp=sharing). A rights record can represent one of the following:
+
+A Rights record represents the legal or ethical documentation related to a given set of museum work or collections. For help with legal terms, consider [this help doc](https://drive.google.com/file/d/186GzaDgJ0OWbfVdB5qc45WeMgRPUg578/view?usp=sharing). 
+A rights record can represent one of the following:
 
 * **An Agreement** - an MOU or non-copyright agreement
 * **That something is copyrighted by someone**, and accompanied by a usage-license including non-exclusive licenses.
@@ -9,7 +13,7 @@ A Rights record represents the legal or ethical documentation related to a given
 * **A Permit** - for permits that accompany transactions, exhibitions, projects, etc. 
    (e.g., irn’s 678 - 699)
 * **That something is Public Domain** - for records in the public domain/not under copyright
-* **Restrictions **- to document cultural or other restrictions or specify internal use only.
+* **Restrictions** - to document cultural or other restrictions or specify internal use only.
 * **TK Label** - [Traditional Knowledge Labels](https://localcontexts.org/).
 
 A Rights Template - is used for generating one of the other types of Rights records specified above.
