@@ -32,4 +32,5 @@
 | FMNH-187 | OPEN | FMNH efmnhtransactions: / Loan Return table rows | NOT RESOLVED | SG |
 | FMNH-380 | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG |
 | FMNH-265 | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG |
+| FMNH-398 | IN PROGRESS | [Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) | Partial | JJ |
 
