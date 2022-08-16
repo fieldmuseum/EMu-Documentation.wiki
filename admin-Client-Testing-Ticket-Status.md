@@ -11,6 +11,7 @@
 | FMNH-215 | OPEN | FMNH - emultimedia AllExhTab - open attachment button missing | RESOLVED IN TEST | SG |
 | FMNH-355 | OPEN | FMNH: S_C_1 - esites: Ref# 130. Aquatic Summary Update | RESOLVED IN TEST | SG |
 | IN00141565 | closed | FMNH: ecatalogue search field not returning values | RESOLVED IN TEST | SG |
+| IN00128052 | closed | FMNH - error in Events, Objects tab, Notes field | RESOLVED IN TEST | KW |
 
 
 ## RESOLVED: REFRESH DATA
@@ -34,3 +35,5 @@
 | FMNH-265 | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG |
 | FMNH-398 | IN PROGRESS | [Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) | Partial | JJ |
 | IN00085036 | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status can still scramble -- e.g. test event irn 6408 [before](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event_drag_drop_1_before.jpg) / [after](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event_drag_drop_2_after.jpg))  | NOT RESOLVED | KW |
+| IN00101441 | On Hold | FMNH - AudAccessURI / case-sensitive logic| NOT RESOLVED | KW |
+
