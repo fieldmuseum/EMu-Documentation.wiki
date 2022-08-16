@@ -37,5 +37,7 @@
 | IN00085036 | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status can still scramble -- e.g. test event irn 6408 [before](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event_drag_drop_1_before.jpg) / [after](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event_drag_drop_2_after.jpg))  | NOT RESOLVED | KW |
 | IN00101441 | On Hold | FMNH - AudAccessURI / case-sensitive logic | NOT RESOLVED | KW |
 | IN00086355 | Open | FMNH - esites issue with >249 Lat/Long values (client still hangs instead of error msg) | NOT RESOLVED | KW |
+| IN00144331 | New | MNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW |
+
 
 
