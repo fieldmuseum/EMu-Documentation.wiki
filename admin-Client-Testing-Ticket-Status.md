@@ -43,4 +43,5 @@
 ## FUTURE DEVELOPMENT
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
-| [TBD] | [TBD] | emultimedia - reverse-attachment tab for Consultations/efmnhrepatriation [did we already ask / was it possible?] | NOT SUBMITTED |  |
+| [TBD] | [TBD] | emultimedia - reverse-attachment tab for Consultations/efmnhrepatriation [did we already ask / was it possible?] | NOT SUBMITTED | KW |
+| [TBD] | [TBD] | efmnhrepatriation - add rows to 'Repatriation Objects' table on AllRepObjTab | NOT SUBMITTED | KW |
