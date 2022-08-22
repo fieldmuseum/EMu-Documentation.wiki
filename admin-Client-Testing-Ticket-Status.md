@@ -44,4 +44,4 @@
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
 | [TBD] | [TBD] | emultimedia - reverse-attachment tab for efmnhrepatriation [did we already ask / was it possible?] | NOT SUBMITTED | KW |
-| [TBD] | [TBD] | efmnhrepatriation - increase 'Repatriation Objects' table to 1000 rows on AllRepObjTab | NOT SUBMITTED | KW |
+| [TBD] | [TBD] | efmnhrepatriation - on AllRepObjTab, increase 'Repatriation Objects' table to 1000 rows | NOT SUBMITTED | KW |
