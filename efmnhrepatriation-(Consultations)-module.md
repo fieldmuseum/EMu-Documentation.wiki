@@ -70,7 +70,7 @@ Flat; There are no attachments to records of the same module. See [How to docume
 
 # STRUCTURAL CHANGES - Rationale
 ## Reason(s) for Change Request [version 3]
-Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
+Standardize the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
 
 ### Status
 * Proposed
