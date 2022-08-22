@@ -6,9 +6,9 @@ A Consultation module record documents an interaction between Field Museum Staff
 A Consultation may lead to the creation of an Event record to document the products (virtual or not) of an interaction.
 
 ## Record Types:
-Column Name:  InfRecordType[1]; ResPurpose[2]
-Lookup List:  Consultation Record Type [1-2]
-[Tab switching](https://docs.google.com/document/d/1We4C_JDq_PuW2gPetRHCQ4WcT2ScPMdnS9_H4qMGoIQ/edit#heading=h.q5l4gv5uuyo3): Yes
+- Column Name:  InfRecordType[1]; ResPurpose[2]
+- Lookup List:  Consultation Record Type [1-2]
+- [Tab switching](https://docs.google.com/document/d/1We4C_JDq_PuW2gPetRHCQ4WcT2ScPMdnS9_H4qMGoIQ/edit#heading=h.q5l4gv5uuyo3): Yes
 
 ### All Departments
 1. **Info Request** - Requests for specimen lists, localities, georeferencing, document scanning requests, answering questions eg "Is something is in the collection?", requests for field notes, data collection (measurements, tooth counts, etc.) from specimen. May include photography as part of the request. 
@@ -52,7 +52,7 @@ Flat; There are no attachments to records of the same module. See [How to docume
 * 
 ### Ditto Skip
 *
-### Insert Deafults
+### Insert Defaults
 *
 ### Query Defaults
 
@@ -76,14 +76,7 @@ Standardise the use of the module to make it more efficient and reflect consolid
 * Proposed
 
 ## Details
-* Consolidate feature set, functionality and links for all departments. Expand for use by Exhibitions department
-* Consolidate across workflows e.g., between catalogued & uncatalogued items
-* Better integrate with existing modules. In particular erights, emovements. Attach records rather than enter free/detached text
-* Automate read-through of data wherever possible e.g. object descriptions data from catalogue into objects table
-* Reduce redundancy in data structure. Remove duplicated fields, reduce the number of tabs,  reduce and streamline look up tables.
-* Make reporting more efficient and reliable. Sharing reports where possible. 
-* Streamline connections to the catalogue for object counts
-* Make Return Objects work properly/better. Use autofill or read-through of data wherever possible. Increase consistency of data through validation
-* Improve notification functionality. For scheduled reminders. For warnings on data changes
-* Fix existing issues. Additional rows added to object tables.
+* Consolidate feature set, functionality and links across record types e.g., Info Requests and Photo Requests
+* Reduce redundancy in data structure. Remove duplicated fields, especially parties attachments across record types.
+* Fix existing issues. Add additional rows to object tables.
 
