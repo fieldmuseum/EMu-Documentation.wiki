@@ -17,7 +17,8 @@ googlesite
 pdf
 
 ***
-# [Anthropology and the events module](https://github.com/fieldmuseum/EMu-Documentation/blob/master/2021_0676_Generic_standards_specification.docx.pdf)
+
+# [Anthropology and the events module](https://github.com/fieldmuseum/EMu-Documentation/discussions/638)
 pdf
 
 *** 
