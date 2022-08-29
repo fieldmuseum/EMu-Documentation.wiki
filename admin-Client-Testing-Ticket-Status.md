@@ -14,19 +14,47 @@
 | IN00128052 | closed | FMNH - error in Events, Objects tab, Notes field | RESOLVED IN TEST | KW |
 | IN00101441 | resolved | FMNH - AudAccessURI / case-sensitive logic | RESOLVED IN TEST | KW |
 | IN00058313 | resolved | FMNH: etaxonomy Confidence field inappropriately saves | RESOLVED IN TEST | SG |
-| FMNH-246 | deployed | 2019 EMu dev. - sites - Summary Data : LocPreciseLocation |  RESOLVED IN TEST | SG |
 
 ## RESOLVED: REFRESH DATA
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
 | FMNH-395 | OPEN | FMNH: ecatalogue Paleo Darwin Core fields scrambled. | RESOLVED IN TEST | SG | 
 
-
 ## RESOLVED: UPDATE REGISTRY
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
 | FMNH-393 | OPEN | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | RESOLVED IN TEST | SG | 
 | FMNH-223 | IN PROGRESS | FMNH: ecatalogue BotanySQS tab erroneously appearing | RESOLVED IN LIVE | SG | 
+
+## RESOLVED: COMPLETE - LEGACY (from JIRA-256)
+| Ticket  | Axiell status | Description | Status | Tester | 
+| --- | --- | --- | --- | --- |
+| FMNH-246 | deployed | 2019 EMu dev. - sites - Summary Data : LocPreciseLocation | | SG |
+| FMNH-232 | deployed | 2019 EMu Dev. - esites - Class: Political tab : PD2, PD3 Autofill | | SG |
+| FMNH-239 | deployed | 2019 EMu Dev. - esites - Class: Political tab : Currently Accepted Fields | | SG |
+| FMNH-245 | deployed | 2019 EMu dev. - sites - Mapping Tab : Functionality | | SG |
+| FMNH-243 | deployed | 2019 EMu dev. - sites - Synonym Tab : Functionality | | SG |
+| FMNH-251 | deployed | 2019 EMu dev. - events - Transactions Tab : Functionality | | SG |
+| FMNH-257 | deployed | 2019 EMu dev. - events - Transactions Tab : Functionality | | SG |
+| FMNH-252 | deployed | 2019 EMu dev. - events - Transactions Tab : Functionality | | SG |
+| FMNH-253 | deployed | 2019 EMu dev. - emultimedia- Characteristics Tab : Field Types | | SG |
+| FMNH-255 | deployed | 2019 EMu dev. - econservation - Checks Tab : Summary Strings | | SG |
+| FMNH-248 | deployed | 2019 EMu dev. - conservation - Checks tab : Functionality | | SG |
+| FMNH-249 | deployed | 2019 EMu dev. - conservation - Checks tab : Event; Loan; Transaction Logic | | SG | 
+| FMNH-250 | deployed | 2019 EMu dev. - conservation - Proposal tab : Estimated Hours Min and Max | | SG |
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## NOT FIXED
 | Ticket  | Axiell status | Description | Status | Tester | 
