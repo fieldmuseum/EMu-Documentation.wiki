@@ -9,10 +9,12 @@ googledoc
 
 ***
 
-## How to Catalogue Media Projects
-* Edited Videos [Intranet pdf](http://intranet.fieldmuseum.org/sites/default/files/VideosDAMu.pdf)
-* Raw Footage [Intranet pdf](http://intranet.fieldmuseum.org/sites/default/files/RawFootageDAMu.pdf)
-* Events Prefix assignment rules [Intranet page](http://intranet.fieldmuseum.org/emu/node/6022)
+## [How to Catalogue Media Projects](https://github.com/fieldmuseum/EMu-Documentation/discussions/640)
+pdf
+
+***
+
+## Events Prefix assignment rules [Intranet page](http://intranet.fieldmuseum.org/emu/node/6022)
 
 
 ## Expeditions: 
