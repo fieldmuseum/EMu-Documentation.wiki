@@ -1,6 +1,6 @@
-# EMu and Arc at the Field Museum
-Used by: All
-[What do I need to tell IT when requesting an ArcGIS license?](https://github.com/fieldmuseum/EMu-Documentation/discussions/595)
+# [EMu and ArcGIS at the Field Museum](https://github.com/fieldmuseum/EMu-Documentation/discussions/634)
+
+***
 
 # How to document annual special events at the Museum.
 Used by: Action, Photo Archives
