@@ -2,12 +2,7 @@
 ## [EMu and ArcGIS at the Field Museum](https://github.com/fieldmuseum/EMu-Documentation/discussions/634)
 googledoc
 
-[intranet pages](http://intranet.fieldmuseum.org/emu/node/6287)
-
-## How to attach Multimedia records to an Event record? 
-* if < 25 records, attach on the Multimedia tab
-* if 25+ records, make a Group, share it, and attach it on the Event 2 tab
-
+***
 
 ## How to Catalogue Media Projects
 * Edited Videos [Intranet pdf](http://intranet.fieldmuseum.org/sites/default/files/VideosDAMu.pdf)
