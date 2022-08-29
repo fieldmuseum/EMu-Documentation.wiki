@@ -8,17 +8,19 @@ googledoc
 
 ***
 
-# A Guide to the Wonderful World of EMu
-Used by: Exhibits Development:
-Location: [intranet word doc](http://intranet.fieldmuseum.org/sites/default/files/exhibitions_emu_guide_1-9-18.doc)
-In Use? : Yes
+# [A Guide to the Wonderful World of EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/636)
+googlesite
 
-# Exhibits Registration:
-[googledoc](http://intranet.fieldmuseum.org/sites/default/files/WCE_KEmu_Workflow.pdf)
-Traveling shows contracts represented as a Transaction Record attached to the appropriate eevent record.
+***
 
-# Anthropology:
-[intranet pdf](http://intranet.fieldmuseum.org/sites/default/files/documenting_anthropology_events_in_emu_20160714.pdf) This is being updated 10/24/18
+# [Exhibits Registration Team](https://github.com/fieldmuseum/EMu-Documentation/discussions/637)
+pdf
+
+***
+# [Anthropology and the events module](https://github.com/fieldmuseum/EMu-Documentation/blob/master/2021_0676_Generic_standards_specification.docx.pdf)
+pdf
+
+*** 
 
 # General: 
 (http://intranet.fieldmuseum.org/emu/node/6287)
