@@ -33,7 +33,7 @@
 | FMNH-246 | deployed | 2019 EMu dev. - sites - Summary Data : LocPreciseLocation | | SG |
 | FMNH-232 | deployed | 2019 EMu Dev. - esites - Class: Political tab : PD2, PD3 Autofill | | SG |
 | FMNH-239 | deployed | 2019 EMu Dev. - esites - Class: Political tab : Currently Accepted Fields | RESOLVED See IN00113197 | SG |
-| FMNH-245 | deployed | 2019 EMu dev. - sites - Mapping Tab : Functionality | | SG |
+| FMNH-245 | deployed | 2019 EMu dev. - sites - Mapping Tab : Functionality | RESOLVED IN TEST | SG |
 | FMNH-243 | deployed | 2019 EMu dev. - sites - Synonym Tab : Functionality | | SG |
 | FMNH-251 | deployed | 2019 EMu dev. - events - Transactions Tab : Functionality | | SG |
 | FMNH-257 | deployed | 2019 EMu dev. - events - Transactions Tab : Functionality | | SG |
