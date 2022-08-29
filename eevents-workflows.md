@@ -5,6 +5,7 @@ googledoc
 ***
 
 ## [How to Document a Research Project](https://github.com/fieldmuseum/EMu-Documentation/discussions/365)
+googledoc
 
 ***
 
