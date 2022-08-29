@@ -1,10 +1,12 @@
 # [EMu and ArcGIS at the Field Museum](https://github.com/fieldmuseum/EMu-Documentation/discussions/634)
+googledoc
 
 ***
 
-# How to document annual special events at the Museum.
-Used by: Action, Photo Archives
-[googledoc](https://docs.google.com/document/d/1p0ujGf8ihyuGI8izuFBJfZenJEcOZsLpuiTvH1APQs8/edit#heading=h.r0mwvk5tr8ja)
+# [How to document annual special events at the Museum](https://github.com/fieldmuseum/EMu-Documentation/discussions/635)
+googledoc
+
+***
 
 # A Guide to the Wonderful World of EMu
 Used by: Exhibits Development:
