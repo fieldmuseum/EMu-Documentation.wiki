@@ -14,8 +14,9 @@ pdf
 
 ***
 
-## Events Prefix assignment rules [Intranet page](http://intranet.fieldmuseum.org/emu/node/6022)
+## [Events Prefix assignment rules](https://github.com/fieldmuseum/EMu-Documentation/discussions/641))
 
+***
 
 ## Expeditions: 
 [intranet pdf](http://intranet.fieldmuseum.org/sites/default/files/ExpeditionDAMu.pdf)
