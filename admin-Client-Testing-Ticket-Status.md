@@ -13,7 +13,7 @@
 | IN00141565 | closed | FMNH: ecatalogue search field not returning values | RESOLVED IN TEST | SG |
 | IN00128052 | closed | FMNH - error in Events, Objects tab, Notes field | RESOLVED IN TEST | KW |
 | IN00101441 | resolved | FMNH - AudAccessURI / case-sensitive logic | RESOLVED IN TEST | KW |
-
+| IN00058313 | resolved | FMNH: etaxonomy Confidence field inappropriately saves | RESOLVED IN TEST | SG |
 
 ## RESOLVED: REFRESH DATA
 | Ticket  | Axiell status | Description | Status | Tester | 
