@@ -14,7 +14,7 @@ pdf
 
 ***
 
-## [Events Prefix assignment rules](https://github.com/fieldmuseum/EMu-Documentation/discussions/641))
+## [Events Prefix assignment rules](https://github.com/fieldmuseum/EMu-Documentation/discussions/641)
 
 ***
 
