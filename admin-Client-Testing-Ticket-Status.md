@@ -61,13 +61,12 @@
 | IN00086355 | Open | FMNH - esites issue with >249 Lat/Long values (client still hangs instead of error msg) | NOT RESOLVED | KW |
 | IN00144331 | New | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW |
 | FMNH-400 | Open| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | NOT RESOLVED | SG/JJ |
-| IN00135386 | | | | |
-| IN00135386 | | | | |
-| IN00140512 | | | | |
-| IN00142522 | | | | |
-| IN00143266 | | | | |
-| IN00131643 | | | | |
-| SR00135555 | | | | |
+| IN00135386 | Open | PriStatus and PriLoanStatus not generating data as excpected in ecatalogue | NOT RESOLVED | JJ |
+| IN00140512 | On Hold | Incorrect Value is autogenerating in etaxonomy rank field instead of Infraorder | NOT RESOLVED | JJ |
+| IN00142522 | Open | Fields disappearing and becoming read only for Anthro Groups | NOT RESOLVED | JJ |
+| IN00143266 | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ |
+| IN00131643 | Open | FMNH EMu XML exports & xml-schema issues | | KW |
+| SR00135555 | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW |
 
 
 
