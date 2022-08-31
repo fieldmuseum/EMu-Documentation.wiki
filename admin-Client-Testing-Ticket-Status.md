@@ -39,9 +39,9 @@
 | FMNH-257 | deployed | 2019 EMu dev. - eevents - Objects Tab : Clone Tool | RESOLVED IN TEST | SG |
 | FMNH-252 | deployed | 2019 EMu dev. - emultimedia- Audubon Tab : 'Derived From' logic | RESOLVED IN TEST | SG |
 | FMNH-253 | deployed | 2019 EMu dev. - emultimedia- Characteristics Tab : Field Types | RESOLVED IN TEST | SG |
-| FMNH-255 | deployed | 2019 EMu dev. - econservation - Checks Tab : Summary Strings | RESOLVED IN TEST  | SG |
-| FMNH-248 | deployed | 2019 EMu dev. - conservation - Checks tab : Functionality | | SG |
-| FMNH-249 | deployed | 2019 EMu dev. - conservation - Checks tab : Event; Loan; Transaction Logic | | SG | 
+| FMNH-255 | deployed | 2019 EMu dev. - econservation - Checks Tab : Summary Strings | RESOLVED IN TEST | SG |
+| FMNH-248 | deployed | 2019 EMu dev. - conservation - Checks tab : Functionality | RESOLVED IN TEST | SG |
+| FMNH-249 | deployed | 2019 EMu dev. - conservation - Checks tab : Event; Loan; Transaction Logic | RESOLVED IN TEST | SG | 
 | FMNH-250 | deployed | 2019 EMu dev. - conservation - Proposal tab : Estimated Hours Min and Max | | SG |
 
 
