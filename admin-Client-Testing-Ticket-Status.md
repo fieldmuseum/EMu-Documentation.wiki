@@ -44,7 +44,8 @@
 | FMNH-248 | deployed | 2019 EMu dev. - conservation - Checks tab : Functionality | RESOLVED IN TEST | SG |
 | FMNH-249 | deployed | 2019 EMu dev. - conservation - Checks tab : Event; Loan; Transaction Logic | RESOLVED IN TEST | SG | 
 | FMNH-250 | deployed | 2019 EMu dev. - conservation - Proposal tab : Estimated Hours Min and Max | RESOLVED IN TEST | SG |
-
+| FMNH-307 | abandoned | 2019 EMu dev. - SupTXTXML_tab not displaying text for supp text files or image file metadata | ABANDONED | KW |
+| FMNH-308 | abandoned | 2019 EMu dev. - SupTXTXML_tab functionality | ABANDONED | KW |
 
 
 ## NOT FIXED
@@ -60,13 +61,3 @@
 | IN00086355 | Open | FMNH - esites issue with >249 Lat/Long values (client still hangs instead of error msg) | NOT RESOLVED | KW |
 | IN00144331 | New | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW |
 | FMNH-400| Open| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | NOT RESOLVED | SG/JJ |
-
-
-## FUTURE DEVELOPMENT
-| Ticket  | Axiell status | Description | Status | Tester | Priority |
-| --- | --- | --- | --- | --- | --- |
-| [TBD] | [TBD] | emultimedia - reverse-attachment tab for efmnhrepatriation [did we already ask / was it possible?] | NOT SUBMITTED | KW | |
-| [TBD] | [TBD] | efmnhrepatriation - on AllRepObjTab, increase 'Repatriation Objects' table to 1000 rows (ZD #56802) | NOT SUBMITTED | KW | |
-| FMNH-302 | IN PROGRESS | Restrictions on Image formats | NOT RESOLVED | KW | |
-| FMNH-303 | IN PROGRESS | Embedded Metadata for Images | NOT RESOLVED | KW | |
-| FMNH-304 | IN PROGRESS | Warning/Prompt Logic | NOT RESOLVED | KW | |
