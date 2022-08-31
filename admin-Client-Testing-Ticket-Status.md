@@ -42,7 +42,7 @@
 | FMNH-255 | deployed | 2019 EMu dev. - econservation - Checks Tab : Summary Strings | RESOLVED IN TEST | SG |
 | FMNH-248 | deployed | 2019 EMu dev. - conservation - Checks tab : Functionality | RESOLVED IN TEST | SG |
 | FMNH-249 | deployed | 2019 EMu dev. - conservation - Checks tab : Event; Loan; Transaction Logic | RESOLVED IN TEST | SG | 
-| FMNH-250 | deployed | 2019 EMu dev. - conservation - Proposal tab : Estimated Hours Min and Max | | SG |
+| FMNH-250 | deployed | 2019 EMu dev. - conservation - Proposal tab : Estimated Hours Min and Max | RESOLVED IN TEST | SG |
 
 
 
