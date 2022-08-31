@@ -60,4 +60,14 @@
 | IN00085036 | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status can still scramble -- e.g. test event irn 6408 [before](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event_drag_drop_1_before.jpg) / [after](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event_drag_drop_2_after.jpg))  | NOT RESOLVED | KW |
 | IN00086355 | Open | FMNH - esites issue with >249 Lat/Long values (client still hangs instead of error msg) | NOT RESOLVED | KW |
 | IN00144331 | New | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW |
-| FMNH-400| Open| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | NOT RESOLVED | SG/JJ |
+| FMNH-400 | Open| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | NOT RESOLVED | SG/JJ |
+| IN00135386 | | | | |
+| IN00135386 | | | | |
+| IN00140512 | | | | |
+| IN00142522 | | | | |
+| IN00143266 | | | | |
+| IN00131643 | | | | |
+| SR00135555 | | | | |
+
+
+
