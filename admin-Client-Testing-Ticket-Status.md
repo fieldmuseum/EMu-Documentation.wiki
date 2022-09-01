@@ -68,6 +68,7 @@
 | IN00131643 | Open | FMNH EMu XML exports & xml-schema issues | | KW |
 | SR00135555 | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW |
 | IN00146132 | New | FMNH: efmnhrepatriation increase table size | | SG |
+| IN00121052 | Open | FMNH: esites aquatic summary string missing Freshwater fields | | SG |
 
 
 
