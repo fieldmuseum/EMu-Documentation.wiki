@@ -48,7 +48,7 @@
 | FMNH-308 | abandoned | 2019 EMu dev. - SupTXTXML_tab functionality | ABANDONED | KW |
 
 
-## NOT FIXED
+## NOT FIXED/STILL OPEN
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
 | FMNH-180 | OPEN | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | NOT RESOLVED | SG |
@@ -67,6 +67,7 @@
 | IN00143266 | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ |
 | IN00131643 | Open | FMNH EMu XML exports & xml-schema issues | | KW |
 | SR00135555 | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW |
+| IN00146132 | New | FMNH: efmnhrepatriation increase table size | | SG |
 
 
 
