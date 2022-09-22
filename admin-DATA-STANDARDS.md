@@ -64,6 +64,6 @@ Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/stan
 * [2007 dwc Mapping](https://docs.google.com/spreadsheets/d/1DmhJcuZG_tACLFy-5wmm8hAkq7tJz7Ce9a59BcbgMJI)
 * [Logic for DwC Fields by Catalog](https://docs.google.com/spreadsheets/d/1zw17GmtELzfwaQdIKndob7PsSZWTsLhZdKxLXnH813g)
 * [Oi/Penn/FMNH Cultural mapping](https://docs.google.com/spreadsheets/d/1SWHXGrV4XKWWFnhjDnoqfKdeotVBZqjj9XPYxz4tPAo)
-* [ecatalogue DwC Data Standards change requests - 2017](https://docs.google.com/spreadsheets/d/1eru7T2ag3lTUYaRDKZe74I6o7vS_Z_IBFivqCdjBINg)
-
+* [2017 ecatalogue DwC Data Standards change requests](https://docs.google.com/spreadsheets/d/1eru7T2ag3lTUYaRDKZe74I6o7vS_Z_IBFivqCdjBINg)
+* [2019 Master dwc field list](https://docs.google.com/document/d/1laWUTR1IkwA8P6wPcTEWZ9qkulHc5mMNv9Q9ZeC1Lf8)
 
