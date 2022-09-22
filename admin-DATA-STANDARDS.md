@@ -7,7 +7,7 @@ The Audubon Core Multimedia Resources Metadata Schema [Audubon Core](https://tdw
 # What is H2i?
 HHI (pronouced H-2-i) was/is a very draft proposal for an anthropological extension to the Access to Biological Collection Data schema [ABCD](https://www.tdwg.org/standards/abcd/) that was proposed by [Charles Copp in a 2012 presentation.](https://www.slideserve.com/cooper/an-anthropology-extension-for-the-abcd-schema). We have used this as a jumping off point to create a standard json output from EMu xml for our cultural collections, documentation can be found in the our [EMu-xml-to-json github repo](https://github.com/fieldmuseum/EMu-xml-to-json)
 
-# What is Latimer Core (LtC?
+# What is Latimer Core (ltc)?
 The Latimer Core (lc) collection descriptions standard will be a successor to the unratified draft Natural Collections Description (ncd) data standard, whose development has been discontinued. Information about the task group developing the standard can be found in their [github repo](https://github.com/tdwg/cd).
 
 ***
