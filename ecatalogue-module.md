@@ -29,14 +29,14 @@ A catalogue record represents one identification history. For Natural History co
 * Funded - In Test
 * FMNH Specific customisation
 
-[FMNH Googledoc](https://docs.google.com/document/d/1vYe8zqbPDapWqTg5bps69amJxS9J7A8IIAlQOC4il5A)
 
-Details: 
+## Details: 
 The consolidated table is an extension of the existing multivalued table on the AllPreMTab. New fields have been added to the table to replace the existing:
 1. phenology MV table on the AllPheTab (Phenology
 2. Lot History MV table on the AllLotTab (Lot History - DEPRECATED)
 3. Lot Details MV Table on the AllLot2Tab (Lot Lots - DEPRECATED)
 
+[FMNH Googledoc](https://docs.google.com/document/d/1vYe8zqbPDapWqTg5bps69amJxS9J7A8IIAlQOC4il5A)
 
 ***
 # STRUCTURAL CHANGES: Rationale
