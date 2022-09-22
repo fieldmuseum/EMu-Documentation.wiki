@@ -34,7 +34,7 @@ A catalogue record represents one identification history. For Natural History co
 ## Details
 The Measurements tab can be used to accommodate both quantitative and qualitative data. The data recorded here should be a measurable value, quantity or character. (Measurements of reproductive Organs are recorded here.) Use the Description tab for more verbose, formatted, descriptive information. (Observations of reproduction are recorded on the Description Tab.)
 
-[FMNH googledcoc](https://docs.google.com/document/d/1wVdWJPlj2HXtBck-0NDi2hEHJApHphDGesUa9zz7kro/) 
+[FMNH googledoc](https://docs.google.com/document/d/1wVdWJPlj2HXtBck-0NDi2hEHJApHphDGesUa9zz7kro/) 
 
 ***
 # STRUCTURAL CHANGES: Rationale
