@@ -23,7 +23,20 @@ A catalogue record represents one identification history. For Natural History co
 
 
 ***
+# STRUCTURAL CHANGES: Rationale
+## Reason(s) for Change Request [Measurements Tab updates](https://docs.google.com/document/d/1wVdWJPlj2HXtBck-0NDi2hEHJApHphDGesUa9zz7kro)
+*Redevelopment to incorporate specimen and part schemas into a unified schema
+### Status
+* Version 5.1
+* Funded - In Live
+* FMNH Specific customisation
 
+## Details
+The Measurements tab can be used to accommodate both quantitative and qualitative data. The data recorded here should be a measurable value, quantity or character. (Measurements of reproductive Organs are recorded here.) Use the Description tab for more verbose, formatted, descriptive information. (Observations of reproduction are recorded on the Description Tab.)
+
+
+
+***
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request [Resource Relationship Extension Statement of Work Version 1.4](https://docs.google.com/document/d/1I0f-nP-LWfEogEmOo0ird8LPBRzgRxf_gEq3wqGrM5Y)
 * Development of a client-wide relationships tab to accommodate the related resources DwC extension.
