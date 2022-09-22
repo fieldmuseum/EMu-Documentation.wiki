@@ -61,7 +61,7 @@ Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/stan
 * Make then more universally applicable for searching.
 
 # Legacy FMNH dwc mapping documentation
-[2007](https://docs.google.com/spreadsheets/d/1DmhJcuZG_tACLFy-5wmm8hAkq7tJz7Ce9a59BcbgMJI)
-
+* [2007 dwc Mapping](https://docs.google.com/spreadsheets/d/1DmhJcuZG_tACLFy-5wmm8hAkq7tJz7Ce9a59BcbgMJI)
+* [Logic for DwC Fields by Catalog](https://docs.google.com/spreadsheets/d/1zw17GmtELzfwaQdIKndob7PsSZWTsLhZdKxLXnH813g)
 
 
