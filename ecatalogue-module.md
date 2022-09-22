@@ -55,7 +55,8 @@ The Measurements tab can be used to accommodate both quantitative and qualitativ
 
 ***
 # STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request [Resource Relationship Extension SOW Version 1.4](https://docs.google.com/document/d/1I0f-nP-LWfEogEmOo0ird8LPBRzgRxf_gEq3wqGrM5Y)
+
+## Reason(s) for Change Request [5 NEW TAB: AllRelNhTab Relationship PHASED DEVELOPMENT dwc:Resource Relationship Extension SOW Version 1.4](https://docs.google.com/document/d/1I0f-nP-LWfEogEmOo0ird8LPBRzgRxf_gEq3wqGrM5Y)
 * Development of a client-wide relationships tab to accommodate the related resources DwC extension.
 
 ### Status
@@ -81,4 +82,5 @@ Post Axiell SOW FMNH Specific Relationship Tab - [Original FMNH Proposal (Pre Co
 
 [TPT Project Report for Axiell Development](https://docs.google.com/document/d/13RvBdGJks6CW4obZbTE-ImFBbWSANBPGB-QnqMYsXn0)
 
+[FMNH googledco](https://docs.google.com/document/d/1uVEZ3JN-_B2J3sVDpO3gWyP9JvTB9bI1kZnyz_LjfQA/edit#heading=h.mn1tjj57njmm)
 
