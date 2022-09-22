@@ -67,4 +67,5 @@ Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/stan
 * [2017 ecatalogue DwC Data Standards change requests](https://docs.google.com/spreadsheets/d/1eru7T2ag3lTUYaRDKZe74I6o7vS_Z_IBFivqCdjBINg)
 * [2018 EMu-Audubon Core Mapping](https://docs.google.com/spreadsheets/d/1ET4g6uCXSjWQTa6HPJIV2Qs7643tq8h_cAw_BPR_GAQ)
 * [2019 Master dwc field list](https://docs.google.com/document/d/1laWUTR1IkwA8P6wPcTEWZ9qkulHc5mMNv9Q9ZeC1Lf8)
+* [Anthro ABCD EMu mapping](https://docs.google.com/spreadsheets/d/1YtxTxIJn-6EHVa8nNyzPNSWcXZ11t2iVDYCXFMENHBA)
 
