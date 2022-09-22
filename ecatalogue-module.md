@@ -24,6 +24,10 @@ A catalogue record represents one identification history. For Natural History co
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request: [6c NEW TAB: Preps/Parts - Consolidated Backend Table. Unified Specimen/Parts Schema SOW v1.1](https://drive.google.com/file/d/1XvToqt1V0pO24Lvj_025uu5vbrvQ5yuO)- April 2021
 * To show the consolidated backend table of all Preps/Parts/Counts fields. All fields here are read-through/display-only from their respective data entry tabs. Primarily for use by Admins.
+### Status
+* Version 5.1
+* Funded - In Test
+* FMNH Specific customisation
 
 [FMNH Googledoc](https://docs.google.com/document/d/1vYe8zqbPDapWqTg5bps69amJxS9J7A8IIAlQOC4il5A)
 
