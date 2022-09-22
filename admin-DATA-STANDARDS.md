@@ -60,7 +60,8 @@ Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/stan
 * Align tabs with Darwin Core classes for ease of use.
 * Make then more universally applicable for searching.
 
-
+# Legacy FMNH dwc mapping documentation
+[2007](https://docs.google.com/spreadsheets/d/1DmhJcuZG_tACLFy-5wmm8hAkq7tJz7Ce9a59BcbgMJI)
 
 
 
