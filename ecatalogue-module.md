@@ -20,6 +20,18 @@ A catalogue record represents one identification history. For Natural History co
 * _Generally a “Collection Unit”_
 
 
+***
+# STRUCTURAL CHANGES: Rationale
+## Reason(s) for Change Request: [6c NEW TAB: Preps/Parts - Consolidated Backend Table. Unified Specimen/Parts Schema SOW v1.1](https://drive.google.com/file/d/1XvToqt1V0pO24Lvj_025uu5vbrvQ5yuO)
+* To show the consolidated backend table of all Preps/Parts/Counts fields. All fields here are read-through/display-only from their respective data entry tabs. Primarily for use by Admins.
+
+[FMNH Googledoc](https://docs.google.com/document/d/1vYe8zqbPDapWqTg5bps69amJxS9J7A8IIAlQOC4il5A)
+
+Details: 
+The consolidated table is an extension of the existing multivalued table on the AllPreMTab. New fields have been added to the table to replace the existing:
+1. phenology MV table on the AllPheTab (Phenology
+2. Lot History MV table on the AllLotTab (Lot History - DEPRECATED)
+3. Lot Details MV Table on the AllLot2Tab (Lot Lots - DEPRECATED)
 
 
 ***
@@ -38,7 +50,7 @@ The Measurements tab can be used to accommodate both quantitative and qualitativ
 
 ***
 # STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request [Resource Relationship Extension Statement of Work Version 1.4](https://docs.google.com/document/d/1I0f-nP-LWfEogEmOo0ird8LPBRzgRxf_gEq3wqGrM5Y)
+## Reason(s) for Change Request [Resource Relationship Extension SOW Version 1.4](https://docs.google.com/document/d/1I0f-nP-LWfEogEmOo0ird8LPBRzgRxf_gEq3wqGrM5Y)
 * Development of a client-wide relationships tab to accommodate the related resources DwC extension.
 
 ### Status
