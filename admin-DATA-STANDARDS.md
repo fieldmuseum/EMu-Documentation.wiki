@@ -63,5 +63,6 @@ Update and rationalise the [Darwin Core mapped fields](https://www.tdwg.org/stan
 # Legacy FMNH dwc mapping documentation
 * [2007 dwc Mapping](https://docs.google.com/spreadsheets/d/1DmhJcuZG_tACLFy-5wmm8hAkq7tJz7Ce9a59BcbgMJI)
 * [Logic for DwC Fields by Catalog](https://docs.google.com/spreadsheets/d/1zw17GmtELzfwaQdIKndob7PsSZWTsLhZdKxLXnH813g)
+* [Oi/Penn/FMNH Cultural mapping](https://docs.google.com/spreadsheets/d/1SWHXGrV4XKWWFnhjDnoqfKdeotVBZqjj9XPYxz4tPAo)
 
 
