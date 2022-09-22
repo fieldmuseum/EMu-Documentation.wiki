@@ -36,7 +36,7 @@ The consolidated table is an extension of the existing multivalued table on the 
 
 ***
 # STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request: Phased Catalogue development [6a EXISTING TAB: AllMea2Tab (Measurements)] - March 2021 (https://docs.google.com/document/d/1wVdWJPlj2HXtBck-0NDi2hEHJApHphDGesUa9zz7kro) - March 2021
+## Reason(s) for Change Request: [Phased Catalogue development 6a EXISTING TAB: AllMea2Tab (Measurements)](https://docs.google.com/document/d/1wVdWJPlj2HXtBck-0NDi2hEHJApHphDGesUa9zz7kro) - March 2021
 *Redevelopment to incorporate specimen and part schemas into a unified schema
 ### Status
 * Version 5.1
