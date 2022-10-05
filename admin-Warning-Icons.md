@@ -1,5 +1,4 @@
 ## Icons displayed for various modules:
-Scroll to the right to see an icon's hover text/explanation
 
 ### ecatalogue
 
