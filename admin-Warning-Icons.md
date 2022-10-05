@@ -3,8 +3,8 @@ Scroll to the right to see an icon's hover text/explanation
 
 ### ecatalogue
 
-Icon|Column|ColumnValue|ImageFile|HoverText
-|-|-|-|-|-|-|
+|Icon | Column | ColumnValue | ImageFile | HoverText |
+|---|---|---|---|---|---|
 | ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/geologyfigured.png)|CatCatalogSubset|Figured|geologyfigured.png|This is a figured specimen |
 | ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/hazardous.jpg)|CatCatalogSubset|Hazardous|hazardous.jpg|This specimen/object is hazardous. |
 | ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/noloan.jpg)|CatCatalogSubset|No Loan|noloan.jpg|This specimen/object should not be loaned. |
