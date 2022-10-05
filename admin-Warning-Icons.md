@@ -4,16 +4,16 @@ Scroll to the right to see an icon's hover text/explanation
 ### ecatalogue
 
 Icon|Column|ColumnValue|ImageFile|HoverText
--|-|-|-|-|-
-![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/geologyfigured.png)|CatCatalogSubset|Figured|geologyfigured.png|This is a figured specimen
-![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/hazardous.jpg)|CatCatalogSubset|Hazardous|hazardous.jpg|This specimen/object is hazardous
-![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/noloan.jpg)|CatCatalogSubset|No Loan|noloan.jpg|This specimen/object should not be loaned
-![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/geologyreferred.png)|CatCatalogSubset|Referred|geologyreferred.png|This is a referred specimen
-![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/sensitive.jpg)|CatCatalogSubset|Sensitive|sensitive.jpg|
-![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/geologytype.png)|CatCatalogSubset|Type|geologytype.png|This is a type specimen
-![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/onloan.jpg)|PriLoanStatus|Yes|onloan.jpg|This specimen is currently on loan.
-![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/rande.jpg)|PriRareAndEndangeredIndicator|Yes|rande.jpg|This taxon is currently listed as rare and/or endandered, check with the appropriate collection manager for more information.
-![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/ecatalog_rights_R42x42.png)|RigRightsRef_tab|NOT NULL|ecatalog_rights_R.png|Check Copyright/Rights for restrictions/requirements
+|-|-|-|-|-|-|
+| ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/geologyfigured.png)|CatCatalogSubset|Figured|geologyfigured.png|This is a figured specimen |
+| ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/hazardous.jpg)|CatCatalogSubset|Hazardous|hazardous.jpg|This specimen/object is hazardous. |
+| ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/noloan.jpg)|CatCatalogSubset|No Loan|noloan.jpg|This specimen/object should not be loaned. |
+| ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/geologyreferred.png)|CatCatalogSubset|Referred|geologyreferred.png|This is a referred specimen. |
+| ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/sensitive.jpg)|CatCatalogSubset|Sensitive|sensitive.jpg |
+| ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/geologytype.png)|CatCatalogSubset|Type|geologytype.png|This is a type specimen. |
+| ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/onloan.jpg)|PriLoanStatus|Yes|onloan.jpg|This specimen is currently on loan. |
+| ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/rande.jpg)|PriRareAndEndangeredIndicator|Yes|rande.jpg|This taxon is currently listed as rare and/or endandered, check with the appropriate collection manager for more information. |
+| ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/ecatalog_rights_R42x42.png)|RigRightsRef_tab|NOT NULL|ecatalog_rights_R.png|Check Copyright/Rights for restrictions/requirements|
 
 ### eevents
 
