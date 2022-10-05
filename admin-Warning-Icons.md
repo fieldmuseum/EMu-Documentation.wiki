@@ -1,7 +1,8 @@
 ## Icons displayed for various modules:
 Scroll to the right to see an icon's hover text/explanation
 
-## ecatalogue
+### ecatalogue
+
 Icon|Column|ColumnValue|ImageFile|HoverText
 -|-|-|-|-|-
 ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/geologyfigured.png)|CatCatalogSubset|Figured|geologyfigured.png|This is a figured specimen
@@ -14,12 +15,13 @@ Icon|Column|ColumnValue|ImageFile|HoverText
 ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/rande.jpg)|PriRareAndEndangeredIndicator|Yes|rande.jpg|This taxon is currently listed as rare and/or endandered, check with the appropriate collection manager for more information.
 ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/ecatalog_rights_R42x42.png)|RigRightsRef_tab|NOT NULL|ecatalog_rights_R.png|Check Copyright/Rights for restrictions/requirements
 
-## eevents
+### eevents
+
 Icon|Column|ColumnValue|ImageFile|HoverText
 -|-|-|-|-|-
 ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/eevents_embargo.png)|SecRecordStatus|Embargoed|eevents_embargo.png|Embargoed until date specified
 
-## eexhibitobjects
+### eexhibitobjects
 Icon|Column|ColumnValue|ImageFile|HoverText
 -|-|-|-|-|-
 ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/rande.jpg)|RigTaxonListed|Yes|rande.jpg|This taxonomic identification of this specimen/artifact currently indicated that it is listed. You MUST check with the appropriate collection manager.
@@ -32,14 +34,16 @@ Icon|Column|ColumnValue|ImageFile|HoverText
 ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/exhibitsstatus_underconsideration.png)|StaStatus|Under Consideration|exhibitsstatus_underconsideration.png|UNDER CONSIDERATION
 ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/exhibitsstatus_wanted.png)|StaStatus|Wanted|exhibitsstatus_wanted.png|WANTED
 
-## efmnhtransactions
+### efmnhtransactions
+
 Icon|Column|ColumnValue|ImageFile|HoverText
 -|-|-|-|-|-
 ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/efmnhtransaction_action_accession.png)|SumAction|Anthropology - Accession|efmnhtransaction_action_accession.png|Accession
 ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/efmnhtransaction_action_study.png)|SumAction|Anthropology - Study|efmnhtransaction_action_study.png|Study
 ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/efmnhtransaction_action_loan.png)|SumAction|Anthropology - Transaction|efmnhtransaction_action_loan.png|Loan
 
-## emultimedia
+### emultimedia
+
 Icon|Column|ColumnValue|ImageFile|HoverText
 -|-|-|-|-|-
 ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/EMuMedRestric_90b.png)|AdmPublishWebNoPassword|No|EMuMedRestric_90b.png|
