@@ -1,4 +1,5 @@
 ## Icons displayed for various modules:
+Scroll to the right to see an icon's hover text/explanation
 
 Icon|Module|Column|ColumnValue|ImageFile|HoverText
 -|-|-|-|-|-
