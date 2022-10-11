@@ -6,7 +6,7 @@
 
 # eevents
 ## Relocate
-## Clone
+## [Clone Event](https://github.com/fieldmuseum/EMu-Documentation/discussions/683)
 
 *** 
 
