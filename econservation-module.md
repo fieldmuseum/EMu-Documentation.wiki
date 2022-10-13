@@ -20,11 +20,9 @@ The conservation module records the condition and treatment of objects in the da
 * **Preparation** - Documents the procedure used to extract fossils from their matrix.
 * **Condition Check** - A description of the current condition of the object.  Includes any damage or degradation to the object.
 
-
- 
-
 ## Record Structure: 
-**_Parent/Child;_** linking to an event in the EveMasterEvent (Master Event) field will place an event above the current one. All events with the same Master Event will show in the EveSubEvents_tab (Sub Event) field.
+**_Parent/Child->Hierarchical;_** Is a special case of a Parent/Child: Here there is a parent/child relationship inherent to the nature of the record and its data.The record itself inherits data from its parent and or there any logic that changes data, based on the presence of a parent/child attachment. 
+
 
 ***
 
