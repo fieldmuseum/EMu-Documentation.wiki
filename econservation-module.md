@@ -10,32 +10,15 @@ The conservation module records the condition and treatment of objects in the da
 
 ## Record Types:
 
-### Analysis Report 
-- a description of a test run on an object to determine presence or absence of specific attributes (chemicals, eg arsenic etc.)
-
-### Treatment Report 
-- a description of the treatments an object has undergone during the process of conservation.
-
-### Loan Condition Report 
-- a formal report of the condition of an object of concern
-
-### Loan Condition Report - Incoming 
-- a formal report of the condition of an object of concern during the incoming leg of an Exhibit or Loan.
-
-### Loan Condition Report - Outgoing 
-- a formal report of the condition of an object of concern during the outgoing leg of an Exhibit or Loan
-
-### Loan Condition Report - Returning 
-- a formal report of the condition of an object of concern upon return of an Exhibit or Loan 
-
-### Loan Condition Report - During 
-- a formal report of the condition of an object of concern during an Exhibit or Loan 
-
-### Preparation 
-- Documents the procedure used to extract fossils from their matrix.
-
-### Condition Check
-- a description of the current condition of the object.  Includes any damage or degradation to the object.
+* **Analysis Report** - A description of a test run on an object to determine presence or absence of specific attributes (chemicals, eg arsenic etc.)
+* **Treatment Report** - A description of the treatments an object has undergone during the process of conservation.
+* **Loan Condition Report** - A formal report of the condition of an object of concern
+* **Loan Condition Report - Incoming** - A formal report of the condition of an object of concern during the incoming leg of an Exhibit or Loan.
+* **Loan Condition Report - Outgoing ** - A formal report of the condition of an object of concern during the outgoing leg of an Exhibit or Loan
+* **Loan Condition Report - Returning** - A formal report of the condition of an object of concern upon return of an Exhibit or Loan 
+* **Loan Condition Report - During** - A formal report of the condition of an object of concern during an Exhibit or Loan 
+* **Preparation** - Documents the procedure used to extract fossils from their matrix.
+* **Condition Check** - A description of the current condition of the object.  Includes any damage or degradation to the object.
 
 
  
