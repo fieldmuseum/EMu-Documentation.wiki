@@ -28,7 +28,11 @@ The conservation module records the condition and treatment of objects in the da
 
 ## Fields
 ### Mandatory
-*
+* InfConservator_tab
+* InfRecordDate (When InfRecordType <> Preparation)
+* InfRecordType
+* ObjObjectsConserved_tab(When InfRecordType <> Preparation)
+
 ### Unique
 * 
 ### Ditto Skip
