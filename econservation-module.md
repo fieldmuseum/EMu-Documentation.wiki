@@ -52,6 +52,19 @@ The conservation module records the condition and treatment of objects in the da
 *
 
 ***
+## Summary String(s)
+Requests and updates to the summary string should be submitted as issues and tagged `econservation`. When approved they should be documented in structural changes.
+
+### Default
+ObjObjectsConserved_tab [DarCatalogNumber +” “ + DarRelatedInformation + “ “ + DarScientificName] + “-” + InfRecordType  + “ [“ + InfRecordDate + “]”
+> e.g.(irn 24237) 20737 -- gauntlets -- Condition Report [8/20/1996]
+
+### InfRecordType = “Condition Check”
+
+ObjObjectsConserved_tab [DarCatalogNumber +” “ + DarRelatedInformation + “ “ + DarScientificName] + “-” + InfRecordType  + “ [“ + InfRecordDate + “ Checked: “ + (Most recent date in New Field “Date Checked”/New Checks Tab) + “]”
+
+
+***
 
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request
