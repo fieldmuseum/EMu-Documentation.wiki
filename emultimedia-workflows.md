@@ -11,10 +11,10 @@
 * Do you need to serve/publish it somewhere else?
 
 2. **Four required Audubon Core terms**
-* identifier [defaults to multimedia GUID]
-* type [EMu/Resource Type needs to use the DCMI controlled vocab]
-* rights [we need to check defaults + existing mm records]
-* metadataLanguage [“English” - default for now]
+* _aud:identifier_ [defaults to multimedia GUID]
+* _aud:type_ [EMu/Resource Type needs to use the DCMI controlled vocab]
+* _aud:rights_ [we need to check defaults + existing mm records]
+* _aud:metadataLanguage_ [“English” - default for now]
 
 ***
 
