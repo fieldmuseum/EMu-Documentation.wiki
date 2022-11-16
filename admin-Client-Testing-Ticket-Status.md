@@ -2,8 +2,7 @@
 ## RESOLVED: COMPLETE
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
-| blah | blah | blah | blah | blah |
-
+| FMNH-394 | update | FMNH: efmnhrepatriation IntOrganisation_tab & Dept. autofill issue | RESOLVED IN TEST | KW |
 
 
 
@@ -64,7 +63,6 @@
 | FMNH-180 | OPEN | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | NOT RESOLVED | SG |
 | FMNH-187 | OPEN | FMNH efmnhtransactions: / Loan Return table rows | NOT RESOLVED | SG |
 | FMNH-380 | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG |
-| FMNH-394 | OPEN | FMNH: efmnhrepatriation IntOrganisation_tab & Dept. autofill issue | NOT RESOLVED | JJ |
 | FMNH-265 | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG |
 | FMNH-398 | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) Outstanding issues are now in ticket | NOT RESOLVED | JJ |
 | IN00085036 | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status can still scramble -- e.g. test event irn 6408 [before](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event_drag_drop_1_before.jpg) / [after](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event_drag_drop_2_after.jpg))  | NOT RESOLVED | KW |
