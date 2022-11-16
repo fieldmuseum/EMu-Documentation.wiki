@@ -2,7 +2,7 @@
 ## RESOLVED: COMPLETE
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
-| FMNH-394 | update | FMNH: efmnhrepatriation IntOrganisation_tab & Dept. autofill issue | RESOLVED IN TEST | KW |
+| FMNH-394 | resolved | FMNH: efmnhrepatriation IntOrganisation_tab & Dept. autofill issue | RESOLVED IN TEST | KW |
 
 
 
