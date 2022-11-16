@@ -84,4 +84,5 @@
 | IN00121052 | Open | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | | SG |
 | IN00147072 | Open | FMNH: Missing date field icons. | | SG |
 | FMNH-285 | Closed / to be reopened by Axiell | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | NOT RESOLVED | KW |
+| FMNH-374 | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED  | KW |
 
