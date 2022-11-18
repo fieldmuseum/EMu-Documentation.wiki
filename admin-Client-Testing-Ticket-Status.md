@@ -25,11 +25,14 @@
 | IN00101441 | resolved | FMNH - AudAccessURI / case-sensitive logic | RESOLVED IN TEST | KW |
 | IN00058313 | resolved | FMNH: etaxonomy Confidence field inappropriately saves | RESOLVED IN TEST | SG |
 | IN00113197 | in progress |  FMNH: esites current name/synonomy functionality does not give prompts/ create synonyms | RESOLVED 
+| IN00142522 | resolved | Fields disappearing and becoming read only for Anthro Groups | RESOLVED Registry | JJ |
+| IN00147072 | resolved | FMNH: Missing date field icons. (V. 2211081) | RESOLVED IN TEST | SG |
 
 ## RESOLVED: IN TEST
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
 | FMNH-254 | reopened | 2019 EMu Dev.- esites - AllLatTab : UTM Zone, Auto-fill UTM | RESOLVED IN TEST | SG |
+| IN00140512 | resolved | Incorrect Value is autogenerating in etaxonomy rank field instead of Infraorder (v. 2211081) | RESOLVED IN TEST | JJ |
 
 ## RESOLVED: REFRESH DATA
 | Ticket  | Axiell status | Description | Status | Tester | 
@@ -75,14 +78,12 @@
 | IN00144331 | Open | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW |
 | FMNH-400 | Open| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | NOT RESOLVED | SG/JJ |
 | IN00135386 | Open | PriStatus and PriLoanStatus not generating data as excpected in ecatalogue | NOT RESOLVED | JJ |
-| IN00140512 | On Hold | Incorrect Value is autogenerating in etaxonomy rank field instead of Infraorder | NOT RESOLVED | JJ |
-| IN00142522 | Open | Fields disappearing and becoming read only for Anthro Groups | NOT RESOLVED | JJ |
 | IN00143266 | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ |
 | IN00131643 | Open | FMNH EMu XML exports & xml-schema issues | | KW |
 | SR00135555 | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW |
 | IN00146132 | New | FMNH: efmnhrepatriation increase table size | | SG |
 | IN00121052 | Open | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | | SG |
-| IN00147072 | Open | FMNH: Missing date field icons. | | SG |
+
 | FMNH-285 | Closed / to be reopened by Axiell | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | NOT RESOLVED | KW |
 | FMNH-374 | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED  | KW |
 
