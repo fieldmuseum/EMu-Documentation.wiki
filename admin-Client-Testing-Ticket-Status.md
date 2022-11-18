@@ -26,13 +26,14 @@
 | IN00058313 | resolved | FMNH: etaxonomy Confidence field inappropriately saves | RESOLVED IN TEST | SG |
 | IN00113197 | in progress |  FMNH: esites current name/synonomy functionality does not give prompts/ create synonyms | RESOLVED 
 | IN00142522 | resolved | Fields disappearing and becoming read only for Anthro Groups | RESOLVED Registry | JJ |
-| IN00147072 | resolved | FMNH: Missing date field icons. (V. 2211081) | RESOLVED IN TEST | SG |
 
 ## RESOLVED: IN TEST
 | Ticket  | Axiell status | Description | Status | Tester | 
 | --- | --- | --- | --- | --- |
 | FMNH-254 | reopened | 2019 EMu Dev.- esites - AllLatTab : UTM Zone, Auto-fill UTM | RESOLVED IN TEST | SG |
 | IN00140512 | resolved | Incorrect Value is autogenerating in etaxonomy rank field instead of Infraorder (v. 2211081) | RESOLVED IN TEST | JJ |
+| IN00147072 | resolved | FMNH: Missing date field icons. (V. 2211081) | RESOLVED IN TEST | SG |
+
 
 ## RESOLVED: REFRESH DATA
 | Ticket  | Axiell status | Description | Status | Tester | 
