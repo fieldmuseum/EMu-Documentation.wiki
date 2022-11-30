@@ -84,7 +84,6 @@
 | SR00135555 | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW |
 | IN00146132 | New | FMNH: efmnhrepatriation increase table size | | SG |
 | IN00121052 | Open | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | | SG |
-
 | FMNH-285 | Closed / to be reopened by Axiell | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | NOT RESOLVED | KW |
 | FMNH-374 | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED  | KW |
 
