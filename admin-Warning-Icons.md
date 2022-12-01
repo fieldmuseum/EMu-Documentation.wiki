@@ -55,6 +55,6 @@
 | ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/ecatalog_rights_R42x42.png)|SecRecordStatus|Restricted|ecatalog_rights_R.png|Restricted media - check Security and Rights/licensing prior to reusing. | 
 
 ## Other Museum's icon sets
-- [Alert Icons Folder)[https://drive.google.com/drive/folders/1RfT8-Hmumd1IeUAEdmP0bX3ocbqtXNxa?usp=share_link]
+- [Alert Icons Folder](https://drive.google.com/drive/folders/1RfT8-Hmumd1IeUAEdmP0bX3ocbqtXNxa?usp=share_link)
 - - [Yale Peabody](https://docs.google.com/spreadsheets/d/1YGj0dtrMhApuQMnq6_Oe6J8vua8IPQuk)
 - - [CMH](https://docs.google.com/spreadsheets/d/1TtdlufM_lVyDOzj5jKhRTdAbrgadtzpG)
