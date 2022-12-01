@@ -1,5 +1,9 @@
 ## Icons displayed for various modules:
 
+## Other Museum's icon sets
+- [Yale Peabody](https://drive.google.com/drive/folders/1K1G7cn97OPxyCecBxLs29zsZrri-vkMH?ths=true)
+- [CMH](https://docs.google.com/spreadsheets/d/1TtdlufM_lVyDOzj5jKhRTdAbrgadtzpG)
+
 ### ecatalogue
 
 | Icon | Column | ColumnValue | ImageFile | HoverText |
