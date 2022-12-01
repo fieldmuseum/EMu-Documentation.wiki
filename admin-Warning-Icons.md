@@ -1,8 +1,4 @@
-## Icons displayed for various modules:
-
-## Other Museum's icon sets
-- [Yale Peabody](https://drive.google.com/drive/folders/1K1G7cn97OPxyCecBxLs29zsZrri-vkMH?ths=true)
-- [CMH](https://docs.google.com/spreadsheets/d/1TtdlufM_lVyDOzj5jKhRTdAbrgadtzpG)
+## FMNH Icons displayed for various modules:
 
 ### ecatalogue
 
@@ -58,3 +54,6 @@
 | ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/emultimedia_approv42x42.png)|SecRecordStatus|Requires Approval|emultimedia_approv.png|Approval required prior to using this media - check Security and Rights or licensing. |
 | ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/ecatalog_rights_R42x42.png)|SecRecordStatus|Restricted|ecatalog_rights_R.png|Restricted media - check Security and Rights/licensing prior to reusing. | 
 
+## Other Museum's icon sets
+- [Yale Peabody](https://drive.google.com/drive/folders/1K1G7cn97OPxyCecBxLs29zsZrri-vkMH?ths=true)
+- [CMH](https://docs.google.com/spreadsheets/d/1TtdlufM_lVyDOzj5jKhRTdAbrgadtzpG)
