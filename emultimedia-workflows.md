@@ -99,6 +99,8 @@
 
 ## [How to Catalog Photogrammetry Image Sets in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/337)
 
+## [SketchFab and EMu](https://docs.google.com/document/d/17f2wdiyn6pIMM8SNnROko6euaUnLFyizJGur0GjJKCA)
+
 ***
 
 # EMu Admin access
