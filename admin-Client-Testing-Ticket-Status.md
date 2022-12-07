@@ -5,9 +5,6 @@
 | FMNH-394 | resolved | FMNH: efmnhrepatriation IntOrganisation_tab & Dept. autofill issue | RESOLVED IN TEST | KW |
 
 
-
-
-
 # Version 5.1 (2208041)
 ## RESOLVED: COMPLETE
 | Ticket  | Axiell status | Description | Status | Tester | 
@@ -86,4 +83,4 @@
 | IN00121052 | Open | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | | SG |
 | FMNH-285 | Closed / to be reopened by Axiell | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | NOT RESOLVED | KW |
 | FMNH-374 | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED  | KW |
-
+| IN00157333 | Open | FMNH - mislabelled Cited/Taxonomic group-box in eparties | NOT RESOLVED  | KW |
