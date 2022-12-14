@@ -189,10 +189,6 @@ https://vocab.org/aiiso/
 
 ***
 # esites
-## Documenting who did the work to georeference a record.
-
-### Collector Assigned
-- At the 13 December EMu User group meeting it was agreed that the phrase "Collector Assigned" would be used when a georeference was acquired from the actual collector (either because it is written on the label or was found in a collection/field notebook).
 
 ## Standard Country Names
 
@@ -312,16 +308,16 @@ Follow these guidelines and best practices where possible:
 
 https://docs.gbif-uat.org/georeferencing-best-practices/1.0/en/
 
+### Documenting who did the work to georeference a record.
+
+**Collector Assigned**
+- At the 13 December EMu User group meeting it was agreed that the phrase "Collector Assigned" would be used when a georeference was acquired from the actual collector (either because it is written on the label or was found in a collection/field notebook).
+
+
 ## How to document dual place names
 Some place names are in two languages that have equal status. For example [some official place names in New Zealand are dual names](https://enwik.org/dict/List_of_dual_place_names_in_New_Zealand), incorporating both the original Māori place names and the English names given since European settlement, incorporating both the original Māori place names and the English names given since European settlement.
 
 - In EMu these should be placed in the field as written following the rules of that place so for example `Ahukawakawa (Sphagnum Moss Swamp)`
-
-
-
-
-
-
 
 
 
