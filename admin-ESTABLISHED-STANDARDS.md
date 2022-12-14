@@ -189,11 +189,16 @@ https://vocab.org/aiiso/
 
 ***
 # esites
+## Documenting who did the work to georeference a record.
+
+### Collector Assigned
+- At the 13 December EMu User group meeting it was agreed that the phrase "Collector Assigned" would be used when a georeference was acquired from the actual collector (either because it is written on the label or was found in a collection/field notebook).
+
 ## Standard Country Names
 
 All collections will use the ISO 3166 Country Names list (https://www.iso.org/iso-3166-country-codes.html; Search https://www.iso.org/obp/ui/#search) in the political hierarchy of all esites records country names. The official 2-letter code will be included in all Country records based on this value.
 
-See “Documenting synonyms and historical names” for information on how to handle names not found in this list.
+- See Also “Documenting synonyms and historical names” for information on how to handle names not found in this list.
 
 ### [West Indies hierarchy](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
 
