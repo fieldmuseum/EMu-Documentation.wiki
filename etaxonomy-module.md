@@ -108,11 +108,11 @@ ClaScientificName
 ***
 
 # STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request [[version X]]()]
+## Reason(s) for Change Request [[version 6.1]](https://docs.google.com/document/d/1bWJiGnAaMm7tBwjtn_x4L6RTvkfIWlo8JWvjdJIbup8)]
 ### Status
 * Version 5.1
-* Funded - [In live]
+* Funded - [IMLS Empowereg Grant]
 * FMNH Specific customisation
 
 ## Details
-* xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+* Updates for identification keys
