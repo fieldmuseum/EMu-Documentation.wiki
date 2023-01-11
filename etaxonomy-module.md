@@ -116,3 +116,4 @@ ClaScientificName
 
 ## Details
 * Updates for identification keys
+* Rare and Endangered, CITES tracking for loans across departments
