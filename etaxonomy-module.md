@@ -111,7 +111,7 @@ ClaScientificName
 ## Reason(s) for Change Request [[version 6.1]](https://docs.google.com/document/d/1bWJiGnAaMm7tBwjtn_x4L6RTvkfIWlo8JWvjdJIbup8)]
 ### Status
 * Version 5.1
-* Funded - [IMLS Empowereg Grant]
+* Funded - [IMLS Empowered Grant]
 * FMNH Specific customisation
 
 ## Details
