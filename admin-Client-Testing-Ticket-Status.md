@@ -79,17 +79,17 @@
 | FMNH-180 | OPEN | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | NOT RESOLVED | SG | |
 | FMNH-380 | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG | |
 | FMNH-265 | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG | |
-| FMNH-398 | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding (v 2301101) issues are now in ticket | NOT RESOLVED | JJ | |
-| IN00085036 | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status can still scramble -- e.g. test event irn 850 [1-orig](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_1_orig.png) / [2-edit](https://github.com/fieldmuseum/EMu-Documentation/blob/master/Screenshots/event850_drag_drop_2_edit.png?raw=true) / [3-post-save](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_3_save.png))  | NOT RESOLVED | KW | 2022-jan-12 |
-| IN00086355 | Open | FMNH - esites issue with >249 Lat/Long values (client still hangs instead of error msg) | NOT RESOLVED | KW | |
-| IN00144331 | Open | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW | 2022-jan-11 |
+| FMNH-398 | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding (v 2301101) issues are now in ticket | NOT RESOLVED | JJ | 2023-jan-11 |
+| IN00085036 | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status & notes can still scramble -- e.g. test event irn 850 [1-orig](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_1_orig.png) / [2-edit](https://github.com/fieldmuseum/EMu-Documentation/blob/master/Screenshots/event850_drag_drop_2_edit.png?raw=true) / [3-post-save](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_3_save.png))  | NOT RESOLVED | KW | 2023-jan-12 |
+| IN00086355 | Open | FMNH - esites issue with >249 Lat/Long values (client still hangs instead of error msg for csv-import or front-end edits) | NOT RESOLVED | KW | 2023-jan-12 |
+| IN00144331 | Open | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW | 2023-jan-11 |
 | FMNH-400 | Open| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | NOT RESOLVED | SG/JJ | |
 | IN00135386 | Open | PriStatus and PriLoanStatus not generating data as excpected in ecatalogue | NOT RESOLVED | JJ | |
 | IN00143266 | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ | |
 | IN00131643 | Open | FMNH EMu XML exports & xml-schema issues | | KW | |
 | SR00135555 | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW | |
-| IN00146132 | Open | FMNH: efmnhrepatriation increase table size | NOT RESOLVED | SG | 2022-jan-11 |
+| IN00146132 | Open | FMNH: efmnhrepatriation increase table size | NOT RESOLVED | SG | 2023-jan-11 |
 | IN00121052 | Open | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | | SG | |
-| FMNH-374 | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED  | KW | 2022-jan-11 |
+| FMNH-374 | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED  | KW | 2023-jan-11 |
 | IN00157333 | Open | FMNH - mislabelled Cited/Taxonomic group-box in eparties | NOT RESOLVED  | KW | |
 | IN00157477 | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
