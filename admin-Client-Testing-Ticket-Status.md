@@ -83,7 +83,7 @@
 | IN00085036 | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status & notes can still scramble -- e.g. test event irn 850 [1-orig](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_1_orig.png) / [2-edit](https://github.com/fieldmuseum/EMu-Documentation/blob/master/Screenshots/event850_drag_drop_2_edit.png?raw=true) / [3-post-save](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_3_save.png))  | NOT RESOLVED | KW | 2023-jan-12 |
 | IN00086355 | Open | FMNH - esites issue with >249 Lat/Long values (client still hangs instead of error msg for csv-import or front-end edits) | NOT RESOLVED | KW | 2023-jan-12 |
 | IN00144331 | Open | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW | 2023-jan-11 |
-| FMNH-400 | Open| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | NOT RESOLVED | SG/JJ | |
+| FMNH-400 | Open| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | NOT RESOLVED | SG/JJ | 2023-jan-29 |
 | IN00135386 | Open | PriStatus and PriLoanStatus not generating data as excpected in ecatalogue | NOT RESOLVED | JJ |2023-jan-17 |
 | IN00143266 | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ | 2023-jan-19 |
 | IN00131643 | Open | FMNH EMu XML exports & xml-schema issues | | KW | |
