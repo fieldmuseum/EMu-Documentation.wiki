@@ -85,7 +85,7 @@
 | IN00144331 | Open | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW | 2023-jan-11 |
 | FMNH-400 | Open| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | NOT RESOLVED | SG/JJ | |
 | IN00135386 | Open | PriStatus and PriLoanStatus not generating data as excpected in ecatalogue | NOT RESOLVED | JJ |2023-jan-17 |
-| IN00143266 | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ | |
+| IN00143266 | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ | 2023-jan-19 |
 | IN00131643 | Open | FMNH EMu XML exports & xml-schema issues | | KW | |
 | SR00135555 | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW | |
 | IN00146132 | Open | FMNH: efmnhrepatriation increase table size | NOT RESOLVED | SG | 2023-jan-11 |
