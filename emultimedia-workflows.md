@@ -69,6 +69,9 @@
 # [Illustrations without documented permission/usage license](https://github.com/fieldmuseum/EMu-Documentation/discussions/328)
 
 ***
+# [Artwork/Illustrations/Scanned Pages and Transcriptions in EMu](https://docs.google.com/document/d/1gr7dX_1VtRNcVGw5HA1Qoc5wQThrr7cgvP69e0es6Vg/edit#heading=h.tz20qgoyjyi2)
+
+***
 
 # [How to document Embargoed media](https://github.com/fieldmuseum/EMu-Documentation/discussions/329)
 
