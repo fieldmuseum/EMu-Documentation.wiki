@@ -213,6 +213,7 @@ Wherever possible, in order to remove ambiguity, abbreviations should be avoided
 Exceptions: Agreed abbreviations
 e.g. cardinal directions and distance units that can be used. Any user may propose a new abbreviation to be added to the list by submitting it to the EMu user group agenda for discussion for power users. 
 * [Working group agreed abbreviations](https://github.com/fieldmuseum/EMu-Documentation/blob/master/Standards/esites/abbreviations_for_locality_strings.csv)
+* [Discussion googlesheet](https://docs.google.com/spreadsheets/d/1kpxAXh-_Y-54DmfuAOvTmFXckZsH2_VP1jFDLvCIUZw)
 
 #### Fractions and decimals 
 Be aware that conversion from a written fraction e.g. ¼ to a decimal e.g. 0.5 can have unintended consequences with regard to precision i.e. 0.5 is not the same as 0.500. Any such conversions for the purpose of georeferencing should be noted on the lat/lon tab in the georeferencing remarks field. Note that TRS fractions should not be converted to decimals.
