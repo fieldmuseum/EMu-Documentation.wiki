@@ -102,13 +102,25 @@ Summary String = ColCollaborationName
 ## Reason(s) for Change Request [version 0.1](https://docs.google.com/document/d/1SVa3fAmbOY28rwy0JQ8SXLHm2tErqTSE)
 Community proposal from Axiell User Special Interest Group to develop a specification for a standard eparties module that encompasses current and future needs. 
 
-* 11 Jan 2023: draft v0.1 submitted to Axiell for review.
-* 11 Oct 2021: [Original FMNH Rethinking the Parties Module document](https://docs.google.com/document/d/12huOIMxHPQfVga-RybxvNtqckWbqdGJxx1owUV_XAE4)
+The eparties module is one of the foundational elements of EMu and unlike any other module it touches every other module. 
+
+Its primary purposes are to document:
+individuals, 
+groups of individuals, and 
+organizations.
+
+Over time the data structures used in this module have become increasingly out of date. The documentation of people, groups and organizations has traditionally been inherently linked to methods and purposes of data collection rather than as accurate representations of those entities. The data structures needed to accommodate this more accurate information need to be broader, more flexible and inclusive. 
+
+In order to represent the data required to respond to better understanding and changing needs, most institutions have found it necessary to sub-class the eparties module–in many cases solving similar problems multiple times. 
 
 ### Status
 * Version 8
 * Axiell - In Discussion
 * Axiell Clientwide customisation
+
+* 11 Jan 2023: draft v0.1 submitted to Axiell for review.
+* 11 Oct 2021: [Original FMNH Rethinking the Parties Module document](https://docs.google.com/document/d/12huOIMxHPQfVga-RybxvNtqckWbqdGJxx1owUV_XAE4)
+
 
 ## Reason(s) for Change Request [version 3.1](https://drive.google.com/file/d/1JP9RictLKSq1rh3MZDFMQrSXHgETeImx/view?usp=sharing)
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
