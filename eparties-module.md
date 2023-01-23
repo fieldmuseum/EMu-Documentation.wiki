@@ -103,6 +103,7 @@ Summary String = ColCollaborationName
 Community proposal from Axiell User Special Interest Group to develop a specification for a standard eparties module that encompasses current and future needs. 
 
 11 Oct 2021: [Original FMNH Rethinking the Parties Module document](https://docs.google.com/document/d/12huOIMxHPQfVga-RybxvNtqckWbqdGJxx1owUV_XAE4)
+11 Jan 2023: eparties combined redesign proposal - Rethinking the parties module - draft v0.1 submitted to Axiell for review.
 
 ### Status
 * Version 8
