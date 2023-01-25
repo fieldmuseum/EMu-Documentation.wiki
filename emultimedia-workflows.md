@@ -41,6 +41,10 @@
 
 ***
 
+# Audio
+See: https://github.com/fieldmuseum/EMu-Documentation/discussions/764
+
+***
 # Video
 ## [Footage / Media Backup (on FMNH Networked Storage](https://github.com/fieldmuseum/EMu-Documentation/discussions/321)
 
