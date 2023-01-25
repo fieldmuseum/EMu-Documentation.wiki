@@ -48,7 +48,88 @@ You can find fields that use this lookup list in the [Qualifiers](https://github
 ## Imaging Data Standards
 [Intranet page](http://intranet.fieldmuseum.org/emu/node/6308)
 ## File Naming conventions
-[Intranet page](http://intranet.fieldmuseum.org/emu/node/7069)
+1. No special characters, diacritics or spaces should be used in filenames.  Specifically, avoid these:
+> . , : ; - ~ ! @ # $ % & ^ * ` / \ () [] {} <> ? ' “
+> áÁàÀâ äÄãÃåÅæÆçÇéÉèÈêÊëËíÍìÌîÎïÏñÑóÓòÒôÔöÖõÕøØœŒßúÚùÙûÛüÜ
+2. Keep filenames under 100 characters -- Preferably under 50.
+
+- Here's what can happen if you try to transfer files with longer names across network storage:
+<img width="447" alt="too_long_filename" src="https://user-images.githubusercontent.com/702709/214654741-b33918bb-18b9-4f1a-91e0-8b9a079e90c5.png">
+
+If the following does not cover your situation then this is a [useful reference on naming conventions](https://support.apple.com/en-us/HT202808).
+
+### Action
+- For event photos: [Event irn or short name]_[Photographer last name]_[sequence number]
+> e.g., "MembersNight2019_Suwa_1.jpg", "7781_Smith_2.jpg"
+- 
+
+### Anthropology
+- For objects: "CatalogueNumber_Angle_Side"
+- For catalogue cards:  "CatalogueNumber" + "CC" + "front"/"back"
+
+### Botany
+- "Barcode" + "[summary data from the catalog record it attaches to, taxon]"
+> e.g., "V001234F.jpg"
+
+[from Botany EMu Manual](http://intranet.fieldmuseum.org/sites/default/files/BotanyEMuManual.pdf)
+
+### Conservation
+- Project code_Catalog number_subnumbers (if any)_Shot description_ETC tag (if any).Filename extension
+> e.g., "CV2286_9725518_1_CaseInterior_ETC.jpg"
+
+### Exhibitions
+- For object-specific images:  "ExhibitObjectNumber_description_optional_EX"
+- Remove dashes ("-") in Exhibit Object Numbers.
+> e.g., "AAD013_snap_EX.jpg"
+
+
+### Geology
+
+- Collection prefix_specimen Catalog number_suffix (if any)_descriptive term
+> e.g., "PE100a_label.jpg", "PE100a_lateral.jpg", "PE100a_closeup.jpg", "PE100a_view2.jpg"
+
+
+### Fossil Prep Lab:
+- Field number_Sequence number_Collection code
+> e.g., "UT130994219_1_PR.jpg"
+
+### Photo Archives
+- Deptcode (A/B/GEO/Z/GN) + Neg# + _ + negsub# + c or d; 
+
+- (from [Photo Archives Digital Identifier](http://intranet.fieldmuseum.org/sites/default/files/foremu_photoarchives_assign_numbers_0.pdf) [documentation](http://intranet.fieldmuseum.org/sites/default/files/foremu_photoarchives_assign_numbers_0.pdf))
+> e.g., "GN92442d.jpg"
+
+### Repatriation
+- For correspondence and agreements (e.g., MOUs):
+"[Tribe/Group/Person-name]_[Document Type]_YYYYMMDD_[optional brief document title]"
+> e.g., "Wiyot_Agreement_20170120.pdf"
+
+### Zoology
+- (and specifically [Insects](http://intranet.fieldmuseum.org/emu/node/4923)) "Catalog number_Descriptive info_Division abbreviation"
+> e.g., "999999_Genus_species_typestatus_view_IN.jpg"
+
+
+### Others
+#### For ledger-book scans:
+- Volume# + catalog number range (e.g., "1_4000" = 1 to 4000) + (Ledger Series Name, if any) + Collection
+> e.g., "Vol1_1_4000_InvertsCat_IZ.pdf"
+
+
+#### Documentation for photo-shoots or projects with Event #s:
+- "[project#]_[optional sequence ##]_delivery_email.pdf"
+- "[project#]_[optional sequence ##]_request.pdf"
+- "[project#]_[optional sequence ##]_notes.pdf"
+- "[project#]_[optional sequence ##]_release.pdf"
+- "[project#]_[optional sequence ##]_MEO.pdf"
+
+If not sure what kind of email/correspondence, use:
+- "[project#]_[optional sequence ##]_correspondence.pdf"
+
+
+### MorphoSource: [Institution code]_[Collection Code]_[Catalog #]_[Genus]_[part, if specified]
+> e.g., "FMNH_M_12345_Genus_cranium.zip"
+
+
 
 ## 2D Still images
 
