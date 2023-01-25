@@ -93,7 +93,7 @@ If the following does not cover your situation then this is a [useful reference 
 ### Photo Archives
 - Deptcode (A/B/GEO/Z/GN) + Neg# + _ + negsub# + c or d; 
 
-- (from [Photo Archives Digital Identifier](http://intranet.fieldmuseum.org/sites/default/files/foremu_photoarchives_assign_numbers_0.pdf) [documentation - foremu_photoarchives_assign_numbers_0.pdf](https://github.com/fieldmuseum/EMu-Documentation/files/10502683/foremu_photoarchives_assign_numbers_0.pdf)
+- from [Photo Archives Digital Identifier documentation](https://github.com/fieldmuseum/EMu-Documentation/files/10502683/foremu_photoarchives_assign_numbers_0.pdf)
 
 > e.g., "GN92442d.jpg"
 
