@@ -175,7 +175,7 @@ Only make Multimedia records for URLs that reference online resources -- i.e., N
 * * Image | CT Data = ZIP* or TAR* containing folder for 1 scan dataset (set of TIFF or BMP) 
 * * Image | Image Set = ZIP* or TAR* containing folder for 1 image set (set of JPG, TIFF, or BMP files)
 * **Still Images**
-* * StillImage = JPG, DNG
+* * StillImage = JPG, [DNG](https://github.com/fieldmuseum/EMu-Documentation/discussions/765)
 * * StillImage | X-ray = DCM or 16-bit grayscale TIFF
 * InteractiveResource
 * * InteractiveResource = ZIP* or TAR*
