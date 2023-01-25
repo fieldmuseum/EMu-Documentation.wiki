@@ -39,8 +39,6 @@ You can find fields that use this lookup list in the [Qualifiers](https://github
 [Intranet page](http://intranet.fieldmuseum.org/emu/node/5970)
 ## General Imaging standards:
 [Intranet page](http://intranet.fieldmuseum.org/it/node/6308)
-## File Type & Format standards:  
-[Intranet page](http://intranet.fieldmuseum.org/emu/node/5969)
 ## EMu Databasing Standards and Appropriate Use
 [Googledoc](https://docs.google.com/document/d/1m0iqslzv2LW7xDFUzg-DWxH9sXgQzmeTPcZwOrL_YeI/edit)
 ## Cataloging multimedia - standards & protocols
