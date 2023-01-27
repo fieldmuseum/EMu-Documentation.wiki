@@ -167,30 +167,30 @@ If not sure what kind of email/correspondence, use:
 ## URLs 
 Only make Multimedia records for URLs that reference online resources -- i.e., NOT for online publications (which go in Bibliography) or resolvable specimen GUIDs (which go in Catalogue / as Associated records)
 
-## Standard File Formats permitted in EMu
-* **Datasets**
-* * Dataset = CSV, ODS, ZIP* or TAR*
-* * Dataset | Sequence = ZIP* or TAR*
-* **Images**
-* * Image | 3D model = PLY, STL, or OBJ 
-* * Image | CT Data = ZIP* or TAR* containing folder for 1 scan dataset (set of TIFF or BMP) 
-* * Image | Image Set = ZIP* or TAR* containing folder for 1 image set (set of JPG, TIFF, or BMP files)
-* **Still Images**
-* * StillImage = JPG, [DNG](https://github.com/fieldmuseum/EMu-Documentation/discussions/765)
-* * StillImage | X-ray = DCM or 16-bit grayscale TIFF
-* InteractiveResource
-* * InteractiveResource = ZIP* or TAR*
-* * InteractiveResource = qr-code 
-* **Moving Image**
-* * MovingImage | Video = mp4 or mov
-* * MovingImage | Animation = mp4 or mov
-* **Software**
-* * Software = ZIP* or TAR*
-* **Sound**
-* * Sound = MP3, WAV
-* **Text**
-* * Text | Document = TXT, PDF, or ODT
-* * Text | Permit = PDF
+## Standard File Formats permitted for a given Resource Type | Subtype in EMu
+**Dataset**
+* Dataset = CSV, ODS, ZIP* or TAR*
+* Dataset | Sequence = ZIP* or TAR*
+**Images**
+* Image | 3D model = PLY, STL, or OBJ 
+* Image | CT Data = ZIP* or TAR* containing folder for 1 scan dataset (set of TIFF or BMP) 
+* Image | Image Set = ZIP* or TAR* containing folder for 1 image set (set of JPG, TIFF, or BMP files)
+**Still Images**
+* StillImage = JPG, [DNG](https://github.com/fieldmuseum/EMu-Documentation/discussions/765)
+* StillImage | X-ray = DCM or 16-bit grayscale TIFF
+**InteractiveResource**
+* InteractiveResource = ZIP* or TAR*
+* InteractiveResource = qr-code 
+**Moving Image**
+* MovingImage | Video = mp4 or mov
+* MovingImage | Animation = mp4 or mov
+**Software**
+* Software = ZIP* or TAR*
+**Sound**
+* Sound = MP3, WAV
+**Text**
+* Text | Document = TXT, PDF, or ODT
+* Text | Permit = PDF
 
 NOTE: ZIP or TAR files should include a readme file (PDF or TXT format) describing how the files in the ZIP/TAR were produced (e.g., a CT Data ZIP should include a PDF or TXT readme listing scan settings and other scan-related metadata)
 
