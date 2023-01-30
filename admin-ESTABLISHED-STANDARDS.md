@@ -347,7 +347,7 @@ Valid Options:
 * SA: South America
 
 ## Ocean names
-Oceans should be entered WITHOUT the word Ocean at the end.
+Oceans should be entered WITHOUT the word Ocean at the end. Marine Waterbody boundaries are as indicated in the IHO Limits of Oceans and Seas publication https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf
 
 Valid options:
 * Pacific
