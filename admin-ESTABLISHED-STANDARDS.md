@@ -285,8 +285,7 @@ All collections will use the ISO 3166 Country Names list (https://www.iso.org/is
 
 - See Also “Documenting synonyms and historical names” for information on how to handle names not found in this list.
 
-### (Established Country and Island Hierarchies)[https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3Aesites+label%3ASTANDARD]
-
+### [Established Political and Island Hierarchies](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3Aesites+label%3ASTANDARD)
 * [West Indies hierarchy](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
 
 ## Precise Localities
