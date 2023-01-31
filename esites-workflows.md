@@ -7,9 +7,19 @@
 ***
 # [Location Record Identifiers](https://github.com/fieldmuseum/EMu-Documentation/discussions/311)
 
-# [Creating, Updating and Cleaning Site Records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q)
+***
 
 # [Filling in the UTM fields](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.b68vfsb4mmwc)
+
+***
+
+# [Site Synonymy](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.aux68lr9iqu1)
+* ## [A place gets a new name - Historic](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.7oh9od1qabnt)
+* ## [Documenting names of equal status - Alternate](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.6iwshu4kpqpn)
+
+*** 
+
+# [Creating, Updating and Cleaning Site Records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q)
 
 ## [The OLD Locality Tab(s)](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.s28ho5f76ukb)
 
@@ -30,10 +40,6 @@
 
 ## [Master records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.2zftqxjvxvfc)
 * ### [Searching for master records to use as parents](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.137ewgfbl66j)
-
-## [Site Synonymy](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.aux68lr9iqu1)
-* ### [A place gets a new name - Historic](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.7oh9od1qabnt)
-* ### [Documenting names of equal status - Alternate](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.6iwshu4kpqpn)
 
 ***
 
