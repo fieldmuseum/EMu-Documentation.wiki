@@ -1,28 +1,15 @@
 # Discussion Section [**How To..**](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/how-to?discussions_q=category%3A%22HOW+TO...%22+label%3Aesites) 
+
+* [...document Centroid lat lons](https://github.com/fieldmuseum/EMu-Documentation/discussions/310)
+* [...document no site information](https://github.com/fieldmuseum/EMu-Documentation/discussions/312)
+* [...Redact Locality and Lat/Long Data](https://github.com/fieldmuseum/EMu-Documentation/discussions/313)
+
 ***
-***
-
-# [How to document Centroid lat lons](https://github.com/fieldmuseum/EMu-Documentation/discussions/310)
-
-*** 
-
 # [Location Record Identifiers](https://github.com/fieldmuseum/EMu-Documentation/discussions/311)
-
-*** 
-
-# [How to document no site information](https://github.com/fieldmuseum/EMu-Documentation/discussions/312)
-
-***
-
-# [How to Redact Locality and Lat/Long Data](https://github.com/fieldmuseum/EMu-Documentation/discussions/313)
-
-***
 
 # [Creating, Updating and Cleaning Site Records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q)
 
-## [Filling in the UTM fields](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.b68vfsb4mmwc)
-
-## [Uncertainty](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.hvff9zzca30d)
+# [Filling in the UTM fields](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.b68vfsb4mmwc)
 
 ## [The OLD Locality Tab(s)](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.s28ho5f76ukb)
 
