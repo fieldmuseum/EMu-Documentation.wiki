@@ -377,7 +377,7 @@ http://www.unece.org/fileadmin/DAM/cefact/locode/usa.htm
  “and” or “or” as a separator however for continent and ocean values MUST be from one of the valid Continent Names list 
 ### Qualifiers
 When there is uncertainty about a location, for example when you e see or would want to use a question mark in the locality or name fields **STOP - don't**. This belongs in the Collection Event that is connected to the catalogue record.
-* (How to interpret qualifier field values)[https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#how-to-interpret-qualifier-field-values-in-emu]
+* [How to interpret qualifier field values in EMu](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#how-to-interpret-qualifier-field-values-in-emu)
 
 ## TRS data
 ### Township
