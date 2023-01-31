@@ -371,9 +371,13 @@ UN Ocean Data Standards Volume 1: Recommendation to Adopt ISO 3166-1 and 3166-3 
 http://www.unece.org/fileadmin/DAM/cefact/locode/usa.htm
 
 ## Uncertainty
-* Continent should never be NULL use “International Waters for places that are in the sea but outside of any national boundary.
+### Continents and Oceans
+* Continent should never be NULL use “International Waters" or "Not Known" for places that are in the sea but outside of any national boundary.
 * It is acceptable to have multiple values in Continent/PD2/PD3 or Ocean. Use (lowercase)
  “and” or “or” as a separator however for continent and ocean values MUST be from one of the valid Continent Names list 
+### Qualifiers
+When there is uncertainty about a location, for example when you e see or would want to use a question mark in the locality or name fields **STOP - don't**. This belongs in the Collection Event that is connected to the catalogue record.
+(How to interpret qualifier field values[)https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#how-to-interpret-qualifier-field-values-in-emu]
 
 ## TRS data
 ### Township
