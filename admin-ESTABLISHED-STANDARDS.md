@@ -285,7 +285,9 @@ All collections will use the ISO 3166 Country Names list (https://www.iso.org/is
 
 - See Also “Documenting synonyms and historical names” for information on how to handle names not found in this list.
 
-### [West Indies hierarchy](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
+### (Established Country and Island Hierarchies)[https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3Aesites+label%3ASTANDARD]
+
+* [West Indies hierarchy](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
 
 ## Precise Localities
 These are transliterations of the verbatim locality strings that have been cleaned and standardised:
