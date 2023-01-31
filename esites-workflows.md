@@ -1,3 +1,7 @@
+# Discussion Section [**How To..**](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/how-to?discussions_q=category%3A%22HOW+TO...%22+label%3Aesites) 
+***
+***
+
 # [How to document Centroid lat lons](https://github.com/fieldmuseum/EMu-Documentation/discussions/310)
 
 *** 
