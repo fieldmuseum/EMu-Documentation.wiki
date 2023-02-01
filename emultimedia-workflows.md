@@ -1,20 +1,25 @@
 # General Considerations
 
 1. **Pre-EMu multimedia checklist**
-* Do you have the media/files already? (Or are you about to create it?)
-* Does it belong to the Field Museum? Can we use & archive it?
-> Permissions should be obtained using the Field Museum Media Agreement [draft] if no other contract/license otherwise exists for Multimedia generated for a Field Museum project.
-* What type of file is it?  [Format → workflow]
-* What does its filename look like?  [Follow a standard]
-* How big is it?  [May need file-space-request workflow?]
-* Once it’s in EMu, what do you need to do with it?
-* Do you need to serve/publish it somewhere else?
+    * Do you have the media/files already? (Or are you about to create them?)
+    * Does it belong to the Field Museum? Can we use & archive it?
+      - Permissions should be obtained using the Field Museum Media Agreement [draft] if no other contract/license otherwise exists for Multimedia generated for a Field Museum project.
+      - For related workflows, see [erights module documentation](https://github.com/fieldmuseum/EMu-Documentation/wiki/erights-module#faq--qa--issues--project)
+    * What type of file is it?
+      - See [Standard formats](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#standard-file-formats-permitted-for-a-given-resource-type--subtype-in-emu)
+      - Check for the relevant emultimedia workflow/s on this page
+    * What does its filename look like?  
+      - See existing [File Naming conventions](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#file-naming-conventions)]
+    * How big is it? 
+      - Do you need to [request scratch_space](https://github.com/fieldmuseum/EMu-Documentation/discussions/346)?]
+    * Once it’s in EMu, what do you need to do with it?
+      - e.g., Do you need to serve/publish it online somewhere else?
 
 2. **Four required Audubon Core terms**
-* _aud:identifier_ [defaults to multimedia GUID]
-* _aud:type_ [EMu/Resource Type needs to use the DCMI controlled vocab]
-* _aud:rights_ [we need to check defaults + existing mm records]
-* _aud:metadataLanguage_ [“English” - default for now]
+    * AudIdentifier (_[dcterms:identifier](http://purl.org/dc/terms/identifier)_) [defaults to multimedia GUID]
+    * DetResourceType (_[dc:type](http://purl.org/dc/elements/1.1/type)_) [EMu/Resource Type needs to use the DCMI controlled vocab]
+    * DetMediaRightsRef (_[dc:rights](http://purl.org/dc/elements/1.1/rights)_) [we need to check defaults + existing mm records]
+    * DetLanguage (_[ac:metadataLanguageLiteral](http://rs.tdwg.org/ac/terms/metadataLanguageLiteral)_) [“English” - default for now]
 
 ***
 
@@ -22,14 +27,14 @@
 
 ***
 
-# [How to Document Images in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/316)
+# [How to Document Media in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/316) - *For individual Image, Audio, & Video files*
 
 ***
 
-# [How to document a Release Form for images of people in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/317)
+# [How to Document a Release Form for images of people in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/317)
 
 ***
-# [How to convert TIFF to DNG with Photoshop](https://github.com/fieldmuseum/EMu-Documentation/discussions/318)
+# [How to Convert TIFF to DNG with Photoshop](https://github.com/fieldmuseum/EMu-Documentation/discussions/318)
 
 ***
 
@@ -42,7 +47,12 @@
 ***
 
 # Audio
-See: https://github.com/fieldmuseum/EMu-Documentation/discussions/764
+
+## "How to Document Media in EMu" workflow [above](https://github.com/fieldmuseum/EMu-Documentation/wiki/emultimedia-workflows/#how-to-document-media-in-emu) - for individual audio files
+
+## [How to Document Interviews in EMu (enarratives)](https://github.com/fieldmuseum/EMu-Documentation/discussions/577)
+
+Also See: [Question: Standards for audio recordings](https://github.com/fieldmuseum/EMu-Documentation/discussions/764)
 
 ***
 # Video
