@@ -88,8 +88,8 @@
 | IN00143266 | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ | 2023-jan-19 |
 | IN00131643 | Open | FMNH EMu XML exports & xml-schema issues | | KW | |
 | SR00135555 | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW | |
-| IN00146132 | Open | FMNH: efmnhrepatriation increase table size | NOT RESOLVED | SG | 2023-jan-11 |
-| IN00121052 | Open | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | NOT RESOLVED | SG | 2023-jan-17|
+| IN00146132 | Open | FMNH: efmnhrepatriation increase table size | NOT RESOLVED | SG | 2023-feb-01 |
+| IN00121052 | Open | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | NOT RESOLVED | SG | 2023-feb-01|
 | FMNH-374 | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED | KW | 2023-jan-11 |
 | IN00157333 | Open | FMNH - mislabelled Cited/Taxonomic group-box in eparties | NOT RESOLVED  | KW | |
 | IN00157477 | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
