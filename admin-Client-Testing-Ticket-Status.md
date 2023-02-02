@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- |
 | FMNH-285 | resolved | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | RESOLVED IN TEST | KW |
 | FMNH-187 | OPEN | FMNH efmnhtransactions: / Loan Return table rows | RESOLVED IN TEST | jj |
-|
+| FMNH-180 | OPEN | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | RESOLVED IN TEST AND LIVE| SG | 2023-feb-02 |
 
 # Version 5.1 (2211081)
 ## RESOLVED: COMPLETE
@@ -76,7 +76,6 @@
 ## NOT FIXED/STILL OPEN
 | Ticket  | Axiell status | Description | Status | Tester | Date Last Mod |
 | --- | --- | --- | --- | --- | --- |
-| FMNH-180 | OPEN | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | NOT RESOLVED | SG | 2023-feb-01 |
 | FMNH-380 | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG | |
 | FMNH-265 | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG | |
 | FMNH-398 | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding (v 2301101) issues are now in ticket | NOT RESOLVED | JJ | 2023-jan-11 |
