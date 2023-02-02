@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- |
 | FMNH-285 | resolved | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | RESOLVED IN TEST | KW |
 | FMNH-187 | OPEN | FMNH efmnhtransactions: / Loan Return table rows | RESOLVED IN TEST | jj |
-| FMNH-180 | OPEN | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | RESOLVED IN TEST AND LIVE| SG | 2023-feb-02 |
+| FMNH-180 | resolved | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | RESOLVED IN TEST AND LIVE| SG | 2023-feb-02 |
 
 # Version 5.1 (2211081)
 ## RESOLVED: COMPLETE
