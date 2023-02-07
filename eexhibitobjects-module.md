@@ -48,30 +48,16 @@ Sequential:  There are attachments to records of the same type, and a defined se
 *
 ### Query Defaults
 * 
-### Attachment Field Display Values
-#### ecatalogue
-* StaObject (Catalog Object)→SummaryData
-* Case(Catalog)→GeoSpecimenNo (New)
-* RegCrate(Catalog)→GeoSpecimenNo (New)
-#### eevents
-* OveEventNumberAndShortName (Event)→EveShortNameAndNumber (Current)
-#### elocations
-* StaCurrentLocation (Location)→Default (Current)
-#### enarratives
-* DevGraphic (Narratives)→enarratives:NarTitle (Updated to keep the same)
-#### eparties
-* MeaMeasuredBy_tab (Parties)→Default (Current)
-* TraMountMaker (Parties)→Default (Current)
-* EnvHumidityDeterminedBy (Parties)→Default (Current)
-* EnvIlluminationDeterminedBy (Parties)→Default (Current)
-* EnvTemperatureDeterminedBy (Parties)→Default (Current)
-#### erights
-* RigPermitDeclaration_tab (Rights)→Default (Current)
-* NteAttributedTo_nesttab (Parties)→Default (Current)
-#### ebibilography
-* NteBibliography_nesttab (Bibliography)→Default (Current)
-#### eexhibitobject
-* RotRotationObject_tab→Default (Current)
+### Attachment Field Display Values by Tab
+#### AllOveTab
+* StaObjectRef : ecatalogue.SummaryData + ecatalogue.irn
+* StaEventRef : EveShortNameAndNumber [eevents.EveShortName + eevents.EveEventNumber]
+* DevCatalogueNumber : DevCatalogueNumber [ecatalogue.DarCatalogNumber]
+* OveOriginalCatalogueNumber : CatOriginalCatalogueNumber [ecatalogue.CatMammalsOtherNo_tab WHERE 1st instance of ecatalogue.CatMammalsOtherNoSource_tab='Original Catalogue Number"]
+
+#### AllDevTab
+* DevGraphic : enarratives:NarTitle
+
 
 ***
 ## Software Dependencies
