@@ -45,7 +45,12 @@ Sequential:  There are attachments to records of the same type, and a defined se
 ### Ditto Skip
 *
 ### Insert Defaults
-*
+* OveExhibitionObjectName : [OveObjectName]
+* OveExhibitionNameFinal : “No”
+* MeaMeasurementKind_tab : “Height” “Width” “Depth” “Weight”
+* EnvCaseRequirement_tab : “Silca Gel” “Arten Meter” “MCG” “Pest Port” “Alarm”
+
+
 ### Query Defaults
 * 
 ### Attachment Field Display Values by Tab
@@ -53,7 +58,7 @@ Sequential:  There are attachments to records of the same type, and a defined se
 * StaObjectRef : ecatalogue.SummaryData + ecatalogue.irn
 * StaEventRef : EveShortNameAndNumber [eevents.EveShortName + eevents.EveEventNumber]
 * DevCatalogueNumber : DevCatalogueNumber [ecatalogue.DarCatalogNumber]
-* OveOriginalCatalogueNumber : CatOriginalCatalogueNumber [ecatalogue.CatMammalsOtherNo_tab WHERE 1st instance of ecatalogue.CatMammalsOtherNoSource_tab='Original Catalogue Number"]
+* OveOriginalCatalogueNumber : CatOriginalCatalogueNumber [ecatalogue.CatMammalsOtherNo_tab WHERE 1st instance of ecatalogue.CatMammalsOtherNoSource_tab ='Original Catalogue Number"]
 
 #### AllDevTab
 * DevGraphic : enarratives:NarTitle
