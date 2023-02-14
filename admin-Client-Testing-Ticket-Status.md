@@ -9,7 +9,7 @@
 | IN00121052 | Open | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | RESOLVED IN TEST | SG | 2023-feb-07 |
 | FMNH-231 | Open | FMNH: ecatalogue - MulHasMultimedia (QrySpeRRCTab) search field not working | RESOLVED IN TEST | SG | 2023-feb-14 |
 | FMNH-230 | Open | FMNH: ecatalogue - IdeTaxonRef_tab displays wrong name on AllSpeRRCTab | RESOLVED IN TEST | SG | 2023-feb-14 |
-
+| FMNH-247 | Open | FMNH: ecatalogue - Search building incorrectly for field MeaMeasurementNumberValue_tab | RESOLVED IN TEST | SG | 2023-feb-14 |
 
 # Version 5.1 (2211081)
 ## RESOLVED: COMPLETE
