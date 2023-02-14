@@ -93,3 +93,4 @@
 | FMNH-374 | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED | KW | 2023-jan-11 |
 | IN00157333 | Open | FMNH - mislabelled Cited/Taxonomic group-box in eparties | NOT RESOLVED  | KW | |
 | IN00157477 | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
+| FMNH-156 | Open | FMNH: ecatalogue Anthropology Accession year not remaining | RESOLVED PENDING DATA REFRESH | SG | |
