@@ -96,3 +96,5 @@
 | IN00157333 | Open | FMNH - mislabelled Cited/Taxonomic group-box in eparties | NOT RESOLVED  | KW | |
 | IN00157477 | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
 | FMNH-156 | Open | FMNH: ecatalogue Anthropology Accession year not remaining | RESOLVED PENDING DATA REFRESH | SG | |
+| IN00165004 | Open | FMNH: ecatalogue GeoPhysDescription text field does not wrap | OPEN | SG | |
+
