@@ -51,7 +51,7 @@ The consolidated table is an extension of the existing multivalued table on the 
 ## Details
 The Measurements tab can be used to accommodate both quantitative and qualitative data. The data recorded here should be a measurable value, quantity or character. (Measurements of reproductive Organs are recorded here.) Use the Description tab for more verbose, formatted, descriptive information. (Observations of reproduction are recorded on the Description Tab.)
 
-[FMNH googledoc](https://drive.google.com/file/d/1GyGUQTkIxT3k1KNPGJNAd0WbfEsJo2U-/view?usp=share_link) 
+[FMNH pdf](https://drive.google.com/file/d/1GyGUQTkIxT3k1KNPGJNAd0WbfEsJo2U-/view?usp=share_link) 
 
 ***
 # STRUCTURAL CHANGES: Rationale
@@ -84,5 +84,5 @@ Post Axiell SOW FMNH Specific Relationship Tab - [Original FMNH Proposal (Pre Co
 
 [TPT Project Report for Axiell Development](https://docs.google.com/document/d/13RvBdGJks6CW4obZbTE-ImFBbWSANBPGB-QnqMYsXn0)
 
-[FMNH googledoc](https://docs.google.com/document/d/1uVEZ3JN-_B2J3sVDpO3gWyP9JvTB9bI1kZnyz_LjfQA/edit#heading=h.mn1tjj57njmm)
+[FMNH pdf](https://drive.google.com/file/d/1Vug6AUfCqx2Ff7SXfXYCuLYt1XCXyTp3/view?usp=share_link)
 
