@@ -40,7 +40,7 @@ The consolidated table is an extension of the existing multivalued table on the 
 
 ***
 # STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request: [6a EXISTING TAB: AllMea2Tab (Measurements)](https://docs.google.com/document/d/1wVdWJPlj2HXtBck-0NDi2hEHJApHphDGesUa9zz7kro) - March 2021
+## Reason(s) for Change Request: [6a EXISTING TAB: AllMea2Tab (Measurements)](https://drive.google.com/file/d/1O3VoGyPxZUXu4kF1mXaGnzW3qTQLcZGK/view?usp=share_link) - March 2021
 * Development to consolidate multiple measurements tabs.
 
 ### Status
