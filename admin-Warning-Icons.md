@@ -1,3 +1,8 @@
+## Other Museum's icon sets
+- [Alert Icons Folder](https://drive.google.com/drive/folders/1RfT8-Hmumd1IeUAEdmP0bX3ocbqtXNxa?usp=share_link)
+- - [Yale Peabody](https://docs.google.com/spreadsheets/d/1YGj0dtrMhApuQMnq6_Oe6J8vua8IPQuk)
+- - [CMH](https://docs.google.com/spreadsheets/d/1TtdlufM_lVyDOzj5jKhRTdAbrgadtzpG)
+
 ## FMNH Icons displayed for various modules:
 
 ### ecatalogue
@@ -53,8 +58,3 @@
 | ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/emultimedia_nonFMNH.png)|SecRecordStatus|Non-FMNH|emultimedia_nonFMNH.png|The copyright holder is NOT the Field Museum. Check the attached rights & license. |
 | ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/emultimedia_approv42x42.png)|SecRecordStatus|Requires Approval|emultimedia_approv.png|Approval required prior to using this media - check Security and Rights or licensing. |
 | ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/ecatalog_rights_R42x42.png)|SecRecordStatus|Restricted|ecatalog_rights_R.png|Restricted media - check Security and Rights/licensing prior to reusing. | 
-
-## Other Museum's icon sets
-- [Alert Icons Folder](https://drive.google.com/drive/folders/1RfT8-Hmumd1IeUAEdmP0bX3ocbqtXNxa?usp=share_link)
-- - [Yale Peabody](https://docs.google.com/spreadsheets/d/1YGj0dtrMhApuQMnq6_Oe6J8vua8IPQuk)
-- - [CMH](https://docs.google.com/spreadsheets/d/1TtdlufM_lVyDOzj5jKhRTdAbrgadtzpG)
