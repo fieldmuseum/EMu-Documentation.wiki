@@ -1,7 +1,7 @@
 ## Other Museum's icon sets
-- [Alert Icons Folder](https://drive.google.com/drive/folders/1RfT8-Hmumd1IeUAEdmP0bX3ocbqtXNxa?usp=share_link)
-- - [Yale Peabody](https://docs.google.com/spreadsheets/d/1YGj0dtrMhApuQMnq6_Oe6J8vua8IPQuk)
-- - [CMH](https://docs.google.com/spreadsheets/d/1TtdlufM_lVyDOzj5jKhRTdAbrgadtzpG)
+- [NHSIG Alert Icons Folder](https://drive.google.com/drive/folders/1RfT8-Hmumd1IeUAEdmP0bX3ocbqtXNxa?usp=share_link)
+- [Yale Peabody](https://docs.google.com/spreadsheets/d/1YGj0dtrMhApuQMnq6_Oe6J8vua8IPQuk)
+- [CMH](https://docs.google.com/spreadsheets/d/1TtdlufM_lVyDOzj5jKhRTdAbrgadtzpG)
 
 ## FMNH Icons displayed for various modules:
 
