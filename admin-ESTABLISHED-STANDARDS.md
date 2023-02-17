@@ -58,7 +58,6 @@ If the following does not cover your situation then this is a [useful reference 
 ### Action
 - For event photos: [Event irn or short name]_[Photographer last name]_[sequence number]
 > e.g., "MembersNight2019_Suwa_1.jpg", "7781_Smith_2.jpg"
-- 
 
 ### Anthropology
 - For objects: "CatalogueNumber_Angle_Side"
@@ -79,12 +78,9 @@ If the following does not cover your situation then this is a [useful reference 
 - Remove dashes ("-") in Exhibit Object Numbers.
 > e.g., "AAD013_snap_EX.jpg"
 
-
 ### Geology
-
 - Collection prefix_specimen Catalog number_suffix (if any)_descriptive term
 > e.g., "PE100a_label.jpg", "PE100a_lateral.jpg", "PE100a_closeup.jpg", "PE100a_view2.jpg"
-
 
 ### Fossil Prep Lab:
 - Field number_Sequence number_Collection code
@@ -138,10 +134,10 @@ If not sure what kind of email/correspondence, use:
 ### Embedded Metadata for Images
 1. Rights - “(c) FMNH - CC BY NC” + Year  [KW]
 2. WebStatement = URL for online licensing terms 
- - This will pull from the rights record (new field for URL for WebStatement)
- - For collections images this URL is https://www.fieldmuseum.org/preferred-citations-collections-data-and-images
+   - This will pull from the rights record (new field for URL for WebStatement)
+   - For collections images this URL is https://www.fieldmuseum.org/preferred-citations-collections-data-and-images
 3. GUID (Multimedia ac:identifier) - 
- - Occurrence ID: catalog GUID 
+   - Occurrence ID: catalog GUID 
 4. Resource Type
 5. Date Created
 6. Language of Metadata (Details tab -- DetLanguage_tab )
@@ -152,7 +148,7 @@ If not sure what kind of email/correspondence, use:
 - http://iiif.io/ 
 
 ## 3D Media
-* Community Standards [CS3DP](https://osf.io/ewt2h/) (Community Standards for 3D Data Preservation) -- overlaps w/ Audubon Core
+* Community Standards [CS3DP](https://osf.io/ewt2h/) (Community Standards for 3D Data Preservation) -- overlaps with Audubon Core
 
 ## Audio/Video
 
@@ -160,47 +156,51 @@ If not sure what kind of email/correspondence, use:
 
 ## Controlled Vocabs for Resource Types
 
-* [Audubon Core List[(https://terms.tdwg.org/wiki/Audubon_Core_Term_List#Type)
+* [Audubon Core List](https://terms.tdwg.org/wiki/Audubon_Core_Term_List#Type)
 * [Library of Congress List](http://id.loc.gov/)
-* * [Library of Congress Media Types Schemes](http://id.loc.gov/vocabulary/mediaTypes.html)
+  * [Library of Congress Media Types Schemes](http://id.loc.gov/vocabulary/mediaTypes.html)
 
 ## URLs 
 Only make Multimedia records for URLs that reference online resources -- i.e., NOT for online publications (which go in Bibliography) or resolvable specimen GUIDs (which go in Catalogue / as Associated records)
 
 ## Standard File Formats permitted for a given Resource Type | Subtype in EMu
 
-**Datasets**
-* Dataset = CSV, ODS, ZIP* or TAR*
-* Dataset | Sequence = ZIP* or TAR*
+### _Resource Type_ "**Dataset**"
+- CSV, ODS
+- ZIP* or TAR* - for large or complex datasets comprising multiple files
+- _Resource Subtype_ "**Sequence**"
+  - ZIP* or TAR*
 
-**Images**
-* Image | 3D model = PLY, STL, or OBJ 
-* Image | CT Data = ZIP* or TAR* containing folder for 1 scan dataset (set of TIFF or BMP) 
-* Image | Image Set = ZIP* or TAR* containing folder for 1 image set (set of JPG, TIFF, or BMP files)
+### _Resource Type_ "**Image**"
+- _Resource Subtype_ "**3D model**" = PLY, STL, or OBJ 
+- _Resource Subtype_ "**CT Data**" = ZIP* or TAR* containing folder for 1 scan dataset (set of TIFF or BMP) 
+- _Resource Subtype_ "**Image Set**" = ZIP* or TAR* containing folder for 1 image set (set of JPG, TIFF, or BMP files)
 
-**Still Images**
-* StillImage = JPG, [DNG](https://github.com/fieldmuseum/EMu-Documentation/discussions/765)
-* StillImage | X-ray = DCM or 16-bit grayscale TIFF
+### _Resource Type_ "**StillImage**"
+- JPG, [DNG](https://github.com/fieldmuseum/EMu-Documentation/discussions/765)
+- _Resource Subtype_ "**X-ray**" = DCM or 16-bit grayscale TIFF
 
-**InteractiveResource**
-* InteractiveResource = ZIP* or TAR*
-* InteractiveResource = qr-code 
+### _Resource Type_ "**InteractiveResource**"
+- ZIP* or TAR*
+- PNG for QR-codes or Bar codes
+- URL for websites or interactive presentations (e.g., Google Slides)
+- PDF for Powerpoint slides (PPT or similar formats) if a URL does not exist
 
-**Moving Image**
-* MovingImage | Video = mp4 or mov
-* MovingImage | Animation = mp4 or mov
+### _Resource Type_ "**MovingImage**"
+- _Resource Subtype_ "**Video**" = mp4 or mov
+- _Resource Subtype_ "**Animation**" = mp4 or mov
 
-**Software**
-* Software = ZIP* or TAR*
+### _Resource Type_ "**Software**"
+- Contact IT if archiving software or scripts - helpdesk@fieldmuseum.org
 
-**Sound**
-* Sound = MP3, WAV
+### _Resource Type_ "**Sound**"
+- MP3, WAV
 
-**Text**
-* Text | Document = TXT, PDF, or ODT
-* Text | Permit = PDF
+### _Resource Type_ "**Text**"
+- ### _Resource Subtype_ "**Document**" = TXT, PDF, or ODT
+- ### _Resource Subtype_ "**Permit**" = PDF
 
-NOTE: ZIP or TAR files should include a readme file (PDF or TXT format) describing how the files in the ZIP/TAR were produced (e.g., a CT Data ZIP should include a PDF or TXT readme listing scan settings and other scan-related metadata)
+* - NOTE: ZIP or TAR files should include a ReadMe file (PDF or TXT format) describing how the files in the ZIP/TAR were produced (e.g., a CT Data ZIP should include a PDF or TXT ReadMe listing scan settings and other scan-related metadata)
 
 
 ***
