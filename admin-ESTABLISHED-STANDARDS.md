@@ -197,10 +197,10 @@ Only make Multimedia records for URLs that reference online resources -- i.e., N
 - MP3, WAV
 
 ### _Resource Type_ "**Text**"
-- ### _Resource Subtype_ "**Document**" = TXT, PDF, or ODT
-- ### _Resource Subtype_ "**Permit**" = PDF
+- _Resource Subtype_ "**Document**" = TXT, PDF, or ODT
+- _Resource Subtype_ "**Permit**" = PDF
 
-* - NOTE: ZIP or TAR files should include a ReadMe file (PDF or TXT format) describing how the files in the ZIP/TAR were produced (e.g., a CT Data ZIP should include a PDF or TXT ReadMe listing scan settings and other scan-related metadata)
+NOTE - * - ZIP or TAR files should include a ReadMe file (PDF or TXT format) describing how the files in the ZIP/TAR were produced (e.g., a CT Data ZIP should include a PDF or TXT ReadMe listing scan settings and other scan-related metadata)
 
 
 ***
