@@ -20,6 +20,13 @@ A catalogue record represents one identification history. For Natural History co
 * _Generally a “Collection Unit”_
 
 
+## Record Structure
+
+**Hierarchical Parent/Child Associations, and Network Relationships**
+In this module, Parent/Child Associations can reflect a whole item and its related sub-parts. A child record can inherit data from its parent and/or there may be logic that changes data, based on the presence of a parent/child attachment.
+Network Relationships can also reflect natural history relationships between separate items, to document [Darwin Core Resource Relationships](https://rs.gbif.org/extension/dwc/resource_relationship_2022-02-02.xml).
+
+
 ***
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request: [6c NEW TAB: Preps/Parts - Consolidated Backend Table. Unified Specimen/Parts Schema SOW v1.1](https://drive.google.com/file/d/1XvToqt1V0pO24Lvj_025uu5vbrvQ5yuO)- April 2021
