@@ -5,6 +5,7 @@
 A catalogue record represents one identification history. For Natural History collections this includes type status. A record cannot be both a record of a single individual AND a record of multiple individuals at the same time.
 
 ## Record Types: 
+
 > **a single individual/item [ClassOfRecord = Single]**
 * in 1 part (1 Catalogue record) 
 * split up into many parts prepared in 1 or many ways.
@@ -20,9 +21,10 @@ A catalogue record represents one identification history. For Natural History co
 * _Generally a “Collection Unit”_
 
 
-## Record Structure
+## Record Structure:
 
 **Hierarchical Parent/Child Associations, and Network Relationships**
+
 In this module, Parent/Child Associations can reflect a whole item and its related sub-parts. A child record can inherit data from its parent and/or there may be logic that changes data, based on the presence of a parent/child attachment.
 Network Relationships can also reflect natural history relationships between separate items, to document [Darwin Core Resource Relationships](https://rs.gbif.org/extension/dwc/resource_relationship_2022-02-02.xml).
 
