@@ -1,81 +1,51 @@
-# Version 5.1 (2301101)
-## RESOLVED: COMPLETE
-| Ticket  | Axiell status | Description | Status | Tester |
-| --- | --- | --- | --- | --- |
-| FMNH-285 | resolved | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | RESOLVED IN TEST | KW |
-| FMNH-187 | OPEN | FMNH efmnhtransactions: / Loan Return table rows | RESOLVED IN TEST | jj |
-| FMNH-180 | resolved | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | RESOLVED IN TEST AND LIVE| SG | 2023-feb-02 |
-| FMNH-400 | resolved| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | RESOLVED IN TEST| SG/JJ | 2023-jan-29 |
-| IN00121052 | Open | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | RESOLVED IN TEST | SG | 2023-feb-07 |
-| FMNH-231 | Open | FMNH: ecatalogue - MulHasMultimedia (QrySpeRRCTab) search field not working | RESOLVED IN TEST | SG | 2023-feb-14 |
-| FMNH-230 | Open | FMNH: ecatalogue - IdeTaxonRef_tab displays wrong name on AllSpeRRCTab | RESOLVED IN TEST | SG | 2023-feb-14 |
-| FMNH-247 | Open | FMNH: ecatalogue - Search building incorrectly for field MeaMeasurementNumberValue_tab | RESOLVED IN TEST | SG | 2023-feb-14 |
-
-# Version 5.1 (2211081)
-## RESOLVED: COMPLETE
-| Ticket  | Axiell status | Description | Status | Tester | 
-| --- | --- | --- | --- | --- |
-| FMNH-394 | resolved | FMNH: efmnhrepatriation IntOrganisation_tab & Dept. autofill issue | RESOLVED IN TEST | KW |
-
-
-# Version 5.1 (2208041)
-## RESOLVED: COMPLETE
-| Ticket  | Axiell status | Description | Status | Tester | 
-| --- | --- | --- | --- | --- |
-| IN00141566 | update | FMNH erights: RigOtherNumber field mislabelled on query tab | RESOLVED IN TEST | SG |
-| IN00141565 | update | FMNH: ecatalogue provenience esites link | RESOLVED IN TEST | SG |
-| IN00126140 | update | FMNH Sites lookup list duplication | RESOLVED IN TEST | SG |
-| IN00119653 | update | FMNH: efmnhtransactions increase rows in object table | RESOLVED IN TEST | SG |
-| IN00099491 | resolved | FMNH: eexhibitobject StaDayOne search field mismapped | RESOLVED IN TEST | SG |
-| SR00084502 | update | FMNH: eexhibitobjects now allows you to insert records | RESOLVED IN TEST | SG |
-| FMNH-215 | OPEN | FMNH - emultimedia AllExhTab - open attachment button missing | RESOLVED IN TEST | SG |
-| FMNH-355 | OPEN | FMNH: S_C_1 - esites: Ref# 130. Aquatic Summary Update | RESOLVED IN TEST | SG |
-| IN00141565 | closed | FMNH: ecatalogue search field not returning values | RESOLVED IN TEST | SG |
-| IN00128052 | closed | FMNH - error in Events, Objects tab, Notes field | RESOLVED IN TEST | KW |
-| IN00101441 | resolved | FMNH - AudAccessURI / case-sensitive logic | RESOLVED IN TEST | KW |
-| IN00058313 | resolved | FMNH: etaxonomy Confidence field inappropriately saves | RESOLVED IN TEST | SG |
-| IN00113197 | in progress |  FMNH: esites current name/synonomy functionality does not give prompts/ create synonyms | RESOLVED 
-| IN00142522 | resolved | Fields disappearing and becoming read only for Anthro Groups | RESOLVED Registry | JJ |
-
-## RESOLVED: IN TEST
-| Ticket  | Axiell status | Description | Status | Tester | 
-| --- | --- | --- | --- | --- |
-| FMNH-254 | reopened | 2019 EMu Dev.- esites - AllLatTab : UTM Zone, Auto-fill UTM | RESOLVED IN TEST | SG |
-| IN00140512 | resolved | Incorrect Value is autogenerating in etaxonomy rank field instead of Infraorder (v. 2211081) | RESOLVED IN TEST | JJ |
-| IN00147072 | resolved | FMNH: Missing date field icons. (V. 2211081) | RESOLVED IN TEST | SG |
-
-
-
-## RESOLVED: REFRESH DATA
-| Ticket  | Axiell status | Description | Status | Tester | 
-| --- | --- | --- | --- | --- |
-| FMNH-395 | OPEN | FMNH: ecatalogue Paleo Darwin Core fields scrambled. | RESOLVED IN TEST | SG | 
-| FMNH-398 | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding (v 2301101) issues are now in ticket | Mostly RESOLVED | JJ | |
-
-## RESOLVED: UPDATE REGISTRY
-| Ticket  | Axiell status | Description | Status | Tester | 
-| --- | --- | --- | --- | --- |
-| FMNH-393 | OPEN | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | RESOLVED IN TEST | SG | 
-| FMNH-223 | IN PROGRESS | FMNH: ecatalogue BotanySQS tab erroneously appearing | RESOLVED IN LIVE | SG | 
-
-## RESOLVED: COMPLETE - LEGACY (from JIRA-256)
-| Ticket  | Axiell status | Description | Status | Tester | 
-| --- | --- | --- | --- | --- |
-| FMNH-246 | deployed | 2019 EMu dev. - sites - Summary Data : LocPreciseLocation | RESOLVED IN TEST | SG |
-| FMNH-232 | deployed | 2019 EMu Dev. - esites - Class: Political tab : PD2, PD3 Autofill | RESOLVED IN TEST | SG |
-| FMNH-239 | deployed | 2019 EMu Dev. - esites - Class: Political tab : Currently Accepted Fields | RESOLVED See IN00113197 | SG |
-| FMNH-245 | deployed | 2019 EMu dev. - sites - Mapping Tab : Functionality | RESOLVED IN TEST | SG |
-| FMNH-243 | deployed | 2019 EMu dev. - sites - Synonym Tab : Functionality | RESOLVED See IN00113197  | SG |
-| FMNH-251 | deployed | 2019 EMu dev. - events - Transactions Tab : Functionality | RESOLVED IN TEST | SG |
-| FMNH-257 | deployed | 2019 EMu dev. - eevents - Objects Tab : Clone Tool | RESOLVED IN TEST | SG |
-| FMNH-252 | deployed | 2019 EMu dev. - emultimedia- Audubon Tab : 'Derived From' logic | RESOLVED IN TEST | SG |
-| FMNH-253 | deployed | 2019 EMu dev. - emultimedia- Characteristics Tab : Field Types | RESOLVED IN TEST | SG |
-| FMNH-255 | deployed | 2019 EMu dev. - econservation - Checks Tab : Summary Strings | RESOLVED IN TEST | SG |
-| FMNH-248 | deployed | 2019 EMu dev. - conservation - Checks tab : Functionality | RESOLVED IN TEST | SG |
-| FMNH-249 | deployed | 2019 EMu dev. - conservation - Checks tab : Event; Loan; Transaction Logic | RESOLVED IN TEST | SG | 
-| FMNH-250 | deployed | 2019 EMu dev. - conservation - Proposal tab : Estimated Hours Min and Max | RESOLVED IN TEST | SG |
-| FMNH-307 | abandoned | 2019 EMu dev. - SupTXTXML_tab not displaying text for supp text files or image file metadata | ABANDONED | KW |
-| FMNH-308 | abandoned | 2019 EMu dev. - SupTXTXML_tab functionality | ABANDONED | KW |
+# RESOLVED: COMPLETE / READY TO TEST - [as of Version 5.1 (2301101)]
+| Ticket  | Table | Description | Version | Status | Tester |
+| --- | --- | --- | --- | --- | --- |
+| FMNH-285 | efmnhrepatriation | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | 5.1 (2301101) | RESOLVED IN TEST | KW |
+| FMNH-187 | efmnhtransactions | FMNH efmnhtransactions: / Loan Return table rows | 5.1 (2301101) | RESOLVED IN TEST | jj |
+| FMNH-180 | exhibitobject | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | 5.1 (2301101) | RESOLVED IN TEST AND LIVE| SG | 2023-feb-02 |
+| FMNH-400 | esites| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | 5.1 (2301101) | RESOLVED IN TEST| SG/JJ | 2023-jan-29 |
+| IN00121052 | esites | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) |RESOLVED IN TEST | SG | 2023-feb-07 |
+| FMNH-231 | ecatalogue | FMNH: ecatalogue - MulHasMultimedia (QrySpeRRCTab) search field not working | 5.1 (2301101) | RESOLVED IN TEST | SG | 2023-feb-14 |
+| FMNH-230 | ecatalogue | FMNH: ecatalogue - IdeTaxonRef_tab displays wrong name on AllSpeRRCTab | 5.1 (2301101) | RESOLVED IN TEST | SG | 2023-feb-14 |
+| FMNH-247 | ecatalogue | FMNH: ecatalogue - Search building incorrectly for field MeaMeasurementNumberValue_tab | 5.1 (2301101) | RESOLVED IN TEST | SG - 2023-feb-14 |
+| FMNH-394 | efmnhrepatriation | FMNH: efmnhrepatriation IntOrganisation_tab & Dept. autofill issue | 5.1 (2211081) | RESOLVED IN TEST | KW |
+| IN00141566 | erights | FMNH erights: RigOtherNumber field mislabelled on query tab | 5.1 (2208041) | RESOLVED IN TEST | SG |
+| IN00141565 | ecatalogue | FMNH: ecatalogue provenience esites link | 5.1 (2208041) | RESOLVED IN TEST | SG |
+| IN00126140 | esites | FMNH Sites lookup list duplication | 5.1 (2208041) | RESOLVED IN TEST | SG |
+| IN00119653 | efmnhtransactions | FMNH: efmnhtransactions increase rows in object table | 5.1 (2208041) | RESOLVED IN TEST | SG |
+| IN00099491 | eexhibitobject | FMNH: eexhibitobject StaDayOne search field mismapped | 5.1 (2208041) | RESOLVED IN TEST | SG |
+| SR00084502 | eexhibitobject | FMNH: eexhibitobjects now allows you to insert records | 5.1 (2208041) | RESOLVED IN TEST | SG |
+| FMNH-215 | emultimedia | FMNH - emultimedia AllExhTab - open attachment button missing | 5.1 (2208041) | RESOLVED IN TEST | SG |
+| FMNH-355 | esites | FMNH: S_C_1 - esites: Ref# 130. Aquatic Summary Update | 5.1 (2208041) | RESOLVED IN TEST | SG |
+| IN00141565 | ecatalogue | FMNH: ecatalogue search field not returning values | 5.1 (2208041) | RESOLVED IN TEST | SG |
+| IN00128052 | eevents | FMNH - error in Events, Objects tab, Notes field | 5.1 (2208041) | RESOLVED IN TEST | KW |
+| IN00101441 | emultimedia | FMNH - AudAccessURI / case-sensitive logic | 5.1 (2208041) | RESOLVED IN TEST | KW |
+| IN00058313 | etaxonomy | FMNH: etaxonomy Confidence field inappropriately saves | 5.1 (2208041) | RESOLVED IN TEST | SG |
+| IN00113197 | esites |  FMNH: esites current name/synonomy functionality does not give prompts/ create synonyms | 5.1 (2208041) | RESOLVED | |
+| IN00142522 | ecatalogue? | Fields disappearing and becoming read only for Anthro Groups | 5.1 (2208041) | RESOLVED Registry | JJ |
+| FMNH-254 | esites | 2019 EMu Dev.- esites - AllLatTab : UTM Zone, Auto-fill UTM | (v. 2211081) | RESOLVED IN TEST | SG |
+| IN00140512 | etaxonomy | Incorrect Value is autogenerating in etaxonomy rank field instead of Infraorder | (v. 2211081) | RESOLVED IN TEST | JJ |
+| IN00147072 | eevents? | FMNH: Missing date field icons. | (v. 2211081) | RESOLVED IN TEST | SG |
+| FMNH-395 | ecatalogue | FMNH: ecatalogue Paleo Darwin Core fields scrambled. | | RESOLVED IN TEST + REFRESH DATA | SG | 
+| FMNH-398 | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding | v 2301101 issues are now in ticket | Mostly RESOLVED + REFRESH DATA[?] | JJ | 
+| FMNH-393 | esites | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | | RESOLVED IN TEST + UPDATE REGISTRY| SG | 
+| FMNH-223 | ecatalogue | FMNH: ecatalogue BotanySQS tab erroneously appearing | | RESOLVED IN LIVE + UPDATE REGISTRY | SG | 
+| FMNH-246 | deployed | 2019 EMu dev. - sites - Summary Data : LocPreciseLocation | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256) | SG |
+| FMNH-232 | deployed | 2019 EMu Dev. - esites - Class: Political tab : PD2, PD3 Autofill | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-239 | deployed | 2019 EMu Dev. - esites - Class: Political tab : Currently Accepted Fields | | RESOLVED See IN00113197 - COMPLETE - LEGACY (from JIRA-256) | SG |
+| FMNH-245 | deployed | 2019 EMu dev. - sites - Mapping Tab : Functionality | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-243 | deployed | 2019 EMu dev. - sites - Synonym Tab : Functionality | | RESOLVED See IN00113197 - COMPLETE - LEGACY (from JIRA-256) | SG |
+| FMNH-251 | deployed | 2019 EMu dev. - events - Transactions Tab : Functionality | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-257 | deployed | 2019 EMu dev. - eevents - Objects Tab : Clone Tool | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-252 | deployed | 2019 EMu dev. - emultimedia- Audubon Tab : 'Derived From' logic | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256) | SG |
+| FMNH-253 | deployed | 2019 EMu dev. - emultimedia- Characteristics Tab : Field Types | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-255 | deployed | 2019 EMu dev. - econservation - Checks Tab : Summary Strings | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-248 | deployed | 2019 EMu dev. - conservation - Checks tab : Functionality | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-249 | deployed | 2019 EMu dev. - conservation - Checks tab : Event; Loan; Transaction Logic | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG | 
+| FMNH-250 | deployed | 2019 EMu dev. - conservation - Proposal tab : Estimated Hours Min and Max | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-307 | abandoned | 2019 EMu dev. - SupTXTXML_tab not displaying text for supp text files or image file metadata | | ABANDONED | KW |
+| FMNH-308 | abandoned | 2019 EMu dev. - SupTXTXML_tab functionality | | ABANDONED | KW |
 
 
 ## NOT FIXED/STILL OPEN
