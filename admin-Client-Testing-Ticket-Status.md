@@ -23,12 +23,12 @@
 | IN00101441 | emultimedia | FMNH - AudAccessURI / case-sensitive logic | 5.1 (2208041) | RESOLVED IN TEST | KW |
 | IN00058313 | etaxonomy | FMNH: etaxonomy Confidence field inappropriately saves | 5.1 (2208041) | RESOLVED IN TEST | SG |
 | IN00113197 | esites |  FMNH: esites current name/synonomy functionality does not give prompts/ create synonyms | 5.1 (2208041) | RESOLVED | |
-| IN00142522 | ecatalogue? | Fields disappearing and becoming read only for Anthro Groups | 5.1 (2208041) | RESOLVED Registry | JJ |
+| IN00142522 | ecatalogue | Fields disappearing (CatDepartment field disappearing from the AllCatATab tab and the field CatCatalogSubset becomes readonly) for Anthro Groups | 5.1 (2208041) | RESOLVED Registry | JJ |
 | FMNH-254 | esites | 2019 EMu Dev.- esites - AllLatTab : UTM Zone, Auto-fill UTM | (v. 2211081) | RESOLVED IN TEST | SG |
 | IN00140512 | etaxonomy | Incorrect Value is autogenerating in etaxonomy rank field instead of Infraorder | (v. 2211081) | RESOLVED IN TEST | JJ |
-| IN00147072 | eevents? | FMNH: Missing date field icons. | (v. 2211081) | RESOLVED IN TEST | SG |
+| IN00147072 | ecatalogue, efmnhtransactions, efmnhrepatriation, enhmstratigraphy | FMNH: Missing date field icons on Admin tab. | (v. 2211081) | RESOLVED IN TEST | SG |
 | FMNH-395 | ecatalogue | FMNH: ecatalogue Paleo Darwin Core fields scrambled. | | RESOLVED IN TEST + REFRESH DATA | SG | 
-| FMNH-398 | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding | v 2301101 issues are now in ticket | Mostly RESOLVED + REFRESH DATA[?] | JJ | 
+| FMNH-398 | IN PROGRESS - ecatalogue | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding | v 2301101 issues are now in ticket | Mostly RESOLVED + REFRESH DATA[?] | JJ | 
 | FMNH-393 | esites | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | | RESOLVED IN TEST + UPDATE REGISTRY| SG | 
 | FMNH-223 | ecatalogue | FMNH: ecatalogue BotanySQS tab erroneously appearing | | RESOLVED IN LIVE + UPDATE REGISTRY | SG | 
 | FMNH-246 | deployed - esites | 2019 EMu dev. - sites - Summary Data : LocPreciseLocation | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256) | SG |
