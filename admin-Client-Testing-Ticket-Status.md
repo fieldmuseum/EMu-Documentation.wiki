@@ -31,21 +31,21 @@
 | FMNH-398 | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding | v 2301101 issues are now in ticket | Mostly RESOLVED + REFRESH DATA[?] | JJ | 
 | FMNH-393 | esites | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | | RESOLVED IN TEST + UPDATE REGISTRY| SG | 
 | FMNH-223 | ecatalogue | FMNH: ecatalogue BotanySQS tab erroneously appearing | | RESOLVED IN LIVE + UPDATE REGISTRY | SG | 
-| FMNH-246 | deployed | 2019 EMu dev. - sites - Summary Data : LocPreciseLocation | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256) | SG |
-| FMNH-232 | deployed | 2019 EMu Dev. - esites - Class: Political tab : PD2, PD3 Autofill | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
-| FMNH-239 | deployed | 2019 EMu Dev. - esites - Class: Political tab : Currently Accepted Fields | | RESOLVED See IN00113197 - COMPLETE - LEGACY (from JIRA-256) | SG |
-| FMNH-245 | deployed | 2019 EMu dev. - sites - Mapping Tab : Functionality | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
-| FMNH-243 | deployed | 2019 EMu dev. - sites - Synonym Tab : Functionality | | RESOLVED See IN00113197 - COMPLETE - LEGACY (from JIRA-256) | SG |
-| FMNH-251 | deployed | 2019 EMu dev. - events - Transactions Tab : Functionality | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
-| FMNH-257 | deployed | 2019 EMu dev. - eevents - Objects Tab : Clone Tool | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
-| FMNH-252 | deployed | 2019 EMu dev. - emultimedia- Audubon Tab : 'Derived From' logic | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256) | SG |
-| FMNH-253 | deployed | 2019 EMu dev. - emultimedia- Characteristics Tab : Field Types | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
-| FMNH-255 | deployed | 2019 EMu dev. - econservation - Checks Tab : Summary Strings | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
-| FMNH-248 | deployed | 2019 EMu dev. - conservation - Checks tab : Functionality | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
-| FMNH-249 | deployed | 2019 EMu dev. - conservation - Checks tab : Event; Loan; Transaction Logic | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG | 
-| FMNH-250 | deployed | 2019 EMu dev. - conservation - Proposal tab : Estimated Hours Min and Max | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
-| FMNH-307 | abandoned | 2019 EMu dev. - SupTXTXML_tab not displaying text for supp text files or image file metadata | | ABANDONED | KW |
-| FMNH-308 | abandoned | 2019 EMu dev. - SupTXTXML_tab functionality | | ABANDONED | KW |
+| FMNH-246 | deployed - esites | 2019 EMu dev. - sites - Summary Data : LocPreciseLocation | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256) | SG |
+| FMNH-232 | deployed - esites| 2019 EMu Dev. - esites - Class: Political tab : PD2, PD3 Autofill | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-239 | deployed - esites | 2019 EMu Dev. - esites - Class: Political tab : Currently Accepted Fields | | RESOLVED See IN00113197 - COMPLETE - LEGACY (from JIRA-256) | SG |
+| FMNH-245 | deployed - esites | 2019 EMu dev. - sites - Mapping Tab : Functionality | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-243 | deployed - esites | 2019 EMu dev. - sites - Synonym Tab : Functionality | | RESOLVED See IN00113197 - COMPLETE - LEGACY (from JIRA-256) | SG |
+| FMNH-251 | deployed - eevents | 2019 EMu dev. - events - Transactions Tab : Functionality | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-257 | deployed - eevents | 2019 EMu dev. - eevents - Objects Tab : Clone Tool | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-252 | deployed - emultimedia | 2019 EMu dev. - emultimedia- Audubon Tab : 'Derived From' logic | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256) | SG |
+| FMNH-253 | deployed - emultimedia | 2019 EMu dev. - emultimedia- Characteristics Tab : Field Types | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-255 | deployed - econservation | 2019 EMu dev. - econservation - Checks Tab : Summary Strings | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-248 | deployed - econservation | 2019 EMu dev. - conservation - Checks tab : Functionality | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-249 | deployed - econservation | 2019 EMu dev. - conservation - Checks tab : Event; Loan; Transaction Logic | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG | 
+| FMNH-250 | deployed - econservation | 2019 EMu dev. - conservation - Proposal tab : Estimated Hours Min and Max | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
+| FMNH-307 | abandoned - emultimedia | 2019 EMu dev. - SupTXTXML_tab not displaying text for supp text files or image file metadata | | ABANDONED | KW |
+| FMNH-308 | abandoned - emultimedia | 2019 EMu dev. - SupTXTXML_tab functionality | | ABANDONED | KW |
 
 
 ## NOT FIXED/STILL OPEN
