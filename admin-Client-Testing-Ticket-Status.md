@@ -46,7 +46,7 @@
 | FMNH-250 | deployed - econservation | 2019 EMu dev. - conservation - Proposal tab : Estimated Hours Min and Max | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
 | FMNH-307 | abandoned - emultimedia | 2019 EMu dev. - SupTXTXML_tab not displaying text for supp text files or image file metadata | | ABANDONED | KW |
 | FMNH-308 | abandoned - emultimedia | 2019 EMu dev. - SupTXTXML_tab functionality | | ABANDONED | KW |
-
+| FMNH-156 | Open - ecagtalogue | FMNH: ecatalogue Anthropology Accession year not remaining | RESOLVED PENDING DATA REFRESH | SG | |
 
 ## NOT FIXED/STILL OPEN
 | Ticket  | Axiell status | Description | Status | Tester | Date Last Mod |
@@ -65,6 +65,6 @@
 | FMNH-374 | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED | KW | 2023-jan-11 |
 | IN00157333 | Open | FMNH - mislabelled Cited/Taxonomic group-box in eparties | NOT RESOLVED  | KW | |
 | IN00157477 | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
-| FMNH-156 | Open | FMNH: ecatalogue Anthropology Accession year not remaining | RESOLVED PENDING DATA REFRESH | SG | |
 | IN00165004 | Open | FMNH: ecatalogue GeoPhysDescription text field does not wrap | NEXT RELEASE | SG | |
+| IN00166196 | Open | FMNH: ecatalogue Events fields search error | | SG | |
 
