@@ -67,4 +67,4 @@
 | IN00157477 | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
 | IN00165004 | Open | FMNH: ecatalogue GeoPhysDescription text field does not wrap | NEXT RELEASE | SG | |
 | IN00166196 | Open | FMNH: ecatalogue Events fields search error | | SG | |
-
+| [zendesk46394](https://fieldmuseum.zendesk.com/agent/tickets/46394) | Open | Cataloging Module Measurements Tab | | ED | |
