@@ -1,7 +1,7 @@
 
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request: estandards module - 2022
-* Development of stand alone module to translate EMu fields in standard terms
+* Development of stand alone module to translate EMu fields to standard terms in a flexible way.
 ### Status
 * Version 8/9
 * Funded - In Test
