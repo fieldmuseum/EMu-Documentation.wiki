@@ -2,6 +2,7 @@
 
 ## [Relationships Data & Workflows](https://github.com/fieldmuseum/EMu-Documentation/discussions/594)
 ## [Items without an FMNH Number](https://github.com/fieldmuseum/EMu-Documentation/discussions/682)
+## [Vitality Workflow for FMNH EMu](https://docs.google.com/document/d/1xAcj7mwH03km68B5e71ow2vTWv00s40X3qin1lhNRBA)
 
 *** 
 
