@@ -55,9 +55,9 @@ The following fields are advisable:
 
 
 ## Other Resources
-[Bulk uploading images to EMu](http://intranet.fieldmuseum.org/emu/node/5771)
-[Google doc of other imaging standards](https://drive.google.com/a/fieldmuseum.org/?tab=mo#folders/0B7bgvZW3gnvvRV9KTUF5MHRWQ0k)
-[ZooKeys Special Edition - list of imaging standards publications](http://www.pensoft.net/journals/zookeys/issue/209/)
-[Useful bulk filenaming utility](http://www.bulkrenameutility.co.uk/Main_Intro.php)
-[Useful data cleaning tips and tools](http://www.slideshare.net/NinaSandlin/cleaning-and-sorting-data)
-Image Metadata tags - [IPTC](https://www.iptc.org/std/Iptc4xmpCore/1.0/specification/Iptc4xmpCore_1.0-spec-XMPSchema_8.pdf)
+- [Bulk uploading images to EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/364)
+- [Other media-related standards](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#emultimedia)
+- [ZooKeys Special Edition - list of imaging standards publications](http://www.pensoft.net/journals/zookeys/issue/209/)
+- [Useful bulk filenaming utility](http://www.bulkrenameutility.co.uk/Main_Intro.php)
+- [Useful data cleaning tips and tools](http://www.slideshare.net/NinaSandlin/cleaning-and-sorting-data)
+- Image Metadata tags - [IPTC](https://www.iptc.org/std/Iptc4xmpCore/1.0/specification/Iptc4xmpCore_1.0-spec-XMPSchema_8.pdf)
