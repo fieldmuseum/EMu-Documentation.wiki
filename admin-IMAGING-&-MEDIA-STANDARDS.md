@@ -1,0 +1,63 @@
+## Image Resolution
+Dimensions and PPI (Pixels Per Inch) determine the file size and image quality (resolution) of a digital image.
+
+As of 2020: Take as large an image as is necessary. Derivatives of the correct resolution can be created for EMu.
+
+- less than 500 pixels wide/high (and less than 150 ppi) are considered low-resolution images. Images with this combination of dimensions & PPI will also have a small file-size. They are most often used for digital displays (e.g. web pages, presentations etc). Size: approx. 500 x700 pixels; approx 100 - 200 KB range for JPG-format files.
+- 500-2000 pixels wide/high (and 150-300 ppi) are considered medium-resolution images typically used for print that does not require high detail such as desktop publishing, newsprint, reports. The file size can be large, and they are not generally used for digital display. Size: ~30 MB
+- 2000+ pixels wide/high (and 300+ ppi) are high-resolution images. They are preferable for printing large media. Size: 100-200 MB
+
+## Scale
+If possible, include a scale bar in any images that you take. This can be as simple as a printed ruler bar whose measurements you have checked.
+
+## File Size
+In EMu, the file on the main Multimedia tab should be under 200MB in size. This applies for all archived media, including image, audio, video, 3D, and other resource types.
+Larger files should be stored on the Supplementary tab, with a <200MB proxy or preview media file on the main Multimedia tab.
+
+## Color
+The number of bits used to create the colors or grayscales of an image. This affects the file size and resolution of the image. The more bits used the larger the file size and the higher the resolution of the image. Try to include a color bar in at least the first few images that you take in any photographing session. The [X-Rite ColorChecker](https://xritephoto.com/ph_product_overview.aspx?ID=1192&action=overview) is similar to the ones used by staff photographers and conservationists.
+
+- 8-bit greyscale uses many shades of gray to produce and image.
+- 24-bit RGB (8-bits * 3 color-channels) uses the Red-Green-Blue color descriptions generally used by computers and in desktop publishing.
+- 32-bit CMYK (8-bits * 4 color-channels) uses the Cyan-Magenta-Yellow-Black color descriptions generally used in printing.
+
+## File Types & Formats
+Details about standard FMNH file types & formats are [here](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#standard-file-formats-permitted-for-a-given-resource-type--subtype-in-emu).
+
+### For images:
+
+- JPEG (Joint Photographic Experts Group) files use a compression method that enables fast loading of the images. This is the PREFERRED EMu image format for digital displays.
+- DO NOT upload RAW files to EMu. Convert them to TIFFs for working, and then to DNGs for archiving as supplementary files in EMu. Contact the Technology department for information about storing and archiving large high-resolution files.
+
+## File Names
+Keep them short. Don't use special characters.
+Follow the file naming convention relevant to your area/project [here](http://intranet.fieldmuseum.org/emu/node/7069).
+
+- If the image is of a specimen you can include the catalogue number as the first element -- e.g. FMNH1234_dorsal_view.jpg
+- If the image doesn't show a specimen, but relates to a museum project, include its Event irn as the first element, following DAMS naming conventions -- e.g. 1234_group_portrait.jpg
+- If you use Photo archives images include their Reference ID separated by an underscore, not a hyphen.
+
+## EMu Multimedia Module Fields 
+
+The following fields are **mandatory**:
+
+- Title: Name of the object in the digital file to be attached. If the asset is to be made publicly available this should be short and descriptive.
+- Description: This should include what the asset is, information on view, etc.
+- Copyright: By default all multimedia records are (c) Field Museum (Rights irn 36). As of April 2015 any web quality jpeg multimedia record attached to a Field Museum catalogue record will be given a CC-0 release.
+- Department
+
+
+The following fields are advisable:
+
+- Other Numbers/Other Number Source: Use these fields to record the catalogue number(s); photo archives id; Project codes.
+- Subject/Keywords: This is for general themes, categories and EMu website keywords. It should not for taxonomic names.
+- Creator: Used to on combination with the copyright field. Only necessary where copyright does NOT reside with the Field Museum attach a parties record here and set the Role field to "Creator". Otherwise consider using the Other Contributor field.
+
+
+## Other Resources
+[Bulk uploading images to EMu](http://intranet.fieldmuseum.org/emu/node/5771)
+[Google doc of other imaging standards](https://drive.google.com/a/fieldmuseum.org/?tab=mo#folders/0B7bgvZW3gnvvRV9KTUF5MHRWQ0k)
+[ZooKeys Special Edition - list of imaging standards publications](http://www.pensoft.net/journals/zookeys/issue/209/)
+[Useful bulk filenaming utility](http://www.bulkrenameutility.co.uk/Main_Intro.php)
+[Useful data cleaning tips and tools](http://www.slideshare.net/NinaSandlin/cleaning-and-sorting-data)
+Image Metadata tags - [IPTC](https://www.iptc.org/std/Iptc4xmpCore/1.0/specification/Iptc4xmpCore_1.0-spec-XMPSchema_8.pdf)
