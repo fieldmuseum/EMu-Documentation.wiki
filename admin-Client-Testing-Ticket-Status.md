@@ -69,3 +69,4 @@
 | IN00165004 | Open | FMNH: ecatalogue GeoPhysDescription text field does not wrap | NEXT RELEASE | SG | |
 | IN00166196 | Open | FMNH: ecatalogue Events fields search error | | SG | |
 | FMNH-401 | Open | FMNH: QryProTab not resizing correctly | | JJ | |
+| IN00169406 | New | FMNH: add PolPopn to all summaradata in esites | | JJ | |
