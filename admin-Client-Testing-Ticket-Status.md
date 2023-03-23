@@ -48,7 +48,7 @@
 | FMNH-308 | abandoned - emultimedia | 2019 EMu dev. - SupTXTXML_tab functionality | | ABANDONED | KW |
 | FMNH-156 | Open - ecagtalogue | FMNH: ecatalogue Anthropology Accession year not remaining | RESOLVED PENDING DATA REFRESH | SG | |
 | [zendesk46394](https://fieldmuseum.zendesk.com/agent/tickets/46394) | Resolved | Cataloging Module Measurements Tab | | ED | |
-| IN00157333 | In Test | FMNH - mislabelled Cited/Taxonomic group-box in eparties | RESOLVED - v2302101  | KW | |
+| IN00157333 | In Test | FMNH - mislabelled Cited/Taxonomic group-box in eparties |version 2302101 | RESOLVED | KW/JJ | |
 
 ## NOT FIXED/STILL OPEN
 | Ticket  | Axiell status | Description | Status | Tester | Date Last Mod |
