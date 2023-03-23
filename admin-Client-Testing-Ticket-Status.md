@@ -47,6 +47,7 @@
 | FMNH-307 | abandoned - emultimedia | 2019 EMu dev. - SupTXTXML_tab not displaying text for supp text files or image file metadata | | ABANDONED | KW |
 | FMNH-308 | abandoned - emultimedia | 2019 EMu dev. - SupTXTXML_tab functionality | | ABANDONED | KW |
 | FMNH-156 | Open - ecagtalogue | FMNH: ecatalogue Anthropology Accession year not remaining | RESOLVED PENDING DATA REFRESH | SG | |
+| [zendesk46394](https://fieldmuseum.zendesk.com/agent/tickets/46394) | Resolved | Cataloging Module Measurements Tab | | ED | |
 
 ## NOT FIXED/STILL OPEN
 | Ticket  | Axiell status | Description | Status | Tester | Date Last Mod |
@@ -67,4 +68,3 @@
 | IN00157477 | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
 | IN00165004 | Open | FMNH: ecatalogue GeoPhysDescription text field does not wrap | NEXT RELEASE | SG | |
 | IN00166196 | Open | FMNH: ecatalogue Events fields search error | | SG | |
-| [zendesk46394](https://fieldmuseum.zendesk.com/agent/tickets/46394) | Open | Cataloging Module Measurements Tab | | ED | |
