@@ -48,6 +48,7 @@
 | FMNH-308 | abandoned - emultimedia | 2019 EMu dev. - SupTXTXML_tab functionality | | ABANDONED | KW |
 | FMNH-156 | Open - ecagtalogue | FMNH: ecatalogue Anthropology Accession year not remaining | RESOLVED PENDING DATA REFRESH | SG | |
 | [zendesk46394](https://fieldmuseum.zendesk.com/agent/tickets/46394) | Resolved | Cataloging Module Measurements Tab | | ED | |
+| IN00157333 | In Test | FMNH - mislabelled Cited/Taxonomic group-box in eparties | RESOLVED - v2302101  | KW | |
 
 ## NOT FIXED/STILL OPEN
 | Ticket  | Axiell status | Description | Status | Tester | Date Last Mod |
@@ -64,7 +65,6 @@
 | SR00135555 | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW | |
 | IN00146132 | Open | FMNH: efmnhrepatriation increase table size | NOT RESOLVED | SG | 2023-feb-01 |
 | FMNH-374 | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED | KW | 2023-jan-11 |
-| IN00157333 | Open | FMNH - mislabelled Cited/Taxonomic group-box in eparties | NOT RESOLVED  | KW | |
 | IN00157477 | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
 | IN00165004 | Open | FMNH: ecatalogue GeoPhysDescription text field does not wrap | NEXT RELEASE | SG | |
 | IN00166196 | Open | FMNH: ecatalogue Events fields search error | | SG | |
