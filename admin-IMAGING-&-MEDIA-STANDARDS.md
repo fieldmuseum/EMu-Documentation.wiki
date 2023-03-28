@@ -83,8 +83,8 @@ I. How to prepare images before they're cataloged:
 
 II. How to Catalog Multimedia in EMu:
 
-  - In General (for most images): https://docs.google.com/document/d/1wQlmbCk-Q4vDzvZOU-dl7VyNWwQVfiDyrsu00_ySW3I/edit#heading=h.45pfur75mwyi
-  - Other specific media types](https://github.com/fieldmuseum/EMu-Documentation/wiki/emultimedia-workflows)
+  - [In General (for most images)](https://docs.google.com/document/d/1wQlmbCk-Q4vDzvZOU-dl7VyNWwQVfiDyrsu00_ySW3I/edit#heading=h.45pfur75mwyi)
+  - [Other specific media types](https://github.com/fieldmuseum/EMu-Documentation/wiki/emultimedia-workflows)
   - Help with [Rights records](https://github.com/fieldmuseum/EMu-Documentation/wiki/erights-module) (for the required "DetMediaRightsRef" attachment in Multimedia)
   - Help [finding duplicate files using their MD5 checksum](https://github.com/fieldmuseum/EMu-Documentation/discussions/384)
 
