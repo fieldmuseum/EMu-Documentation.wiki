@@ -31,7 +31,7 @@ Details about standard FMNH file types & formats are [here](https://github.com/f
 
 ## File Names
 Keep them short. Don't use special characters.
-Follow the file naming convention relevant to your area/project [here](http://intranet.fieldmuseum.org/emu/node/7069).
+Follow the file naming convention relevant to your area/project [here](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#file-naming-conventions).
 
 - If the image is of a specimen you can include the catalogue number as the first element -- e.g. FMNH1234_dorsal_view.jpg
 - If the image doesn't show a specimen, but relates to a museum project, include its Event irn as the first element, following DAMS naming conventions -- e.g. 1234_group_portrait.jpg
