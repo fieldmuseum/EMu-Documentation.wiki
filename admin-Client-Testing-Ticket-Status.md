@@ -46,13 +46,14 @@
 | FMNH-250 | deployed - econservation | 2019 EMu dev. - conservation - Proposal tab : Estimated Hours Min and Max | | RESOLVED IN TEST - COMPLETE - LEGACY (from JIRA-256)| SG |
 | FMNH-307 | abandoned - emultimedia | 2019 EMu dev. - SupTXTXML_tab not displaying text for supp text files or image file metadata | | ABANDONED | KW |
 | FMNH-308 | abandoned - emultimedia | 2019 EMu dev. - SupTXTXML_tab functionality | | ABANDONED | KW |
-| FMNH-156 | Open - ecagtalogue | FMNH: ecatalogue Anthropology Accession year not remaining | RESOLVED PENDING DATA REFRESH | SG | |
+| FMNH-156 | Open - ecatalogue | FMNH: ecatalogue Anthropology Accession year not remaining | RESOLVED PENDING DATA REFRESH | SG | |
 | [zendesk46394](https://fieldmuseum.zendesk.com/agent/tickets/46394) | Resolved | Cataloging Module Measurements Tab | | ED | |
 | IN00157333 | In Test | FMNH - mislabelled Cited/Taxonomic group-box in eparties |version 2302101 | RESOLVED | KW/JJ | |
 
 ## NOT FIXED/STILL OPEN
 | Ticket  | Axiell status | Description | Status | Tester | Date Last Mod |
 | --- | --- | --- | --- | --- | --- |
+| FMNH-402 | OPEN | FMNH ecatalogue: AllCatGTab resizing issue (in test) | NOT RESOLVED | KW | |
 | FMNH-380 | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG | |
 | FMNH-265 | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG | |
 | FMNH-398 | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding (v 2301101) issues are now in ticket | NEXT RELEASE JJ | 2023-jan-11 |
