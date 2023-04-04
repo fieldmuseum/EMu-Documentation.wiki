@@ -70,4 +70,6 @@
 | IN00165004 | Open | FMNH: ecatalogue GeoPhysDescription text field does not wrap | NEXT RELEASE | SG | |
 | IN00166196 | Open | FMNH: ecatalogue Events fields search error | | SG | |
 | FMNH-401 | Open | FMNH: QryProTab not resizing correctly | | JJ | |
-| IN00169406 | New | FMNH: add PolPopn to all summaradata in esites | | JJ | |
+| IN00169406 | New | FMNH: add PolPopn to all summaradata in esites | | JJ |
+| FMNH-402 | Open | FMNH: AllCatGTab resizing issue (in test) | | KW | | 
+| FMNH-403 | Open | FMNH: Resizing issue in efmnhrepatriation module | | JJ | |
