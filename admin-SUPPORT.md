@@ -110,4 +110,4 @@ The IT Department requires at least 2 Business days from the time the case is en
 * Licensing.
 * Maintenance Schedules.
 
-The [EMu users group](http://intranet.fieldmuseum.org/emu/) can help you with anything else!
+The [EMu users group](https://github.com/fieldmuseum/EMu-Documentation/discussions) can help you with anything else!
