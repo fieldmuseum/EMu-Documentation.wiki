@@ -45,7 +45,7 @@ The consolidated table is an extension of the existing multivalued table on the 
 2. Lot History MV table on the AllLotTab (Lot History - DEPRECATED)
 3. Lot Details MV Table on the AllLot2Tab (Lot Lots - DEPRECATED)
 
-[FMNH Googledoc](https://drive.google.com/drive/u/0/folders/1fVwIh9dENFotfr8T_SJONjo7eWQRVfIc)
+[FMNH pdf](https://drive.google.com/file/d/1ByU84T1UufVu2nM8zI8GGnODPdzGfw9d/view?usp=sharing)
 
 ***
 # STRUCTURAL CHANGES: Rationale
