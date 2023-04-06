@@ -1,4 +1,4 @@
-# [FAQ]() | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aenarratives++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aenarratives) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/4)
+# [FAQ]() | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aenarratives++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aenarratives) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/4) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/enarratives) 
 
 # What does an enarratives record represent? 
 A narrative is a story that informs the viewer about the associated attached records from other modules.  A Narrative can represent a page of content on a website or other application outside of EMu.
@@ -94,39 +94,5 @@ Standardise the use of the module to make it more efficient and reflect consolid
 
 ## Details
 - DEPRECATED
-
-
-# Lookup Lists
-## Purpose
-* **Column Names Affected**: DesPurpose,DesType_tab
-* **Lookup Level**: 1-2
-* **Security**: “Locked + Admin”
-* **Usage**: Tab switching
-* **Values**: 
-
-> _Level 1_: `Exhibition Graphic` `Google Cultural Institute` `Google Expeditions` `Interview` `Social Media`
-
-> _Level 1_: `Inventory`
->> _Level 2_: `Rapid Inventory Report`
-
-> _Level 1_: `Transcription`
->> _Level 2_: `Exhibition Label` `Tag` `Graphics Text` `Label`  
-
-> _Level 1_: `Web Narrative`
->> Level 2:  `Home page` `About page` `eevents page` `enarrative page` `eparties page` `esites page` `etaxonomy page` `external link` `form` `js interactive` `index` `interview page` `Subsection` 
-
-> _Level 1_: Description
->> _Level 2_Level 2: `Basic Description` `Economic Botany` `Full Description` `General` `Object Description`  `Original Description` `Osteology Summary` `Technical Description` `Photo Description` `Physical Description` `Collection` `Source Description` `Sub Description`
-
-> _Level 1_: TBD
->> _Level 2_: `Archaeological Context` `Correction` `Document Description` `Exhibitions Provisional Object List` `Exhibitions Registration` `Identification` `Object History` `Oral History` `Sound Recording` `Theme` `VSR supplementary`
-
-
-## Subjects Keywords
-* **Column name(s) Affected**: DesSubjects_tab; (emultimedia DetSubject_tab)
-* **Lookup Level**: 1
-* **Security**: Locked + Manager Groups 
-* **Usage**: [Shared with emultimedia. See Discussion doc for description]
-
 
 
