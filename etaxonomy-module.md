@@ -1,4 +1,4 @@
-# [FAQ](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/faqs?discussions_q=category%3AFAQs+label%3Aetaxonomy) | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aetaxonomy++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aetaxonomy) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/9)
+# [FAQ](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/faqs?discussions_q=category%3AFAQs+label%3Aetaxonomy) | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aetaxonomy++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aetaxonomy) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/9) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/etaxonomy) 
 
 # What does an etaxonomy record represent? 
 A Taxonomy record represents the legal or ethical documentation related to a given set of museum work or collections.  It can represent one of the following:
