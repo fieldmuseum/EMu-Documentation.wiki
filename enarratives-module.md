@@ -61,6 +61,28 @@ Other(s):
 
 ***
 
+# STRUCTURAL CHANGES - Rationale
+## Reason(s) for Change Request [Combined proposal with NMAI](https://docs.google.com/document/d/1cOyPkXBSS01NdjX9eRbAUARUWG9D7XLaXUSbAKqTayg)
+
+Streamline and standardise the module between institutions. Specific developments for FMNH IMLS Empowered grant.
+
+### Status
+* Version *+
+* Funded - Yes (IMLS Empowered)
+* Combined development with NMAI
+
+## Details
+Functionality updates to better handle:
+* Documenting field inventories 
+* Improved web narrative functionality
+* Including statistics
+* Automated handling of age consent from parties module
+* Relabeling tabs and fields for consistency 
+* Recording community requested data updates and change requests. (NMAI)
+
+
+
+
 
 
 # STRUCTURAL CHANGES - Rationale
