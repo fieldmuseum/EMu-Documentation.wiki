@@ -62,12 +62,12 @@ Other(s):
 ***
 
 # STRUCTURAL CHANGES - Rationale
-## Reason(s) for Change Request [Combined proposal with NMAI](https://docs.google.com/document/d/1cOyPkXBSS01NdjX9eRbAUARUWG9D7XLaXUSbAKqTayg)
+## Reason(s) for Change Request [NMAI/FMNH Combined proposal](https://docs.google.com/document/d/1cOyPkXBSS01NdjX9eRbAUARUWG9D7XLaXUSbAKqTayg)
 
 Streamline and standardise the module between institutions. Specific developments for FMNH IMLS Empowered grant.
 
 ### Status
-* Version *+
+* Version 8+
 * Funded - Yes (IMLS Empowered)
 * Combined development with NMAI
 
@@ -83,8 +83,6 @@ Functionality updates to better handle:
 
 
 
-
-
 # STRUCTURAL CHANGES - Rationale
 ## Reason(s) for Change Request [Consolidated phase 1 & 2](https://docs.google.com/document/d/1cOyPkXBSS01NdjX9eRbAUARUWG9D7XLaXUSbAKqTayg)
 
@@ -95,8 +93,8 @@ Standardise the use of the module to make it more efficient and reflect consolid
 * Funded - TBD
 * FMNH specific customisation
 
-
 ## Details
+- DEPRECATED in favour of NMAI/FMNH joint proposal
 
 
 # Lookup Lists
