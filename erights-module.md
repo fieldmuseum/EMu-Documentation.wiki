@@ -1,4 +1,4 @@
-# [FAQ]() | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aerights++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aerights) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/8)
+# [FAQ]() | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aerights++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aerights) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/8) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/erights) 
 
 For an overview of documenting media rights and licenses in EMu, see [this presentation](https://docs.google.com/presentation/d/1A6sVXLFisefHuhQ2SudTSqDYD-biNOpJpbJmnB8PJ5w).
 
