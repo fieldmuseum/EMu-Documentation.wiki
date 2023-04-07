@@ -33,6 +33,17 @@ Network Relationships can also reflect natural history relationships between sep
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request: [6c NEW TAB: Preps/Parts - Consolidated Backend Table. Unified Specimen/Parts Schema SOW v1.1](https://drive.google.com/file/d/1XvToqt1V0pO24Lvj_025uu5vbrvQ5yuO)- April 2021
 * To show the consolidated backend table of all Preps/Parts/Counts fields. All fields here are read-through/display-only from their respective data entry tabs. Primarily for use by Admins.
+* The Parts/Prep multivalue table intends to combine all of the counts fields into something universally useful and expandable to as yet undefined standards. We had to account for collections with: 
+* * No counts (specimen based collections): and indicators for prep types that also include what will be parts (skull, brain, viscera, tissue*, etc)
+* * Individual counts of preparations (lot based collections): number of alcohol, number of skeletal, number of cleared and stained.
+* * a combination of specimen and lot based collections: Some have no counts and are assumed to be 1 single specimen of one or more preparations, some have counts in one or more fields that represent specimens with indicators for preparation
+* * Counts that use one or more of any of the fields used above in a slightly differently manner to represent whole specimens and parts of specimens (slices of a meteor for example)
+* * Multivalue tables of any of the lots counts (Insects)
+* * Single count fields that represent an original count, a current count, counts of parts of a set and counts of fragments of parts of sets along with parent/child records associated with those counts. (Cultural)
+
+Associated with all count fields across all disciplines is the need to provide information about sex and lifestage (http://rs.tdwg.org/dwc/terms/lifeStage). This is included on a separate tab (Phenology tab), but as part of the large Preps/Parts backend table. As part of the processes of implementing this kind of cross catalogue change we are creating shared vocabularies for some of the new fields (e.g. lifestage, sex.) We will also be making changes to how we record tissue and genetic information utilizing the Preps/parts table, parent/child catalogue records and, eventually, a modification of one of our existing Tissue tabs. In the future it is hoped that 2 user tabs will not be necessary, however space limits of the current UI of EMu and the need to transition collections that have not traditionally recorded preps, parts and/or counts led us to the two tab approach.
+ 
+
 ### Status
 * Version 5.1
 * Funded - In Test
