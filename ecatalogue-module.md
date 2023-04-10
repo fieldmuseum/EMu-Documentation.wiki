@@ -82,7 +82,7 @@ The Measurements tab can be used to accommodate both quantitative and qualitativ
 ### Status
 * Version 5.1 / 6.2
 * Funded - In Live
-* FMNH Specific customisation
+* Client-wide customisation
 
 ## Details
 Provide a generic implementation of the Darwin Core Resource Relationship Extension along with specific changes required by FMNH, NMNH and MPM for the TPT TCN. 
