@@ -19,7 +19,7 @@ pdf
 ***
 
 ## Expeditions: 
-[intranet pdf](http://intranet.fieldmuseum.org/sites/default/files/ExpeditionDAMu.pdf)
+[pdf](http://intranet.fieldmuseum.org/sites/default/files/ExpeditionDAMu.pdf)
 
 * Standardization Discussion:
 https://docs.google.com/document/d/1F8tBQLRZXOtGnmeNwWFYXUVHM61lRvg6-uKuT_yOWyY
