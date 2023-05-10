@@ -131,7 +131,7 @@ AbsFrom_tab[first value] + “, “ + AbsErrorsFrom_tab[first value] + “, “ 
 ***
 
 # STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request version 2 [5.1](https://drive.google.com/drive/u/0/folders/1IvgIfGVJz99V4JXus9neT5kZNE60XhFC); [v6.0](https://drive.google.com/file/d/19vv91dv_PlOnRKTl46z-c35-xVIokobz/view)]]
+## Reason(s) for Change Request version 2 [5.1](https://drive.google.com/drive/u/0/folders/1IvgIfGVJz99V4JXus9neT5kZNE60XhFC); [v6.0](https://drive.google.com/file/d/19vv91dv_PlOnRKTl46z-c35-xVIokobz/view)
 ### Status
 * Version 5.1/6.0
 * Funded - [In live]
