@@ -3,7 +3,7 @@
 # What does an ebibliography record represent? 
 A record in the Bibliography module represents a single published (or publishable) resource. If it is not directly attached to any other module it should be related in some way to our collections via a project.
 
-## Current Sub class Status
+## Current Subclass Status
 Subclassed?: **Yes**
 
 *** 
