@@ -7,11 +7,15 @@ When an Event occurs in multiple locations over time, the Event record can inclu
 
 If an Event record represents a Travelling Exhibit, each venue the exhibit travels to is considered a different instance of the exhibit. Each venue will thus have an Exhibit record specific to that instance, attached to a Master Exhibit record for the show as a conceptual whole. These venue-specific Sub-Events may have transactions or parties attachments particular to that instance. Changes in objects between venues will be managed via the Master Exhibit record Exhibition Objects’ rotations.
 
+## Current Sub class Status
+Subclassed?: **Yes**
+
+***
+
 ## Tab Switching:
 * Column Name: EveTypeOfEvent,
 * Lookup List: Event Type
 * Tab switching: Yes
-
 
 ## Record Types: 
 > Animation
