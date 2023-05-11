@@ -1,7 +1,5 @@
 # [FAQ]() | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aerights++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aerights) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/8) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/erights) 
 
-For an overview of documenting media rights and licenses in EMu, see [this presentation](https://docs.google.com/presentation/d/1A6sVXLFisefHuhQ2SudTSqDYD-biNOpJpbJmnB8PJ5w).
-
 # What does an erights record represent? 
 
 A Rights record represents the legal or ethical documentation related to a given set of museum work or collections. For help with legal terms, consider [this help doc](https://drive.google.com/file/d/186GzaDgJ0OWbfVdB5qc45WeMgRPUg578/view?usp=sharing). 
@@ -30,7 +28,8 @@ A Rights Template - is used for generating one of the other types of Rights reco
 * Possession Permit
 * Restricted Collecting Permit
 
-There is more information on when and how to create new rights records [here](https://github.com/fieldmuseum/EMu-Documentation/discussions/588)
+## Current Sub class Status
+Subclassed?: **Yes**
 
 ***
 
