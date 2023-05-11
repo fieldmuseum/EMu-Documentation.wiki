@@ -5,6 +5,7 @@ A record in the Bibliography module represents a single published (or publishabl
 
 ## Current Subclass Status
 Subclassed?: **Yes**
+post migration to v9 FMNH will use the Axiell standard module.
 
 *** 
 
