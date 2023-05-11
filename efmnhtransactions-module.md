@@ -12,6 +12,11 @@ A Transaction module record represents the flow of specimens/Objects into and ou
 * A **partial gift** is when the Field Museum pays less than the value of the objects or specimens and the other portion is donated.
 * A **loan** transaction record represents the tracking of the movement of specimens/artifacts in or out of the building. 
 
+## Current Sub class Status
+Subclassed?: **Yes**
+This is a Field Museum specific module
+
+***
 ## Tab Switching:
 * Column Name: SumAction
 * Lookup List: Transaction Catalog
