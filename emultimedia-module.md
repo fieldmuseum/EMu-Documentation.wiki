@@ -14,6 +14,11 @@ What is the DAMS
 Born Digital Museum Collections and the Multimedia Module
 Emultimedia is the home HUB module for collections which are born digital.  Examples include the Photo Archives Department Collection. For these units of the museum ecatalogue has a secondary role and is where documentation of physical objects (film, specimen, artefact etc.) related to the media asset is done. Connection to the physical object is made on the multimedia tab of the catalogue record.
 
+## Current Sub class Status
+Subclassed?: **Yes**
+
+***
+
 ## Tab Switching:
 * Column Name: MulDocumentType [hidden field]
 * Lookup List: _(Is there a lookup list tied to the MulDocumentType field?)_
