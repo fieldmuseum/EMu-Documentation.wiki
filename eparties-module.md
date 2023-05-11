@@ -4,6 +4,11 @@
 # What does an eparties record represent? 
 The Parties module holds information about individuals, groups of individuals, and organizations.
 
+
+## Current Sub class Status
+Subclassed?: **Yes**
+In-progress cross client development project with Axiell to create a standard module
+
 ***
 
 ## Tab Switching:
