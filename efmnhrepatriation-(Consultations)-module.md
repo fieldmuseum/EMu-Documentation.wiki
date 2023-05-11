@@ -5,10 +5,18 @@ A Consultation module record documents an interaction between Field Museum Staff
 
 A Consultation may lead to the creation of an Event record to document the products (virtual or not) of an interaction.
 
-## Record Types:
+## Current Sub class Status
+Subclassed?: **Yes**
+
+***
+
+## Tab Switching
+- Tab Switching: Yes
 - Column Name:  InfRecordType[1]; ResPurpose[2]
 - Lookup List:  Consultation Record Type [1-2]
-- [Tab switching](https://docs.google.com/document/d/1We4C_JDq_PuW2gPetRHCQ4WcT2ScPMdnS9_H4qMGoIQ/edit#heading=h.q5l4gv5uuyo3): Yes
+- [Tab switching details](https://docs.google.com/document/d/1We4C_JDq_PuW2gPetRHCQ4WcT2ScPMdnS9_H4qMGoIQ/edit#heading=h.q5l4gv5uuyo3)
+
+## Record Types:
 
 ### All Departments
 1. **Info Request** - Requests for specimen lists, localities, georeferencing, document scanning requests, answering questions eg "Is something is in the collection?", requests for field notes, data collection (measurements, tooth counts, etc.) from specimen. May include photography as part of the request. 
