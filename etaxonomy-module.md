@@ -9,6 +9,8 @@ For Physical Geology collections, a Taxonomy record represents levels in mineral
 
 Taxonomy records are used as a specimen “description” in the Catalogue, and as a taxonomic ordering system for collections and repository of ongoing taxonomic research.
 
+## Current Sub class Status
+Subclassed?: **Yes**
 
 ***
 
