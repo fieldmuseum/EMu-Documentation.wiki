@@ -3,7 +3,9 @@
 # What does an enhmstratigraphy record represent? 
 A record in the stratigraphy module represents a unit of time in the geologic time scale or strata in the rock record, or a cultural period of time. This is used to document 1) the geologic age of a specimen or artifact, 2) its position in the rock column 3) and correlate it with other specimens or artifacts. 
 
-## Subclassed?: Yes | The Field Museum stratigraphy module is derived from the Natural History Museum module of the same name
+## Sub class Status
+Subclassed?: **Yes**
+The Field Museum stratigraphy module is derived from the Natural History Museum module of the same name
 
 ***
 
