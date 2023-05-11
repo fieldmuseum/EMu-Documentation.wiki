@@ -3,6 +3,11 @@
 # What does an econservation record represent? 
 The conservation module records the condition and treatment of objects in the database related to their long term survival and conditions and  treatments pre, post and during Exhibition.
 
+## Current Sub class Status
+Subclassed?: **Yes**
+
+***
+
 ## Tab Switching:
 * Column Name: InfRecordType
 * Lookup List: Conservation Record Type
