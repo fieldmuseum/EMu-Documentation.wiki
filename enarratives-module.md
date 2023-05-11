@@ -10,7 +10,14 @@ A narrative is a story that informs the viewer about the associated attached rec
 * A place to hang on to data where your focal piece of information is textual, e.g. a story.
 * A Narrative record WILL BE REQUIRED to have a narrative body.
 
+## Current Sub class Status
+Subclassed?: **Yes**
+Joint module with NMAI
+
+***
+
 ## Mandatory Fields
+* A Narrative record WILL BE REQUIRED to have a narrative body.
 * NarTitle
 * NarNarrative
 * DesPurpose (Record Type)
