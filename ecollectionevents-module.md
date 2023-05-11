@@ -3,6 +3,9 @@
 # What does an collectionevents record represent? 
 A specimen-/data-gathering event that occurs at some defined location at some defined time, by some person/party, using a defined method. Collection Event records bring together all collection event-related data (The Who? When? Where? How?) in order to attach to and link together all specimens collected/observed in the same event.  
 
+## Current Sub class Status
+Subclassed?: **Yes**
+
 ***
 
 ## Tab Switching:
