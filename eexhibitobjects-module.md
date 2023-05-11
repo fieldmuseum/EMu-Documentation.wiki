@@ -15,6 +15,9 @@ Each record represents an instance of a particular object’s inclusion in an ex
 
 The fields in Exhibition Objects module serve as an extension or “wrapper” around a catalog record to provide the fields needed to document its use in an exhibition. New exhibition object records are automatically generated when a catalog record is attached to the Objects tab of an Exhibition Event record.
 
+## Current Sub class Status
+Subclassed?: **Yes**
+
 ***
 
 ## Tab Switching:
