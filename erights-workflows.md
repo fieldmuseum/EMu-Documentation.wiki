@@ -1,5 +1,11 @@
 # Workflow docs:
 
+* For an overview of documenting media rights and licenses in EMu, see [this presentation](https://docs.google.com/presentation/d/1A6sVXLFisefHuhQ2SudTSqDYD-biNOpJpbJmnB8PJ5w).
+
+* There is also more information on when and how to create new rights records [here](https://github.com/fieldmuseum/EMu-Documentation/discussions/588)
+
+***
+
 ## [How to put a Standard Media Agreement in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/589)
 
 ***
