@@ -10,3 +10,8 @@
 ## [Preliminary Specimens in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/283)
 
 ***
+
+# Zoology
+## Invertebrates
+* [BivAToL Records Workflow for general publication
+](https://docs.google.com/document/d/1-XG5lTDvmeEdSvOpVQdRnK63FVJsoq3rZ8yydI5nyIg)
