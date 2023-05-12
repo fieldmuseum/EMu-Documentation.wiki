@@ -15,7 +15,7 @@
     * Once it’s in EMu, what do you need to do with it?
       - e.g., Do you need to serve/publish it online somewhere else?
 
-2. **Four required Audubon Core terms**
+2. **Four required Audiovisual Core terms**
     * AudIdentifier (_[dcterms:identifier](http://purl.org/dc/terms/identifier)_) [defaults to multimedia GUID]
     * DetResourceType (_[dc:type](http://purl.org/dc/elements/1.1/type)_) [EMu/Resource Type needs to use the DCMI controlled vocab]
     * DetMediaRightsRef (_[dc:rights](http://purl.org/dc/elements/1.1/rights)_) [we need to check defaults + existing mm records]
