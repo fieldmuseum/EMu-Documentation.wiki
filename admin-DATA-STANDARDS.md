@@ -41,7 +41,7 @@ The Latimer Core (lc) collection descriptions standard will be a successor to th
 ## Reason(s) for Change Request: [estandards module version 1](https://docs.google.com/document/d/180fR6qG7haDGJWQiBcXQr9mIuOvrsreU)
 
 ### Status
-* Version 8.2
+* Version 9
 * Funded - In Development (Available to all EMu Clients)
 * [Axiell-Ideas: Aha #48](https://emu.ideas.aha.io/ideas/EMU-I-48)
 * [version 0](https://docs.google.com/document/d/1phsu87Ko553Hgtm79-x-ZG9Ev9vZ1ygTce3asQh2m1I) Status: DEPRECATED 2022
