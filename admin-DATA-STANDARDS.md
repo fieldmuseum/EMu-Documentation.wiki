@@ -11,6 +11,13 @@ HHI (pronouced H-2-i) was/is a very draft proposal for an anthropological extens
 The Latimer Core (lc) collection descriptions standard will be a successor to the unratified draft Natural Collections Description (ncd) data standard, whose development has been discontinued. Information about the task group developing the standard can be found in their [github repo](https://github.com/tdwg/cd).
 
 ***
+# Structural Changes
+## Reason(s) for Change Request [Tab rename]
+### Status
+* Funded - DEPLOYED (TEST)
+* FMNH specific customisation
+### Details
+* Tab renamed to reflect change made by the standard interest group in 2023.
 
 # Structural Changes
 ## Reason(s) for Change Request [Audubon Core Tab - version 2](https://drive.google.com/file/d/1AHMk50uSJvQ9zM4x3AoBKJsN78071nL2/view?usp=sharing)
