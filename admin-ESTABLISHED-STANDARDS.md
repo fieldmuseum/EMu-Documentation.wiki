@@ -373,9 +373,9 @@ http://www.unece.org/fileadmin/DAM/cefact/locode/usa.htm
 
 ## Uncertainty
 ### Continents and Oceans
-* Updated May 2023: Continent should never be NULL use "Marine Waters“ for places that are in the sea but outside of any national boundary. Use "International Waters" where this is known.
+* Updated May 2023: Continent should never be NULL use `Marine Waters` (irn 734114) for places that are in the sea but outside of any national boundary. Use `International Waters` (irn 695422)  where this is known.
 * It is acceptable to have multiple values in Continent/PD2/PD3 or Ocean. Use (lowercase)
- “and” or “or” as a separator however for continent and ocean values MUST be from one of the valid Continent Names list 
+ `and` or `or` as a separator however for continent and ocean values MUST be from one of the valid Continent Names list 
 ### Qualifiers
 When there is uncertainty about a location, for example when you e see or would want to use a question mark in the locality or name fields **STOP - don't**. This belongs in the Collection Event that is connected to the catalogue record.
 * [How to interpret qualifier field values in EMu](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#how-to-interpret-qualifier-field-values-in-emu)
