@@ -373,7 +373,7 @@ http://www.unece.org/fileadmin/DAM/cefact/locode/usa.htm
 
 ## Uncertainty
 ### Continents and Oceans
-* Continent should never be NULL use “International Waters" or "Not Known" for places that are in the sea but outside of any national boundary.
+* Updated May 2023: Continent should never be NULL use "Marine Waters“ for places that are in the sea but outside of any national boundary. Use "International Waters" where this is known.
 * It is acceptable to have multiple values in Continent/PD2/PD3 or Ocean. Use (lowercase)
  “and” or “or” as a separator however for continent and ocean values MUST be from one of the valid Continent Names list 
 ### Qualifiers
