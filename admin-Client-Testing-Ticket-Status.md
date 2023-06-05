@@ -3,6 +3,7 @@
 | --- | --- | --- | --- | --- | --- |
 | IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 |
 | IN00086355 | esites | >249 Lat/Long values hangs client | 5.1 (2301101) | still hangs instead of error msg for csv-import or front-end edits | SG | 2023-june-06 |
+| IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2301101) | Still not displaying for Terrestrial/Blank | SG |
 
 ***
 
@@ -88,6 +89,5 @@
 | IN00165004 | Open | FMNH: ecatalogue GeoPhysDescription text field does not wrap | NEXT RELEASE | SG | |
 | IN00166196 | Open | FMNH: ecatalogue Events fields search error | | SG | |
 | FMNH-401 | Open | FMNH: QryProTab not resizing correctly | | JJ | |
-| IN00169406 | New | FMNH: add PolPopn to all summaradata in esites | | JJ |
 | FMNH-402 | Open | FMNH: AllCatGTab resizing issue (in test) | | KW | | 
 | FMNH-403 | Open | FMNH: Resizing issue in efmnhrepatriation module | | JJ | |
