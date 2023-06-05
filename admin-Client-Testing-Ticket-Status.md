@@ -1,6 +1,6 @@
-# IN-COMPLETE - [as of Version 5.1 (2306021)]
-| Ticket  | Table | Description | Version | Status | Tester |
-| --- | --- | --- | --- | --- | --- |
+# IN-COMPLETE - [Version 5.1 (2306021)]
+| Ticket  | Table | Description | Version | Status | Tester | Date |
+| --- | --- | --- | --- | --- | --- | --- |
 | IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 |
 | IN00086355 | esites | >249 Lat/Long values hangs client | 5.1 (2301101) | still hangs instead of error msg for csv-import or front-end edits | SG | 2023-june-06 |
 | IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2301101) | Not displaying for Terrestrial or Blank | SG |
@@ -8,10 +8,10 @@
 ***
 
 
-# RESOLVED - [as of Version 5.1 (2306021)]
-| Ticket  | Table | Description | Version | Status | Tester |
-| --- | --- | --- | --- | --- | --- |
-| FMNH-402 | ecatalogue | FMNH ecatalogue: AllCatGTab resizing issue (in test) | 5.1 (2301101) | RESOLVED | SG |
+# FIXED In TEST- [ Version 5.1 (2306021)]
+| Ticket  | Table | Description | Version | Status | Tester | Date |
+| --- | --- | --- | --- | --- | --- | --- |
+| FMNH-402 | ecatalogue | FMNH ecatalogue: AllCatGTab resizing issue (in test) | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 
 
 ***
