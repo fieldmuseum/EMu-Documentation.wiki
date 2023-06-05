@@ -71,23 +71,23 @@
 ***
 
 ## NOT FIXED/STILL OPEN
-| Ticket  | Axiell status | Description | Status | Tester | Date Last Mod |
-| --- | --- | --- | --- | --- | --- |
-| FMNH-402 | OPEN | FMNH ecatalogue: AllCatGTab resizing issue (in test) | NOT RESOLVED | KW | |
-| FMNH-380 | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG | |
-| FMNH-265 | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG | |
-| FMNH-398 | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding (v 2301101) issues are now in ticket | NEXT RELEASE JJ | 2023-jan-11 |
-| IN00085036 | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status & notes can still scramble -- e.g. test event irn 850 [1-orig](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_1_orig.png) / [2-edit](https://github.com/fieldmuseum/EMu-Documentation/blob/master/Screenshots/event850_drag_drop_2_edit.png?raw=true) / [3-post-save](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_3_save.png))  | NOT RESOLVED | KW | 2023-jan-12 |
-| IN00144331 | Open | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW | 2023-jan-11 |
-| IN00135386 | Open | PriStatus and PriLoanStatus not generating data as excpected in ecatalogue | NOT RESOLVED | JJ |2023-jan-17 |
-| IN00143266 | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ | 2023-jan-19 |
-| IN00131643 | Open | FMNH EMu XML exports & xml-schema issues | | KW | |
-| SR00135555 | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW | |
-| IN00146132 | Open | FMNH: efmnhrepatriation increase table size | NOT RESOLVED | SG | 2023-feb-01 |
-| FMNH-374 | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED | KW | 2023-jan-11 |
-| IN00157477 | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
-| IN00165004 | Open | FMNH: ecatalogue GeoPhysDescription text field does not wrap | NEXT RELEASE | SG | |
-| IN00166196 | Open | FMNH: ecatalogue Events fields search error | | SG | |
-| FMNH-401 | Open | FMNH: QryProTab not resizing correctly | | JJ | |
-| FMNH-402 | Open | FMNH: AllCatGTab resizing issue (in test) | | KW | | 
-| FMNH-403 | Open | FMNH: Resizing issue in efmnhrepatriation module | | JJ | |
+| Ticket  | Table | Axiell status | Description | Status | Tester | Date Last Mod |
+| --- | --- | --- | --- | --- | --- | --- |
+| FMNH-402 | ecatalogue | OPEN | FMNH ecatalogue: AllCatGTab resizing issue (in test) | NOT RESOLVED | KW | |
+| FMNH-380 | emovements | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG | |
+| FMNH-265 | emultimedia | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG | |
+| FMNH-398 | ecatalogue | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding (v 2301101) issues are now in ticket | NEXT RELEASE JJ | 2023-jan-11 |
+| IN00085036 | eevents | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status & notes can still scramble -- e.g. test event irn 850 [1-orig](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_1_orig.png) / [2-edit](https://github.com/fieldmuseum/EMu-Documentation/blob/master/Screenshots/event850_drag_drop_2_edit.png?raw=true) / [3-post-save](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_3_save.png))  | NOT RESOLVED | KW | 2023-jan-12 |
+| IN00144331 | eevents | Open | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW | 2023-jan-11 |
+| IN00135386 | ecatalogue | Open | PriStatus and PriLoanStatus not generating data as excpected in ecatalogue | NOT RESOLVED | JJ |2023-jan-17 |
+| IN00143266 | egroups | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ | 2023-jan-19 |
+| IN00131643 | | Open | FMNH EMu XML exports & xml-schema issues | | KW | |
+| SR00135555 | emultimedia | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW | |
+| IN00146132 | efmnhrepatriation | Open | FMNH: efmnhrepatriation increase table size | NOT RESOLVED | SG | 2023-feb-01 |
+| FMNH-374 | emultimedia | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED | KW | 2023-jan-11 |
+| IN00157477 | eevents | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
+| IN00165004 | ecatalogue | Open | FMNH: ecatalogue GeoPhysDescription text field does not wrap | NEXT RELEASE | SG | |
+| IN00166196 | ecatalogue | Open | FMNH: ecatalogue Events fields search error | | SG | |
+| FMNH-401 | ecatalogue | Open | FMNH: QryProTab not resizing correctly | | JJ | |
+| FMNH-402 | ecatalogue | Open | FMNH: AllCatGTab resizing issue (in test) | | KW | | 
+| FMNH-403 | efmnhrepatriation | Open | FMNH: Resizing issue in efmnhrepatriation module | | JJ | |
