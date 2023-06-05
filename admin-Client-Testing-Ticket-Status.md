@@ -1,8 +1,8 @@
 # IN-COMPLETE - [as of Version 5.1 (2306021)]
 | Ticket  | Table | Description | Version | Status | Tester |
 | --- | --- | --- | --- | --- | --- |
-| IN00121052 | esites | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 |
-| IN00086355 | esites | FMNH - esites issue with >249 Lat/Long values (client still hangs instead of error msg for csv-import or front-end edits) | 5.1 (2301101) | NOT RESOLVED | SG | 2023-june-06 |
+| IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 |
+| IN00086355 | esites | >249 Lat/Long values hangs client | 5.1 (2301101) | still hangs instead of error msg for csv-import or front-end edits | SG | 2023-june-06 |
 
 ***
 
