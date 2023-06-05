@@ -11,7 +11,7 @@
 # RESOLVED - [as of Version 5.1 (2306021)]
 | Ticket  | Table | Description | Version | Status | Tester |
 | --- | --- | --- | --- | --- | --- |
-
+| FMNH-402 | ecatalogue | FMNH ecatalogue: AllCatGTab resizing issue (in test) | 5.1 (2301101) | RESOLVED | SG |
 
 
 ***
@@ -73,7 +73,6 @@
 ## NOT FIXED/STILL OPEN
 | Ticket  | Table | Axiell status | Description | Status | Tester | Date Last Mod |
 | --- | --- | --- | --- | --- | --- | --- |
-| FMNH-402 | ecatalogue | OPEN | FMNH ecatalogue: AllCatGTab resizing issue (in test) | NOT RESOLVED | KW | |
 | FMNH-380 | emovements | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG | |
 | FMNH-265 | emultimedia | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG | |
 | FMNH-398 | ecatalogue | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding (v 2301101) issues are now in ticket | NEXT RELEASE JJ | 2023-jan-11 |
