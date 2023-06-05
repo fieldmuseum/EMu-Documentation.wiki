@@ -1,7 +1,7 @@
 # IN-COMPLETE - [as of Version 5.1 (2306021)]
 | Ticket  | Table | Description | Version | Status | Tester |
 | --- | --- | --- | --- | --- | --- |
-
+| IN00121052 | esites | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-may-09 |
 
 ***
 
@@ -19,7 +19,6 @@
 | Ticket  | Table | Description | Version | Status | Tester |
 | --- | --- | --- | --- | --- | --- |
 | FMNH-180 | exhibitobject | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | 5.1 (2301101) | Reportable unsresolved| SG | 2023-may-12 |
-| IN00121052 | esites | FMNH: esites aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | River/River Basin unresolved | SG | 2023-may-09 |
 | FMNH-285 | efmnhrepatriation | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | 5.1 (2301101) | RESOLVED IN TEST | KW |
 | FMNH-187 | efmnhtransactions | FMNH efmnhtransactions: / Loan Return table rows | 5.1 (2301101) | RESOLVED IN TEST | jj |
 | FMNH-400 | esites| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | 5.1 (2301101) | RESOLVED IN TEST| SG/JJ | 2023-jan-29 |
