@@ -13,7 +13,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | FMNH-402 | ecatalogue | FMNH ecatalogue: AllCatGTab resizing issue (in test) | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 | IN00146132 | efmnhrepatriation | FMNH: efmnhrepatriation increase table size | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
-
+| IN00165004 | ecatalogue | FMNH: ecatalogue GeoPhysDescription text field does not wrap | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 
 ***
 
@@ -85,7 +85,6 @@
 | SR00135555 | emultimedia | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW | |
 | FMNH-374 | emultimedia | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED | KW | 2023-jan-11 |
 | IN00157477 | eevents | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
-| IN00165004 | ecatalogue | Open | FMNH: ecatalogue GeoPhysDescription text field does not wrap | NEXT RELEASE | SG | |
 | IN00166196 | ecatalogue | Open | FMNH: ecatalogue Events fields search error | | SG | |
 | FMNH-401 | ecatalogue | Open | FMNH: QryProTab not resizing correctly | | JJ | |
 | FMNH-402 | ecatalogue | Open | FMNH: AllCatGTab resizing issue (in test) | | KW | | 
