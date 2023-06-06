@@ -4,6 +4,8 @@
 | IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 |
 | IN00086355 | esites | >249 Lat/Long values hangs client | 5.1 (2301101) | still hangs instead of error msg for csv-import or front-end edits | SG | 2023-june-06 |
 | IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2301101) | Not displaying for Terrestrial or Blank | SG |
+| IN00166196 | ecatalogue | FMNH: ecatalogue Events fields search error | 5.1 (2301101) | TexAPI Error. The Texql statement requires too much memory. (Number -199) | SG | 2023-june-07 |
+
 
 ***
 
@@ -85,7 +87,6 @@
 | SR00135555 | emultimedia | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW | |
 | FMNH-374 | emultimedia | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED | KW | 2023-jan-11 |
 | IN00157477 | eevents | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
-| IN00166196 | ecatalogue | Open | FMNH: ecatalogue Events fields search error | | SG | |
 | FMNH-401 | ecatalogue | Open | FMNH: QryProTab not resizing correctly | | JJ | |
 | FMNH-402 | ecatalogue | Open | FMNH: AllCatGTab resizing issue (in test) | | KW | | 
 | FMNH-403 | efmnhrepatriation | Open | FMNH: Resizing issue in efmnhrepatriation module | | JJ | |
