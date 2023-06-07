@@ -19,6 +19,7 @@
 | FMNH-401 | ecatalogue | FMNH: QryProTab not resizing correctly | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 | FMNH-402 | ecatalogue | FMNH: AllCatGTab resizing issue (in test) | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 | FMNH-403 | efmnhrepatriation | FMNH: Resizing issue in efmnhrepatriation module | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
+| FMNH-180 | exhibitobject | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | 5.1 (2301101) | FIXED | KW | 2023-june-07 |
 
 ***
 
@@ -26,7 +27,6 @@
 # RESOLVED: COMPLETE / READY TO TEST - [as of Version 5.1 (2302101)]
 | Ticket  | Table | Description | Version | Status | Tester |
 | --- | --- | --- | --- | --- | --- |
-| FMNH-180 | exhibitobject | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | 5.1 (2301101) | Reportable unsresolved| SG | 2023-may-12 |
 | FMNH-285 | efmnhrepatriation | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | 5.1 (2301101) | RESOLVED IN TEST | KW |
 | FMNH-187 | efmnhtransactions | FMNH efmnhtransactions: / Loan Return table rows | 5.1 (2301101) | RESOLVED IN TEST | jj |
 | FMNH-400 | esites| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | 5.1 (2301101) | RESOLVED IN TEST| SG/JJ | 2023-jan-29 |
