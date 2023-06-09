@@ -22,6 +22,8 @@
 | FMNH-180 | exhibitobject | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | 5.1 (2301101) | FIXED | KW | 2023-june-07 |
 | IN00172209 | emultimedia | FMNH: emultimedia rename tab -> Audiovisual Core | 5.1 (2301101) | FIXED | KW | 2023-june-09 |
 | FMNH-374 | emultimedia | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | 5.1 (2301101) | FIXED | KW | 2023-june-09 |
+| IN00155233 | eparties | FMNH eparties: merging attaches synonyms that prevent deletion | 5.1 (2012281) | FIXED | KW | 2023-june-09 |
+| IN00157333 | eparties | FMNH - mislabelled Cited/Taxonomic group-box in eparties | 5.1 (2302101) | FIXED | KW/JJ | 2023-june-09 |
 
 ***
 
@@ -74,7 +76,6 @@
 | FMNH-308 | abandoned - emultimedia | 2019 EMu dev. - SupTXTXML_tab functionality | | ABANDONED | KW |
 | FMNH-156 | Open - ecatalogue | FMNH: ecatalogue Anthropology Accession year not remaining | RESOLVED PENDING DATA REFRESH | SG | |
 | [zendesk46394](https://fieldmuseum.zendesk.com/agent/tickets/46394) | Resolved | Cataloging Module Measurements Tab | | ED | |
-| IN00157333 | In Test | FMNH - mislabelled Cited/Taxonomic group-box in eparties |version 2302101 | RESOLVED | KW/JJ | |
 
 ***
 
@@ -84,10 +85,10 @@
 | FMNH-380 | emovements/eevents | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG | |
 | FMNH-265 | emultimedia | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG | |
 | FMNH-398 | ecatalogue | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding (v 2301101) issues are now in ticket | NEXT RELEASE JJ | 2023-jan-11 |
-| IN00085036 | eevents | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status & notes can still scramble -- e.g. test event irn 850 [1-orig](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_1_orig.png) / [2-edit](https://github.com/fieldmuseum/EMu-Documentation/blob/master/Screenshots/event850_drag_drop_2_edit.png?raw=true) / [3-post-save](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_3_save.png))  | NOT RESOLVED | KW | 2023-jan-12 |
-| IN00144331 | eevents | Open | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW | 2023-jan-11 |
 | IN00135386 | ecatalogue | Open | PriStatus and PriLoanStatus not generating data as excpected in ecatalogue | NOT RESOLVED | JJ |2023-jan-17 |
 | IN00143266 | egroups | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ | 2023-jan-19 |
 | IN00131643 | | Open | FMNH EMu XML exports & xml-schema issues | | KW | |
 | SR00135555 | emultimedia | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW | |
 | IN00157477 | eevents | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
+| IN00085036 | eevents | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status & notes can still scramble -- e.g. test event irn 850 [1-orig](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_1_orig.png) / [2-edit](https://github.com/fieldmuseum/EMu-Documentation/blob/master/Screenshots/event850_drag_drop_2_edit.png?raw=true) / [3-post-save](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_3_save.png))  | NOT RESOLVED | KW | 2023-jan-12 |
+| IN00144331 | eevents | Open | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW | 2023-jun-09 |
