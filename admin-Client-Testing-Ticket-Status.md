@@ -20,6 +20,7 @@
 | FMNH-402 | ecatalogue | FMNH: AllCatGTab resizing issue (in test) | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 | FMNH-403 | efmnhrepatriation | FMNH: Resizing issue in efmnhrepatriation module | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 | FMNH-180 | exhibitobject | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | 5.1 (2301101) | FIXED | KW | 2023-june-07 |
+| IN00172209 | emultimedia | FMNH: emultimedia rename tab -> Audiovisual Core | 5.1 (2301101) | FIXED | KW | 2023-june-09 |
 
 ***
 
