@@ -5,7 +5,9 @@
 | IN00086355 | esites | >249 Lat/Long values hangs client | 5.1 (2301101) | still hangs instead of error msg for csv-import or front-end edits | SG | 2023-june-06 |
 | IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2301101) | Not displaying for Terrestrial or Blank | SG |
 | IN00166196 | ecatalogue | FMNH: ecatalogue Events fields search error | 5.1 (2301101) | TexAPI Error. The Texql statement requires too much memory. (Number -199) | SG | 2023-june-07 |
-
+| FMNH-404 | ecatalogue | FMNH: ecatalogue Preps/Parts/Phenology still creating extra rows | 5.1 (2306021) | removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 |
+| FMNH-405 | ecatalogue | FMNH: ecatalogue - searching for non-numeric values in MeaMeasurementNumberValue_tab | 5.1 (22306021) |  removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 |
+| FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (22306021) |  removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 |
 
 ***
 
