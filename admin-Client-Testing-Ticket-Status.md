@@ -26,7 +26,7 @@
 | FMNH-374 | emultimedia | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | 5.1 (2301101) | FIXED | KW | 2023-june-09 |
 | IN00155233 | eparties | FMNH eparties: merging attaches synonyms that prevent deletion | 5.1 (2012281) | FIXED | KW | 2023-june-09 |
 | IN00157333 | eparties | FMNH - mislabelled Cited/Taxonomic group-box in eparties | 5.1 (2302101) | FIXED | KW/JJ | 2023-june-09 |
-
+| FMNH-398 | ecatalogue | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding (v 2301101) issues are now in ticket | 5.1 (2302101) | New Tickets created |  JJ | 2023-jun-9 |
 ***
 
 
@@ -86,7 +86,6 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | FMNH-380 | emovements/eevents | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG | |
 | FMNH-265 | emultimedia | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG | |
-| FMNH-398 | ecatalogue | IN PROGRESS | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding (v 2301101) issues are now in ticket | NEXT RELEASE JJ | 2023-jan-11 |
 | IN00135386 | ecatalogue | Open | PriStatus and PriLoanStatus not generating data as excpected in ecatalogue | NOT RESOLVED | JJ |2023-jan-17 |
 | IN00143266 | egroups | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ | 2023-jan-19 |
 | IN00131643 | | Open | FMNH EMu XML exports & xml-schema issues | | KW | |
