@@ -1,4 +1,4 @@
-# IN-COMPLETE - [Version 5.1 (2306021)]
+# INCOMPLETE in TEST - [Version 5.1 (2306021)]
 | Ticket  | Table | Description | Version | Status | Tester | Date |
 | --- | --- | --- | --- | --- | --- | --- |
 | IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 |
@@ -10,7 +10,7 @@
 ***
 
 
-# FIXED In TEST- [ Version 5.1 (2306021)]
+# FIXED in TEST- [Version 5.1 (2306021)]
 | Ticket  | Table | Description | Version | Status | Tester | Date |
 | --- | --- | --- | --- | --- | --- | --- |
 | FMNH-402 | ecatalogue | FMNH ecatalogue: AllCatGTab resizing issue (in test) | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
