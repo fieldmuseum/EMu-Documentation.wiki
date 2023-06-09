@@ -21,6 +21,7 @@
 | FMNH-403 | efmnhrepatriation | FMNH: Resizing issue in efmnhrepatriation module | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 | FMNH-180 | exhibitobject | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | 5.1 (2301101) | FIXED | KW | 2023-june-07 |
 | IN00172209 | emultimedia | FMNH: emultimedia rename tab -> Audiovisual Core | 5.1 (2301101) | FIXED | KW | 2023-june-09 |
+| FMNH-374 | emultimedia | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | 5.1 (2301101) | FIXED | KW | 2023-june-09 |
 
 ***
 
@@ -89,5 +90,4 @@
 | IN00143266 | egroups | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ | 2023-jan-19 |
 | IN00131643 | | Open | FMNH EMu XML exports & xml-schema issues | | KW | |
 | SR00135555 | emultimedia | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW | |
-| FMNH-374 | emultimedia | Closed / to be reopened by Axiell | FMNH: S_C_3_1 - emultimedia: Ref# 311, 314, 315, 316 - AudVernacularName | NOT RESOLVED | KW | 2023-jan-11 |
 | IN00157477 | eevents | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
