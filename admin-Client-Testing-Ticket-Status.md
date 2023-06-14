@@ -1,13 +1,12 @@
 # INCOMPLETE in TEST - [Version 5.1 (2306021)]
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 | |
-| IN00086355 | esites | >249 Lat/Long values hangs client | 5.1 (2301101) | still hangs instead of error msg for csv-import or front-end edits | SG | 2023-june-06 | |
-| IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2301101) | Not displaying for Terrestrial or Blank | SG | |
-| IN00166196 | ecatalogue | FMNH: ecatalogue Events fields search error | 5.1 (2301101) | TexAPI Error. The Texql statement requires too much memory. (Number -199) | SG | 2023-june-07 | |
-| FMNH-404 | ecatalogue | FMNH: ecatalogue Preps/Parts/Phenology still creating extra rows | 5.1 (2306021) | removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 | |
-| FMNH-405 | ecatalogue | FMNH: ecatalogue - searching for non-numeric values in MeaMeasurementNumberValue_tab | 5.1 (22306021) |  removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 | |
-| FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (22306021) |  removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 | |
+| IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 | Axiell Call [15 Jun 2023] |
+| IN00086355 | esites | >249 Lat/Long values hangs client | 5.1 (2301101) | still hangs instead of error msg for csv-import or front-end edits | SG | 2023-june-06 | On Hold |
+| IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2301101) | Not displaying for Terrestrial or Blank | SG | Axiell Call [15 Jun 2023] |
+| IN00166196 | ecatalogue | FMNH: ecatalogue Events fields search error | 5.1 (2301101) | TexAPI Error. The Texql statement requires too much memory. (Number -199) | SG | 2023-june-07 | On Hold |
+| FMNH-404 | ecatalogue | FMNH: ecatalogue Preps/Parts/Phenology still creating extra rows | 5.1 (2306021) | removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 | Axiell Call [15 Jun 2023] |
+| FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (22306021) |  removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 | Axiell Call [15 Jun 2023] |
 
 ***
 
@@ -26,6 +25,7 @@
 | IN00155233 | eparties | FMNH eparties: merging attaches synonyms that prevent deletion | 5.1 (2012281) | FIXED | KW | 2023-june-09 |
 | IN00157333 | eparties | FMNH - mislabelled Cited/Taxonomic group-box in eparties | 5.1 (2302101) | FIXED | KW/JJ | 2023-june-09 |
 | FMNH-398 | ecatalogue | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding (v 2301101) issues are now in ticket | 5.1 (2302101) | New Tickets created |  JJ | 2023-jun-9 |
+| FMNH-405 | ecatalogue | FMNH: ecatalogue - searching for non-numeric values in MeaMeasurementNumberValue_tab | 5.1 (22306021) |  This is normal EMu behavior | JJ | 2023-june-9 |
 ***
 
 
