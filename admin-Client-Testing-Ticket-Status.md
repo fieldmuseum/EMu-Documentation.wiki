@@ -1,13 +1,13 @@
 # INCOMPLETE in TEST - [Version 5.1 (2306021)]
-| Ticket  | Table | Description | Version | Status | Tester | Date |
+| Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- |
-| IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 |
-| IN00086355 | esites | >249 Lat/Long values hangs client | 5.1 (2301101) | still hangs instead of error msg for csv-import or front-end edits | SG | 2023-june-06 |
-| IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2301101) | Not displaying for Terrestrial or Blank | SG |
-| IN00166196 | ecatalogue | FMNH: ecatalogue Events fields search error | 5.1 (2301101) | TexAPI Error. The Texql statement requires too much memory. (Number -199) | SG | 2023-june-07 |
-| FMNH-404 | ecatalogue | FMNH: ecatalogue Preps/Parts/Phenology still creating extra rows | 5.1 (2306021) | removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 |
-| FMNH-405 | ecatalogue | FMNH: ecatalogue - searching for non-numeric values in MeaMeasurementNumberValue_tab | 5.1 (22306021) |  removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 |
-| FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (22306021) |  removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 |
+| IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 | |
+| IN00086355 | esites | >249 Lat/Long values hangs client | 5.1 (2301101) | still hangs instead of error msg for csv-import or front-end edits | SG | 2023-june-06 | |
+| IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2301101) | Not displaying for Terrestrial or Blank | SG | |
+| IN00166196 | ecatalogue | FMNH: ecatalogue Events fields search error | 5.1 (2301101) | TexAPI Error. The Texql statement requires too much memory. (Number -199) | SG | 2023-june-07 | |
+| FMNH-404 | ecatalogue | FMNH: ecatalogue Preps/Parts/Phenology still creating extra rows | 5.1 (2306021) | removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 | |
+| FMNH-405 | ecatalogue | FMNH: ecatalogue - searching for non-numeric values in MeaMeasurementNumberValue_tab | 5.1 (22306021) |  removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 | |
+| FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (22306021) |  removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 | |
 
 ***
 
@@ -81,14 +81,14 @@
 ***
 
 ## NOT FIXED/STILL OPEN
-| Ticket  | Table | Axiell status | Description | Status | Tester | Date Last Mod |
+| Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| FMNH-380 | emovements/eevents | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG | |
-| FMNH-265 | emultimedia | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG | |
-| IN00135386 | ecatalogue | Open | PriStatus and PriLoanStatus not generating data as excpected in ecatalogue | NOT RESOLVED | JJ |2023-jan-17 |
-| IN00143266 | egroups | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ | 2023-jan-19 |
-| IN00131643 | | Open | FMNH EMu XML exports & xml-schema issues | | KW | |
-| SR00135555 | emultimedia | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW | |
-| IN00157477 | eevents | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | |
-| IN00085036 | eevents | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status & notes can still scramble -- e.g. test event irn 850 [1-orig](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_1_orig.png) / [2-edit](https://github.com/fieldmuseum/EMu-Documentation/blob/master/Screenshots/event850_drag_drop_2_edit.png?raw=true) / [3-post-save](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_3_save.png))  | NOT RESOLVED | KW | 2023-jan-12 |
-| IN00144331 | eevents | Open | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW | 2023-jun-09 |
+| FMNH-380 | emovements/eevents | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG | | On-HOLD |
+| FMNH-265 | emultimedia | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG | | On-HOLD |
+| IN00135386 | ecatalogue | Open | PriStatus and PriLoanStatus not generating data as excpected in ecatalogue | NOT RESOLVED | JJ |2023-jan-17 | Check-JJ |
+| IN00143266 | egroups | Open | Task notifications are not sent from Groups module | NOT RESOLVED | JJ | 2023-jan-19 | On-HOLD |
+| IN00131643 | | Open | FMNH EMu XML exports & xml-schema issues | | KW | | On-HOLD |
+| SR00135555 | emultimedia | Open | FMNH - How to search for values with spaces in the MulIdentifier field? | | KW | | On-HOLD |
+| IN00157477 | eevents | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | | On-HOLD |
+| IN00085036 | eevents | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status & notes can still scramble -- e.g. test event irn 850 [1-orig](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_1_orig.png) / [2-edit](https://github.com/fieldmuseum/EMu-Documentation/blob/master/Screenshots/event850_drag_drop_2_edit.png?raw=true) / [3-post-save](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_3_save.png))  | NOT RESOLVED | KW | 2023-jan-12 | On-HOLD |
+| IN00144331 | eevents | Open | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW | 2023-jun-09 | On-HOLD |
