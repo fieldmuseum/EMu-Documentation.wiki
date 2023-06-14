@@ -15,7 +15,6 @@
 # FIXED in TEST- [Version 5.1 (2306021)]
 | Ticket  | Table | Description | Version | Status | Tester | Date |
 | --- | --- | --- | --- | --- | --- | --- |
-| FMNH-402 | ecatalogue | FMNH ecatalogue: AllCatGTab resizing issue (in test) | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 | IN00146132 | efmnhrepatriation | FMNH: efmnhrepatriation increase table size | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 | IN00165004 | ecatalogue | FMNH: ecatalogue GeoPhysDescription text field does not wrap | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 | FMNH-401 | ecatalogue | FMNH: QryProTab not resizing correctly | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
