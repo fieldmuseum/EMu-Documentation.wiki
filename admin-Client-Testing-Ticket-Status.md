@@ -1,6 +1,6 @@
 # INCOMPLETE in TEST - [Version 5.1 (2306021)]
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 | |
 | IN00086355 | esites | >249 Lat/Long values hangs client | 5.1 (2301101) | still hangs instead of error msg for csv-import or front-end edits | SG | 2023-june-06 | |
 | IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2301101) | Not displaying for Terrestrial or Blank | SG | |
@@ -82,7 +82,7 @@
 
 ## NOT FIXED/STILL OPEN
 | Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | FMNH-380 | emovements/eevents | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG | | On-HOLD |
 | FMNH-265 | emultimedia | IN PROGRESS | FMNH: S_C_1 - emultimedia: Ref# 74 - Restrictions on Image formats | NOT RESOLVED | SG | | On-HOLD |
 | IN00135386 | ecatalogue | Open | PriStatus and PriLoanStatus not generating data as excpected in ecatalogue | NOT RESOLVED | JJ |2023-jan-17 | Check-JJ |
