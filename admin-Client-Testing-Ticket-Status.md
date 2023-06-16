@@ -27,7 +27,7 @@
 ***
 
 
-# RESOLVED: COMPLETE / READY TO TEST - [as of Version 5.1 (2302101)]
+# COMPLETE / IN TEST - [Version 5.1 (2302101)]
 | Ticket  | Table | Description | Version | Status | Tester |
 | --- | --- | --- | --- | --- | --- |
 | FMNH-285 | efmnhrepatriation | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | 5.1 (2301101) | RESOLVED IN TEST | KW |
