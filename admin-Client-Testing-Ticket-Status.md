@@ -78,7 +78,7 @@
 
 ***
 
-## NOT FIXED/STILL OPEN
+## STILL OPEN
 | Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | IN00086355 | esites | >249 Lat/Long values hangs client | 5.1 (2301101) | still hangs instead of error msg for csv-import or front-end edits | SG | 2023-june-06 | On Hold |
