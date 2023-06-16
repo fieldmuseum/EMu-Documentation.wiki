@@ -1,10 +1,10 @@
 # INCOMPLETE in TEST - [Version 5.1 (2306021)]
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 | Axiell Call [15 Jun 2023] |
-| IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2301101) | Not displaying for Terrestrial or Blank | SG | 2023-june-07 | Axiell Call [15 Jun 2023] |
-| FMNH-404 | ecatalogue | FMNH: ecatalogue Preps/Parts/Phenology still creating extra rows | 5.1 (2306021) | removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 | Axiell Call [15 Jun 2023] |
-| FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (22306021) |  removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 | Axiell Call [15 Jun 2023] |
+| IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-06 | In-Progress [15 Jun 2023] |
+| IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2301101) | Not displaying for Terrestrial or Blank | SG | 2023-june-07 | In-Progress [15 Jun 2023] |
+| FMNH-404 | ecatalogue | FMNH: ecatalogue Preps/Parts/Phenology still creating extra rows | 5.1 (2306021) | removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 | In-Progress [15 Jun 2023] |
+| FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (22306021) |  removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-9 | In-Progress [15 Jun 2023] |
 
 ***
 
