@@ -7,11 +7,11 @@
 
 
 # FIXED in TEST- [Version 5.1 (2306301)]
-| Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2301101) | complete EXCEPT for WBRank=River | SG | 2023-june-15 | In-Progress |
-| IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2301101) | Not displaying for Terrestrial or Blank | SG | 2023-june-15 | In-Progress |
-| FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (22306021) |  removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-15 | In-Progress |
+| Ticket  | Table | Description | Version | Tester | Date | Status | 
+| --- | --- | --- | --- | --- | --- | --- |
+| IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2306301) | KW | 2023-july-3 | In-Progress |
+| IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2306301) | KW | 2023-july-3 | In-Progress |
+| FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (2306301) | KW | 2023-july-3 | In-Progress |
 
 ***
 
