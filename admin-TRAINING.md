@@ -25,8 +25,6 @@
 
 
 ***
-***
-
 
 # Other Useful Things..
 ## github
@@ -39,4 +37,7 @@
 * [EMu Basic Report Writing Slide Show](https://palmer.fieldmuseum.org/assets/2289700)
 
 ***
+
+## Archived and Deprecated Training Resources
+[googledoc](https://docs.google.com/document/d/10drMwUnEQBQa6SYoKLH7mg482EEQuNLDwsCorEuz57w)
 
