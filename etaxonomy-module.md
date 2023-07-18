@@ -113,7 +113,7 @@ ClaScientificName
 ## Reason(s) for Change Request [[version 6.3]](https://drive.google.com/file/d/13BJ1rH1UyH1xHPkG9ued1xVCIL2hUxr1/view?usp=sharing)]
 ### Status
 * Version 9
-* Funded - [IT (IMLS)]
+* Funded - [IT (IMLS Empowered)]
 * FMNH Specific customisation
 
 ## Details
@@ -121,15 +121,3 @@ ClaScientificName
 * Rare and Endangered, CITES tracking for loans across departments
 * DwC traits
 
-***
-
-# STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request [[version 6.1]](https://docs.google.com/document/d/1bWJiGnAaMm7tBwjtn_x4L6RTvkfIWlo8JWvjdJIbup8)]
-### Status
-* Version 5.1
-* Funded - [IMLS Empowered Grant]
-* FMNH Specific customisation
-
-## Details
-* Updates for identification keys
-* Rare and Endangered, CITES tracking for loans across departments
