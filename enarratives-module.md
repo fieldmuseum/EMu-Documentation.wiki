@@ -74,7 +74,7 @@ Other(s):
 Streamline and standardise the module between institutions. Specific developments for FMNH IMLS Empowered grant.
 
 ### Status
-* Version 9 - [31 July 2023: In test](https://docs.google.com/document/d/1zwxLokzBhKhrVRYXZaMrU3GlZqf-gCRjlmwt_pOzNdY)
+* Version 9 - 31 July 2023: In test. [Testing Notes](https://docs.google.com/document/d/1zwxLokzBhKhrVRYXZaMrU3GlZqf-gCRjlmwt_pOzNdY)
 * Funded - Yes (IMLS Empowered 2022-23)
 * Combined development with NMAI
 
