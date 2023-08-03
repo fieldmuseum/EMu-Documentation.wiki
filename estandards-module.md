@@ -1,5 +1,5 @@
 # STANDARDS EXPORT FILES
-[exported from v9 3 August 2023](https://github.com/fieldmuseum/EMu-Documentation/blob/master/estandards_FMNH03August2023.csv)
+* 03 August 2023 - [exported from v9](https://github.com/fieldmuseum/EMu-Documentation/blob/master/estandards_FMNH03August2023.csv)
 
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request: estandards module - 2022
