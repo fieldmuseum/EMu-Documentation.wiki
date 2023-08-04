@@ -106,10 +106,6 @@
 | [FMNH-423](https://jira.axiell.com/browse/FMNH-423) | enarratives | DEPLOYED IN TEST |  test report all fields report throws the error | 9 (230831) | KW | 31 July 2023 | OPEN | 
 | [FMNH-419](https://jira.axiell.com/browse/FMNH-419) | enarratives | DEPLOYED IN TEST |  List View includes fields we don't have | 9 (230831) | KW | 31 July 2023 | OPEN | 
 | [FMNH-408](https://jira.axiell.com/browse/FMNH-408) | enarratives | DEPLOYED IN TEST |  Collection event category level 1-2 lookup list | 9 (230831) | SG | 05 July 2023 |OPEN | 
-
-
-
-
 | IN00086355 | esites | | >249 Lat/Long values hangs client | 5.1 (2301101) | still hangs instead of error msg for csv-import or front-end edits | SG | 2023-june-06 | On Hold |
 | IN00166196 | ecatalogue | | FMNH: ecatalogue Events fields search error | 5.1 (2301101) | TexAPI Error. The Texql statement requires too much memory. (Number -199) | SG | 2023-june-07 | On Hold |
 | FMNH-380 | emovements/eevents | OPEN | FMNH: emovements Refreshing data | NOT RESOLVED | SG | | On-HOLD |
