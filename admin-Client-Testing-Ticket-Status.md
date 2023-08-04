@@ -100,8 +100,7 @@
 | [FMNH-416](https://jira.axiell.com/browse/FMNH-416) | enarratives | DEPLOYED IN TEST | Missing fields from Related objects multivalued table | 9 (230831) | SG | 31 July 2023 | OPEN |
 | [FMNH-417](https://jira.axiell.com/browse/FMNH-417) | enarratives | DEPLOYED IN TEST | Change from text field to URL | 9 (230831) | SG | 31 July 2023 | OPEN |
 | [FMNH-414](https://jira.axiell.com/browse/FMNH-414) | enarratives | DEPLOYED IN TEST | DesRecordsGroupName_tab should display the module name not the name of the group | 9 (230831) | SG | 31 July 2023 | OPEN | 
-| [FMNH-415](https://jira.axiell.com/browse/FMNH-415) | enarratives | DEPLOYED IN TEST |  AllDesTab - Audience lookup list
- | 9 (230831) | SG | 31 July 2023 | OPEN | 
+| [FMNH-415](https://jira.axiell.com/browse/FMNH-415) | enarratives | DEPLOYED IN TEST |  AllDesTab - Audience lookup list | 9 (230831) | SG | 31 July 2023 | OPEN | 
 | [FMNH-420](https://jira.axiell.com/browse/FMNH-420) | enarratives | DEPLOYED IN TEST |  irn field does not display the actual irn | 9 (230831) | SG | 31 July 2023 | OPEN | 
 | [FMNH-423](https://jira.axiell.com/browse/FMNH-423) | enarratives | DEPLOYED IN TEST |  test report all fields report throws the error | 9 (230831) | KW | 31 July 2023 | OPEN | 
 | [FMNH-419](https://jira.axiell.com/browse/FMNH-419) | enarratives | DEPLOYED IN TEST |  List View includes fields we don't have | 9 (230831) | KW | 31 July 2023 | OPEN | 
