@@ -27,6 +27,26 @@
 # FIXED in TEST- [Version 5.1 (2306021)]
 | Ticket  | Table | Description | Version | Status | Tester | Date |
 | --- | --- | --- | --- | --- | --- | --- |
+
+
+| [FMNH-413](https://jira.axiell.com/browse/FMNH-413) | enarratives | Decimal places in the StaValue_tab field are not consistently applied. | 9 (230831) | OPEN | SG | 31 July 2023 |
+| [FMNH-416](https://jira.axiell.com/browse/FMNH-416) | enarratives | Missing fields from Related objects multivalued table | 9 (230831) | OPEN | SG | 31 July 2023 |
+| [FMNH-417](https://jira.axiell.com/browse/FMNH-417) | enarratives | Change from text field to URL | 9 (230831) | OPEN | SG | 31 July 2023 |
+| [FMNH-414](https://jira.axiell.com/browse/FMNH-414) | enarratives | DesRecordsGroupName_tab should display the module name not the name of the group | 9 (230831) | OPEN | SG | 31 July 2023 |
+| [FMNH-415](https://jira.axiell.com/browse/FMNH-415) | enarratives | AllDesTab - Audience lookup list
+ | 9 (230831) | OPEN | SG | 31 July 2023 |
+| [FMNH-420](https://jira.axiell.com/browse/FMNH-420) | enarratives | irn field does not display the actual irn | 9 (230831) | OPEN | SG | 31 July 2023 |
+| [FMNH-423](https://jira.axiell.com/browse/FMNH-423) | enarratives | test report all fields report throws the error | 9 (230831) | OPEN | KW | 31 July 2023 |
+| [FMNH-419](https://jira.axiell.com/browse/FMNH-419) | enarratives | List View includes fields we don't have | 9 (230831) | OPEN | KW | 31 July 2023 |
+| [FMNH-408](https://jira.axiell.com/browse/FMNH-408) | enarratives | Collection event category level 1-2 lookup list | 9 (230831) | OPEN | SG | 05 July 2023 |
+
+
+
+
+
+
+
+
 | IN00146132 | efmnhrepatriation | FMNH: efmnhrepatriation increase table size | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 | IN00165004 | ecatalogue | FMNH: ecatalogue GeoPhysDescription text field does not wrap | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
 | FMNH-401 | ecatalogue | FMNH: QryProTab not resizing correctly | 5.1 (2301101) | FIXED | SG | 2023-june-06 |
