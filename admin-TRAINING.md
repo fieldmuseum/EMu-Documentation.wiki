@@ -1,3 +1,10 @@
+# By Department
+
+## Botany
+* [EMu Quick Start](https://docs.google.com/document/d/1y51AY1b8C7pMD29RTCXL7lhxAcSuEaWptct20jTpxe8)
+* [Tips & Tricks - In Progress](https://docs.google.com/document/d/1bX1jPWzAtdF7lKGXFbetJXx9OZT1Usd2gpuzbZUEe4Q)
+* [Catalogue Module : Tab-by-Tab, Field-by-Field](https://docs.google.com/document/d/14TecN5aKkQ5hhwCMs-RlbQgGCD4pjnknkNZo1rfFXFs)
+
 # By module
 
 ## ecatalogue
