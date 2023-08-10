@@ -18,18 +18,19 @@
 * **Module basics and testing workshop** - [google slides](https://docs.google.com/presentation/d/1SCVwma_vWnFJHeAjspoN8uS9-Zq8PBrz)
 
 ## erights
-* Multimedia + Licenses in EMu - The how to bit [google slides](https://docs.google.com/presentation/d/1lVCeOL8cDSk1oqU-5kOrAzCyz89e_H_HldpSC1f0KdE/)
-* Multimedia + Licenses in EMu - The legal bit [pdf](https://drive.google.com/file/d/1DNeCqPj93Qizcmijm2YGlPr3aEUceXhm/view)
-
+* **Multimedia + Licenses in EMu** 
+  - The how to bit [google slides](https://docs.google.com/presentation/d/1lVCeOL8cDSk1oqU-5kOrAzCyz89e_H_HldpSC1f0KdE/)
+  - The legal bit [pdf](https://drive.google.com/file/d/1DNeCqPj93Qizcmijm2YGlPr3aEUceXhm/view)
 
 ***
 ***
 
-
-# General EMu
-* [EMu Basics](https://docs.google.com/presentation/d/1pI_vN_4tqzuMe1BpUqf_18IgS-7s04Hf29EYCmX17-Y)
-* Searching Tips and Tricks
-
+# General EMu - [folder](https://drive.google.com/drive/folders/1GZRfmF9M24gzwojpAc93esjte0EHp8pc)
+* EMu Basics - [slides + audio](https://docs.google.com/presentation/d/1pI_vN_4tqzuMe1BpUqf_18IgS-7s04Hf29EYCmX17-Y)
+* Searching - [slides](https://docs.google.com/presentation/d/1LpiBA2lWI2ergKrqj7kTJykXBHv2zYStKaZjUCTDCBY)
+* Importing - [slides](https://docs.google.com/presentation/d/1rzHJJa0iwyfqKzojNiRrrrFUsNUeW3xa1klCLPqlw58)
+  - Importing Multimedia - [slides](https://docs.google.com/presentation/d/1ZK9Y6UhEac4jsyBgN98PXOIkbtzfWtmYDHJg604nEAE)
+* Reporting - [slides](https://docs.google.com/presentation/d/1PCS_m5WvZPDI_HPoue7bXiGhI_gfyC7ktGPA367Jekw)
 
 ***
 
