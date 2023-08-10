@@ -1,3 +1,14 @@
+***
+
+# General EMu 
+### [Folder](https://drive.google.com/drive/folders/1GZRfmF9M24gzwojpAc93esjte0EHp8pc)
+* EMu Basics - [slides + audio](https://docs.google.com/presentation/d/1pI_vN_4tqzuMe1BpUqf_18IgS-7s04Hf29EYCmX17-Y)
+* Searching - [slides](https://docs.google.com/presentation/d/1LpiBA2lWI2ergKrqj7kTJykXBHv2zYStKaZjUCTDCBY)
+* Importing - [slides](https://docs.google.com/presentation/d/1rzHJJa0iwyfqKzojNiRrrrFUsNUeW3xa1klCLPqlw58)
+  - Importing Multimedia - [slides](https://docs.google.com/presentation/d/1ZK9Y6UhEac4jsyBgN98PXOIkbtzfWtmYDHJg604nEAE)
+* Reporting - [slides](https://docs.google.com/presentation/d/1PCS_m5WvZPDI_HPoue7bXiGhI_gfyC7ktGPA367Jekw)
+
+***
 # By Department
 
 ## Botany
@@ -5,6 +16,7 @@
 * [Tips & Tricks - In Progress](https://docs.google.com/document/d/1bX1jPWzAtdF7lKGXFbetJXx9OZT1Usd2gpuzbZUEe4Q)
 * [Catalogue Module : Tab-by-Tab, Field-by-Field](https://docs.google.com/document/d/14TecN5aKkQ5hhwCMs-RlbQgGCD4pjnknkNZo1rfFXFs)
 
+***
 # By module
 
 ## ecatalogue
@@ -23,16 +35,6 @@
   - The legal bit [pdf](https://drive.google.com/file/d/1DNeCqPj93Qizcmijm2YGlPr3aEUceXhm/view)
 
 ***
-***
-
-# General EMu - [folder](https://drive.google.com/drive/folders/1GZRfmF9M24gzwojpAc93esjte0EHp8pc)
-* EMu Basics - [slides + audio](https://docs.google.com/presentation/d/1pI_vN_4tqzuMe1BpUqf_18IgS-7s04Hf29EYCmX17-Y)
-* Searching - [slides](https://docs.google.com/presentation/d/1LpiBA2lWI2ergKrqj7kTJykXBHv2zYStKaZjUCTDCBY)
-* Importing - [slides](https://docs.google.com/presentation/d/1rzHJJa0iwyfqKzojNiRrrrFUsNUeW3xa1klCLPqlw58)
-  - Importing Multimedia - [slides](https://docs.google.com/presentation/d/1ZK9Y6UhEac4jsyBgN98PXOIkbtzfWtmYDHJg604nEAE)
-* Reporting - [slides](https://docs.google.com/presentation/d/1PCS_m5WvZPDI_HPoue7bXiGhI_gfyC7ktGPA367Jekw)
-
-***
 
 # Other Useful Things..
 ## github
@@ -41,8 +43,8 @@
 ***
 
 ## Reporting 
-* [Emu Basic Report Writing Video](https://palmer.fieldmuseum.org/assets/2289701) 
-* [EMu Basic Report Writing Slide Show](https://palmer.fieldmuseum.org/assets/2289700)
+* [Emu Basic Report Writing Video](https://dams.fieldmuseum.tech/app/#asset/200648/overview) 
+* [EMu Basic Report Writing Slide Show](https://dams.fieldmuseum.tech/app/#document/200760)
 
 ***
 
