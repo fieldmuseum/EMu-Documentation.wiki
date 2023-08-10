@@ -27,7 +27,7 @@
 
 
 # General EMu
-
+* [EMu Basics](https://docs.google.com/presentation/d/1pI_vN_4tqzuMe1BpUqf_18IgS-7s04Hf29EYCmX17-Y)
 * Searching Tips and Tricks
 
 
