@@ -3,7 +3,7 @@
 # General EMu 
 ### [Folder](https://drive.google.com/drive/folders/1GZRfmF9M24gzwojpAc93esjte0EHp8pc)
 * EMu Basics - [slides + audio](https://docs.google.com/presentation/d/1pI_vN_4tqzuMe1BpUqf_18IgS-7s04Hf29EYCmX17-Y)
-* Searching - [slides](https://drive.google.com/drive/folders/1owgGikZa-o5DssTspAoR0o0RPANxit1F)
+* Searching - [slides](https://drive.google.com/file/d/1EMeXWU-nyBGjUCcuAboQbLDwxh56HWHB/view)
 * Importing - [slides](https://docs.google.com/presentation/d/1rzHJJa0iwyfqKzojNiRrrrFUsNUeW3xa1klCLPqlw58)
   - Importing Multimedia - [slides](https://docs.google.com/presentation/d/1ZK9Y6UhEac4jsyBgN98PXOIkbtzfWtmYDHJg604nEAE)
 * Reporting - [slides](https://docs.google.com/presentation/d/1PCS_m5WvZPDI_HPoue7bXiGhI_gfyC7ktGPA367Jekw)
