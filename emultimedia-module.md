@@ -102,6 +102,18 @@ A warning indicator will display if a value in these fields indicates some type 
 ***
 
 # STRUCTURAL CHANGES: Rationale
+## Reason(s) for Change Request [[version 3](https://drive.google.com/file/d/1Bv5xg36WHBiJ1TnELzGnHtMkpCzj4l0T/view?usp=drive_link)]
+### Status
+* Version 9
+* Funded - In Test
+* FMNH Specific customisation
+## Details
+* Additional fields and mapping logic to assist with web presentation and connections to NetX.
+* AudCitation: https://github.com/fieldmuseum/EMu-Documentation/discussions/617
+
+*** 
+
+# STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request [[version 2 & 3](https://docs.google.com/document/d/1YA9iHumM-TB2hGohKT481Kr7KR8zuiQypgWNjZVNM1s)]
 ### Status
 * Version 5.1
