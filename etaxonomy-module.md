@@ -112,7 +112,7 @@ ClaScientificName
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request [[version 6.3]](https://drive.google.com/file/d/13BJ1rH1UyH1xHPkG9ued1xVCIL2hUxr1/view?usp=sharing)]
 ### Status
-* Version 9 - 4 August 2023: In test. [Testing Notes](https://docs.google.com/document/d/1lisMMb1KOKN1Y1M2c3c8Oa43lLD-a3WBRyzZry4jgCA)
+* Version 9 - 4 August 2023: In test. [[Testing Notes](https://docs.google.com/document/d/1lisMMb1KOKN1Y1M2c3c8Oa43lLD-a3WBRyzZry4jgCA)]
 * Funded - Yes [IT (IMLS Empowered)]
 * FMNH Specific customisation
 
