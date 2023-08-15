@@ -105,7 +105,7 @@ A warning indicator will display if a value in these fields indicates some type 
 ## Reason(s) for Change Request [[version 3](https://drive.google.com/file/d/1Bv5xg36WHBiJ1TnELzGnHtMkpCzj4l0T/view?usp=drive_link)]
 ### Status
 * Version 9
-* Funded Aug 2023 - In Test [Testing Notes](https://docs.google.com/document/d/1hyphYdT3XuYEjKZVWeZPVvPm5QisTEM9sPFi87b-K2A)
+* Funded Aug 2023 - In Test [[Testing Notes](https://docs.google.com/document/d/1hyphYdT3XuYEjKZVWeZPVvPm5QisTEM9sPFi87b-K2A)]
 * FMNH Specific customisation
 ## Details
 * Additional fields and mapping logic to assist with web presentation and connections to NetX.
