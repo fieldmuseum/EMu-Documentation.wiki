@@ -122,8 +122,8 @@
 # DEPLOYED TO CURRENT LIVE ENVIRONMENT
 | Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| FMNH-19 | ecatalogue | DEPLOYED | FMNHL: Duplicate multimedia attachments | Delivered to test environment on Nov 16, 2020. | SG | --- | deployed |
-
+| FMNH-19 | ecatalogue | DEPLOYED | FMNHL: Duplicate multimedia attachments | Delivered to test environment on Nov 16, 2020. | SG | 21-aug-2023 | deployed |
+| FMNH-206 | efmnhrepatriation | DEPLOYED | FMNH - problem in VisVisitSummary (efmnhrepatriation) add scroll | Delivered to test environment on Nov 16, 2020. | SG | 21-aug-2023 | deployed |
 
 
 
