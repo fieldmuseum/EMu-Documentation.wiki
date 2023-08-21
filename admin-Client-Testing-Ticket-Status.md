@@ -130,6 +130,6 @@
 | [FMNH-218](https://jira.axiell.com/browse/FMNH-218) | efmnhtransactions | DEPLOYED | FMNH - TraDirection mislabeled in Report & Sort menus | These are the correct fields and I can see them. | SG | 21-aug-2023  | DEPLOYED |
 | [FMNH-219](https://jira.axiell.com/browse/FMNH-219) | ecatalogue| DEPLOYED | FMNH - ecatalogue AllMea1Tab resizing issue | Thanks - This looks good now in v5.1(2012281) | KW | 06-feb-2021  | DEPLOYED |
 | [FMNH-223](https://jira.axiell.com/browse/FMNH-223) | ecatalogue| DEPLOYED | FMNH: BotanySQS tab erroneously appearing | Thanks - This looks good now in v5.1(2012281) | SG | 21-aug-2023  | DEPLOYED |
-
+| [FMNH-221](https://jira.axiell.com/browse/FMNH-221) | ecatalogue| DEPLOYED | pdates for FMNH-221: FMNH - Multimedia files in Exports | Yes – this is resolved now – Many thanks | KW | 21-aug-2023  | DEPLOYED |
 
 
