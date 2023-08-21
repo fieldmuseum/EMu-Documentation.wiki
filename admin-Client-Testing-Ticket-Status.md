@@ -127,5 +127,6 @@
 | [FMNH-205](https://jira.axiell.com/browse/FMNH-205) | efmnhrepatriation  | DEPLOYED | FMNH - ResVisitDescription0 wrap text | This looks good in live in v5.1.(2012281) | KW | 06-feb-2021 | DEPLOYED |
 | [FMNH-207](https://jira.axiell.com/browse/FMNH-207) | efmnhrepatriation  | DEPLOYED | FMNH - button display problem on AllObjTab (efmnhrepatriation) | Thanks – This looks good in 5.1(2012281) | KW | 06-feb-2021 | DEPLOYED |
 | [FMNH-203](https://jira.axiell.com/browse/FMNH-203) | esites| DEPLOYED | distinction between original & autocalculated field/values | These are the correct fields and I can see them. | JJ | 24-sep-2021 | DEPLOYED |
+| [FMNH-218](https://jira.axiell.com/browse/FMNH-218) | efmnhtransactions | DEPLOYED | MNH - TraDirection mislabeled in Report & Sort menus | These are the correct fields and I can see them. | SG | 21-aug-2023  | DEPLOYED |
 
 
