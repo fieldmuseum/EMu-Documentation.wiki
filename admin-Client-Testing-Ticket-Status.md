@@ -116,3 +116,15 @@
 | IN00157477 | eevents | Open | FMNH: Events Clone Tool errors | NOT RESOLVED  | SG | | On-HOLD |
 | IN00085036 | eevents | IN PROGRESS | FMNH - eevents sort/scrambling on AllAttTab (users can still sort/drag/drop rows in the table; status & notes can still scramble -- e.g. test event irn 850 [1-orig](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_1_orig.png) / [2-edit](https://github.com/fieldmuseum/EMu-Documentation/blob/master/Screenshots/event850_drag_drop_2_edit.png?raw=true) / [3-post-save](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/Screenshots/event850_drag_drop_3_save.png))  | NOT RESOLVED | KW | 2023-jan-12 | On-HOLD |
 | IN00144331 | eevents | Open | FMNH - eevents View/Detach Media grayed out | NOT RESOLVED | KW | 2023-jun-09 | On-HOLD |
+
+***
+
+# DEPLOYED TO CURRENT LIVE ENVIRONMENT
+| Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| FMNH-19 | ecatalogue | DEPLOYED | FMNHL: Duplicate multimedia attachments | Delivered to test environment on Nov 16, 2020. | SG | --- | deployed |
+
+
+
+
+
