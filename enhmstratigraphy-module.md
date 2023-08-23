@@ -104,6 +104,9 @@ LitSupergroupFrom_tab + ” Supergroup, “ + LitGroupFrom_tab + “ Group, “ 
 	e.g. (135) Fairholme Group, Southesk Formation, Peechee Member
 	e.g. (1773)  Galena Group, Wise Lake Formation, Stewartville Member, 6 inches below the top of Stewartville Member Bed
 
+  If LitFormationFrom_tab includes "Shale", "Dolomite", or "Limestone", "Formation" is not appended to the value.
+
+
 #### = Biostratigraphy 
 
 BioSuperzoneFrom_tab + “ Superzone, “ + BioZoneFrom_tab + “ Zone, “ + BioSubzoneFrom_tab + “ Subzone, “ + BioHorizonFrom_tab “ Horizon” + “ [“ + BioTaxonomicGroup_tab - comma-delimitted list + “]”
