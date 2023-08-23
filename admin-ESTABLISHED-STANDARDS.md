@@ -414,6 +414,17 @@ Some place names are in two languages that have equal status. For example [some 
 
 - In EMu these should be placed in the field as written following the rules of that place so for example `Ahukawakawa (Sphagnum Moss Swamp)`
 
+***
+# elocations
+
+[Google presentation](https://docs.google.com/document/d/1yDFoCKJX45YsLLDj-UmytPUZ0-AFiPcmS3oBKRcguvQ)
+**h#cTG#**
+
+- h# = WHat hall it is in
+- ctG# = What case it is in (assigned by developers) TG Indicates temporary gallery
+- C3 = Case numbers in permanent gallery
+
+
 
 
 
