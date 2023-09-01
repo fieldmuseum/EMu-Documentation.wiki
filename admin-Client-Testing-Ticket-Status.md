@@ -96,6 +96,7 @@
 # STILL OPEN
 | Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [IN00187953](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00187953/) | ecatalogue | New | Stratigraphy missing from Global Replace | ZD#65810 | SG | 1 Sep 2023 | Open |
 | [FMNH-413](https://jira.axiell.com/browse/FMNH-413) | enarratives | DEPLOYED IN TEST| Decimal places in the StaValue_tab field are not consistently applied. | 9 (230831)  | SG | 31 July 2023 | OPEN |
 | [FMNH-416](https://jira.axiell.com/browse/FMNH-416) | enarratives | DEPLOYED IN TEST | Missing fields from Related objects multivalued table | 9 (230831) | SG | 31 July 2023 | OPEN |
 | [FMNH-417](https://jira.axiell.com/browse/FMNH-417) | enarratives | DEPLOYED IN TEST | Change from text field to URL | 9 (230831) | SG | 31 July 2023 | OPEN |
