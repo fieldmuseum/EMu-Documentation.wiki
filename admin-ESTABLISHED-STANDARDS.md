@@ -19,18 +19,8 @@ We use the ISO 639 Language List for acceptable values.
 * https://github.com/fieldmuseum/EMu-Documentation/blob/master/lookuplists/shared/Language
 
 ## How to interpret qualifier field values in EMu
-
-There are a number of places in EMu (e.g. collection events and taxonomy that make use of qualifiers. It is good practice NOT to put these into the module that houses the canonical data, rather they belong in module that is describing the object. So for example if you need to say that you are not sure that a specimen was collected in a particular location, rather than create a site record with a question mark in it, you should attach to the real site record and put the qualifier into the collection event module. 
-
-It is also not recommended to use special characters like "?" as they make it hard to search. Instead, for consistency the FMNH EMu users have agreed to use these general terms in the following way.
-
-- **Uncertain**: It could be possible or probable but  not sure replaces the use of the question mark [?]. A question mark will show in the summary if this value is used. 
-- **Possible**: I know it is similar to value "x" but it might not be "x".  
-- **Probable**: I'm pretty sure it’s value is "x";  
-- **Confirmed**: For specific attributions, you know it's value is "x" by scientific analysis. For general attributions (e.g wood, ceramic, etc.), you know it’s value “x” by expert or someone knowledgeable. 
-- **NULL**: Most will not have a qualifier value for this field
-
-You can find fields that use this lookup list in the [Qualifiers](https://github.com/fieldmuseum/EMu-Documentation/blob/master/lookuplists/shared/Qualifiers) file .
+- See: https://github.com/fieldmuseum/EMu-Documentation/discussions/897
+- You can find fields that use this lookup list in the [Qualifiers](https://github.com/fieldmuseum/EMu-Documentation/blob/master/lookuplists/shared/Qualifiers) file .
 
 *** 
 # emultimedia
@@ -316,7 +306,7 @@ Be mindful of entering data from the most general to the most specific and use a
 
 #### Parentheses/braces/brackets
 Square brackets “[]” are reserved for indicating a lack of legibility in the verbatim locality string. They should not be used in the precise locality
-Text contained within “()” in a precise locality should be used to indicate an additional piece of information relevant to the locality. They should not be used for qualifiers which belong in the Collection Event or or alternatives see the Uncertainty Standard.
+Text contained within “()” in a precise locality should be used to indicate an additional piece of information relevant to the locality. They should not be used for qualifiers which belong in the Collection Event or or alternatives see the [Uncertainty Standard](https://github.com/fieldmuseum/EMu-Documentation/discussions/897).
 
 #### Repeated terms
 Do NOT repeat the field name in the value unless it is a part of the official place name e.g. county or co. 
@@ -378,7 +368,7 @@ http://www.unece.org/fileadmin/DAM/cefact/locode/usa.htm
  `and` or `or` as a separator however for continent and ocean values MUST be from one of the valid Continent Names list 
 ### Qualifiers
 When there is uncertainty about a location, for example when you e see or would want to use a question mark in the locality or name fields **STOP - don't**. This belongs in the Collection Event that is connected to the catalogue record.
-* [How to interpret qualifier field values in EMu](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#how-to-interpret-qualifier-field-values-in-emu)
+* [How to interpret qualifier field values in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/897)
 
 ## TRS data
 ### Township
