@@ -9,3 +9,22 @@ For more information on the rights and permissions pertaining to the data and in
 
 
 **Field Museum web properties that serve data from EMu can be found at:** [emudata.fieldmuseum.org](https://emudata.fieldmuseum.org)
+
+
+## IPT at the Field Museum
+- [Frequently Asked Questions about the IPT](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aipt+)
+
+## Other IT & Data-handling Resources
+
+- [Using Awk and R to parse large datasets](https://livefreeordichotomize.com/2019/06/04/using_awk_and_r_to_parse_25tb/)
+- [Fastest Way to Load Data Into PostgreSQL Using Python](https://hakibenita.com/fast-load-data-python-postgresql)
+- FMNH [EMu-Reports](https://github.com/fieldmuseum/EMu-Reports/) repo
+
+## Other People's Jolly Good Repo's
+
+- [South Australian Museum](https://github.com/samuseum)
+- [Museum of New Zealand Te Papa Tongarewa](https://github.com/te-papa)
+- [GBIF](https://github.com/gbif)
+- [TDWG](https://github.com/tdwg)
+- [IMAmuseum's EMu reports](https://github.com/IMAmuseum/EMu-reports)
+- [Vermont Center for EcoStudies](https://github.com/VtEcostudies)
