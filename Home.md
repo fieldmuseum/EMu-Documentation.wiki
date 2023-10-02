@@ -1,4 +1,4 @@
-The EMu-Documentation wiki is a place for us to share development and structural changes that we have made or are in progress. Also to keep track of standards that have be agreed by the EMu Working Groups.
+The EMu-Documentation wiki is a place for us to share development and structural changes that we have made or that are in progress. Also to keep track of standards that have been agreed by the various EMu Working Groups.
 
 ### Current LIVE version of EMu (5.1-2012281)
 
