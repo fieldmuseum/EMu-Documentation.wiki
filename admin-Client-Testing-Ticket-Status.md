@@ -41,8 +41,7 @@
 | FMNH-405 | ecatalogue | FMNH: ecatalogue - searching for non-numeric values in MeaMeasurementNumberValue_tab | 5.1 (22306021) |  This is normal EMu behavior | JJ | 2023-june-9 |
 ***
 
-
-# COMPLETE / IN TEST - [Version 5.1 (2302101)]
+# FIXED in TEST - [Version 5.1 (2302101)]
 | Ticket  | Table | Description | Version | Status | Tester |
 | --- | --- | --- | --- | --- | --- |
 | FMNH-285 | efmnhrepatriation | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | 5.1 (2301101) | RESOLVED IN TEST | KW |
@@ -96,6 +95,8 @@
 # STILL OPEN
 | Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| FMNH-426 (https://jira.axiell.com/browse/FMNH-426) | emultimedia  | IN-PROGRESS | FMNH: emultimedia AllAudTab - AudRelatedProjectCodes is not autofilling | This is fixed in v9(2309051) | SG | 30 Oct 2023 | --- |
+| FMNH-428 (https://jira.axiell.com/browse/FMNH-428) | emultimedia | IN-PROGRESS | FMNH: emultimedia AllAudTab - Collection Catalog and Department values not refreshing properly | release created after EMu Version 9.0 (2310251) | SG | 30 Oct 2023 | OPEN |
 | [IN00187953](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00187953/) | ecatalogue | New | Stratigraphy missing from Global Replace | ZD#65810 | SG | 1 Sep 2023 | Open |
 | [FMNH-413](https://jira.axiell.com/browse/FMNH-413) | enarratives | DEPLOYED IN TEST| Decimal places in the StaValue_tab field are not consistently applied. | 9 (230831)  | SG | 31 July 2023 | OPEN |
 | [FMNH-416](https://jira.axiell.com/browse/FMNH-416) | enarratives | DEPLOYED IN TEST | Missing fields from Related objects multivalued table | 9 (230831) | SG | 31 July 2023 | OPEN |
