@@ -95,8 +95,9 @@
 # STILL OPEN
 | Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| FMNH-426 (https://jira.axiell.com/browse/FMNH-426) | emultimedia  | IN-PROGRESS | FMNH: emultimedia AllAudTab - AudRelatedProjectCodes is not autofilling | This is fixed in v9(2309051) | SG | 30 Oct 2023 | --- |
-| FMNH-428 (https://jira.axiell.com/browse/FMNH-428) | emultimedia | IN-PROGRESS | FMNH: emultimedia AllAudTab - Collection Catalog and Department values not refreshing properly | release created after EMu Version 9.0 (2310251) | SG | 30 Oct 2023 | OPEN |
+| FMNH-439 (https://jira.axiell.com/browse/FMNH-438)  | etaxonomy | NEXT RELEASE | FMNH: etaxonomy AllPhyTab - Dana Number/ScientificName logic for minerals | release created after EMu Version 9.0 (2310251) | SG | 31 Oct 2023 | OPEN |
+| FMNH-426 (https://jira.axiell.com/browse/FMNH-426) | emultimedia  | FIXED | FMNH: emultimedia AllAudTab - AudRelatedProjectCodes is not autofilling | This is fixed in v9(2309051) | SG | 30 Oct 2023 | OPEN |
+| FMNH-428 (https://jira.axiell.com/browse/FMNH-428) | emultimedia | NEXT RELEASE | FMNH: emultimedia AllAudTab - Collection Catalog and Department values not refreshing properly | release created after EMu Version 9.0 (2310251) | SG | 30 Oct 2023 | OPEN |
 | [IN00187953](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00187953/) | ecatalogue | New | Stratigraphy missing from Global Replace | ZD#65810 | SG | 1 Sep 2023 | Open |
 | [FMNH-413](https://jira.axiell.com/browse/FMNH-413) | enarratives | DEPLOYED IN TEST| Decimal places in the StaValue_tab field are not consistently applied. | 9 (230831)  | SG | 31 July 2023 | OPEN |
 | [FMNH-416](https://jira.axiell.com/browse/FMNH-416) | enarratives | DEPLOYED IN TEST | Missing fields from Related objects multivalued table | 9 (230831) | SG | 31 July 2023 | OPEN |
