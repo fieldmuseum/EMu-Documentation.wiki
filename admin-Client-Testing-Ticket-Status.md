@@ -1,7 +1,7 @@
 # STRUCTURAL CHANGES LOCKED 
 | Client | Server | Texpress | TexAPI |
 | --- | --- | --- | --- |
-| 5.1 (2306021)] | --- | --- | --- |
+| 5.1 (2306021) | --- | --- | --- |
 
 # STRUCTURAL CHANGES IN PROGRESS
 | Client | Server | Texpress | TexAPI |
