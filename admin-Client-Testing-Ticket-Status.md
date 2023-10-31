@@ -1,8 +1,13 @@
 # STRUCTURAL CHANGES LOCKED 
 -- [Version 5.1 (2306021)]
 # STRUCTURAL CHANGES IN PROGRESS
--- [Version 9 (230831)]
-
+## [Client Information]
+- Client Version: 9.0 (2309051)
+## [Server Information]
+- Server Version: 9.0 (2309051)
+## [Texpress Information]
+- Texpress Version: 11.0.2
+- TexAPI Version: 6.0.019
 
 ***
 
