@@ -99,7 +99,7 @@
 | [FMNH-426](https://jira.axiell.com/browse/FMNH-426) | emultimedia  | FIXED | FMNH: emultimedia AllAudTab - AudRelatedProjectCodes is not autofilling | This is fixed in v9(2309051) | SG | 30 Oct 2023 | OPEN |
 | [FMNH-428](https://jira.axiell.com/browse/FMNH-428) | emultimedia | NEXT RELEASE | FMNH: emultimedia AllAudTab - Collection Catalog and Department values not refreshing properly | release created after v9(2310251) | SG | 30 Oct 2023 | OPEN |
 | [IN00187953](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00187953/) | ecatalogue | New | Stratigraphy missing from Global Replace | ZD#65810 | SG | 1 Sep 2023 | Open |
-| [FMNH-413](https://jira.axiell.com/browse/FMNH-413) | enarratives | DEPLOYED IN TEST| Decimal places in the StaValue_tab field are not consistently applied. | Required screen-share session  | SG | 31 July 2023 | OPEN |
+| [FMNH-413](https://jira.axiell.com/browse/FMNH-413) | enarratives | DEPLOYED IN TEST| Decimal places in the StaValue_tab field are not consistently applied. | latest test saves correctly  | SG | 31 July 2023 | OPEN |
 | [FMNH-416](https://jira.axiell.com/browse/FMNH-416) | enarratives | DEPLOYED IN TEST | Missing fields from Related objects multivalued table | 9 (230831) | SG | 31 July 2023 | OPEN |
 | [FMNH-417](https://jira.axiell.com/browse/FMNH-417) | enarratives | DEPLOYED IN TEST | Change from text field to URL | 9 (230831) | SG | 31 July 2023 | OPEN |
 | [FMNH-414](https://jira.axiell.com/browse/FMNH-414) | enarratives | DEPLOYED IN TEST | DesRecordsGroupName_tab should display the module name not the name of the group | 9 (230831) | SG | 31 July 2023 | OPEN | 
