@@ -1,10 +1,10 @@
 # STRUCTURAL CHANGES LOCKED 
-| Client Information | Server Information | Texpress | TexAPI |
+| Client | Server | Texpress | TexAPI |
 | --- | --- | --- | --- |
 | 5.1 (2306021)] | --- | --- | --- |
 
 # STRUCTURAL CHANGES IN PROGRESS
-| Client Information | Server Information | Texpress | TexAPI |
+| Client | Server | Texpress | TexAPI |
 | --- | --- | --- | --- |
 | 9.0 (2309051) | 9.0 (2309051) | 11.0.2 | 6.0.019 |
 
