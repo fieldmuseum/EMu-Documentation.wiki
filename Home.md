@@ -2,7 +2,7 @@ The EMu-Documentation wiki is a place for us to share development and structural
 
 ### Current LIVE version of EMu (5.1-2012281)
 #### Upgrade Status: Pending
-- [v5.1 2307051 Starts 2nd Nov 2023](https://github.com/fieldmuseum/EMu-Documentation/issues/917)
+- [v5.1 2307051 Upgrade scheduled to begin: 2nd Nov 2023](https://github.com/fieldmuseum/EMu-Documentation/issues/917)
 
 ### Current TEST version of EMu (5.1-2306021)
 
