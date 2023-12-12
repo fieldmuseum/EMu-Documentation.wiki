@@ -2,7 +2,7 @@ The EMu-Documentation wiki is a place for us to share development and structural
 
 ### Current LIVE version of EMu (v5.1 2307051/2306021)
 #### Status: ONLINE. Full Access. Upgrade Finished
-- Cleanup of Prep Tab in-progress
+- Migration of measurements data: in-progress
 - [v5.1 2307051](https://github.com/fieldmuseum/EMu-Documentation/issues/917)
 
 ### Current TEST version of EMu (v5.1 2307051/2306021)
