@@ -64,10 +64,9 @@
 | FMNH-398 | IN PROGRESS - ecatalogue | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding | v 2301101 issues are now in ticket | JJ |  Mostly RESOLVED + REFRESH DATA[?] |
 | FMNH-393 | esites | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | | SG | FIXED + UPDATE REGISTRY |
 | FMNH-223 | ecatalogue | FMNH: ecatalogue BotanySQS tab erroneously appearing | | SG | FIXED + UPDATE REGISTRY |
-| FMNH-246 | esites | 2019 EMu dev. - sites - Summary Data : LocPreciseLocation | | SG | FIXED- LEGACY (from JIRA-256) 
-| FMNH-232 | esites| 2019 EMu Dev. - esites - Class: Political tab : PD2, PD3 Autofill | | SG | | FIXED - LEGACY (from JIRA-256)
-| FMNH-239 | esites | 2019 EMu Dev. - esites - Class: Political tab : Currently Accepted Fields | | FIXED See IN00113197 
- LEGACY (from JIRA-256) | SG |
+| FMNH-246 | esites | 2019 EMu dev. - sites - Summary Data : LocPreciseLocation | | SG | FIXED- LEGACY (from JIRA-256) |
+| FMNH-232 | esites| 2019 EMu Dev. - esites - Class: Political tab : PD2, PD3 Autofill | | SG | | FIXED - LEGACY (from JIRA-256) |
+| FMNH-239 | esites | 2019 EMu Dev. - esites - Class: Political tab : Currently Accepted Fields | | SG | FIXED See IN00113197 - LEGACY (from JIRA-256) |
 | FMNH-245 | esites | 2019 EMu dev. - sites - Mapping Tab : Functionality | | SG | FIXED - LEGACY (from JIRA-256) |
 | FMNH-243 | esites | 2019 EMu dev. - sites - Synonym Tab : Functionality | | SG | FIXED See IN00113197 (from JIRA-256) |
 | FMNH-251 | eevents | 2019 EMu dev. - events - Transactions Tab : Functionality | | SG |  FIXED - LEGACY (from JIRA-256) |
