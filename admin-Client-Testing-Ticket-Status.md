@@ -38,7 +38,7 @@
 | FMNH-405 | ecatalogue | FMNH: ecatalogue - searching for non-numeric values in MeaMeasurementNumberValue_tab | 5.1 (22306021) | JJ | 2023-june-9 |  This is normal EMu behavior |
 | FMNH-285 | efmnhrepatriation | FMNH: S_C_1 - efmnhrepatriation: Ref# 38 (consultations summary strings) | 5.1 (2301101) | KW | FIXED |
 | FMNH-187 | efmnhtransactions | FMNH efmnhtransactions: / Loan Return table rows | 5.1 (2301101) | jj | FIXED |
-| FMNH-400 | esites| FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | 5.1 (2301101) | SG/JJ | 2023-jan-29 | FIXED |
+| FMNH-400 | esites | FMNH esites: UTM calculation of centroid (DD and DMS) only shows zeros | 5.1 (2301101) | SG/JJ | 2023-jan-29 | FIXED |
 | FMNH-231 | ecatalogue | FMNH: ecatalogue - MulHasMultimedia (QrySpeRRCTab) search field not working | 5.1 (2301101) | SG | 2023-feb-14 | FIXED |
 | FMNH-230 | ecatalogue | FMNH: ecatalogue - IdeTaxonRef_tab displays wrong name on AllSpeRRCTab | 5.1 (2301101) | SG | 2023-feb-14 | FIXED |
 | FMNH-247 | ecatalogue | FMNH: ecatalogue - Search building incorrectly for field MeaMeasurementNumberValue_tab | 5.1 (2301101) | SG - 2023-feb-14 | FIXED |
