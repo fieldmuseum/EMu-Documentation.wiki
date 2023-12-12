@@ -12,6 +12,7 @@
 
 # IN PROGRESS - [Version 9.0]
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | IN00200888 | esites | FMNH: esites Update summarydata | v9 | Zendesk ticket | SG | 11-Dec-2023 | SUBMITTED |
 
 ***
