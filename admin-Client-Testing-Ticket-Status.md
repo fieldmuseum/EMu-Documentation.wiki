@@ -27,7 +27,7 @@
 | IN00146132 | efmnhrepatriation | FMNH: efmnhrepatriation increase table size | 5.1 (2301101) | SG | 2023-june-06 | FIXED |
 | IN00165004 | ecatalogue | FMNH: ecatalogue GeoPhysDescription text field does not wrap | 5.1 (2301101) | SG | 2023-june-06 | FIXED |
 | FMNH-401 | ecatalogue | FMNH: QryProTab not resizing correctly | 5.1 (2301101) | SG | 2023-june-06 | FIXED |
-| FMNH-402 | ecatalogue | FMNH: AllCatGTab resizing issue (in test) | 5.1 (2301101) || SG | 2023-june-06 | FIXED |
+| FMNH-402 | ecatalogue | FMNH: AllCatGTab resizing issue (in test) | 5.1 (2301101) | SG | 2023-june-06 | FIXED |
 | FMNH-403 | efmnhrepatriation | FMNH: Resizing issue in efmnhrepatriation module | 5.1 (2301101) | SG | 2023-june-06 | FIXED |
 | FMNH-180 | exhibitobject | FMNH exhibitobject: Exhibition Objects - Original Cat # not showing | 5.1 (2301101) | KW | 2023-june-07 | FIXED |
 | IN00172209 | emultimedia | FMNH: emultimedia rename tab -> Audiovisual Core | 5.1 (2301101) | KW | 2023-june-09 | FIXED |
