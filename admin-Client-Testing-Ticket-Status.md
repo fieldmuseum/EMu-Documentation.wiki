@@ -18,7 +18,7 @@
 ***
 
 
-# FIXED in LIVE - [Version 5.1 (2307051/2306301)]
+# COMPLETE - [Version 5.1 (2307051/2306301)]
 | Ticket  | Table | Description | Version | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- |
 | IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2306301) | KW | 2023-july-3 | FIXED |
