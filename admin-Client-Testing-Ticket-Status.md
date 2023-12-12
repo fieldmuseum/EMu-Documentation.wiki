@@ -55,7 +55,7 @@
 | IN00128052 | eevents | FMNH - error in Events, Objects tab, Notes field | 5.1 (2208041) | KW | | FIXED |
 | IN00101441 | emultimedia | FMNH - AudAccessURI / case-sensitive logic | 5.1 (2208041) | KW | | FIXED |
 | IN00058313 | etaxonomy | FMNH: etaxonomy Confidence field inappropriately saves | 5.1 (2208041) | SG | | FIXED |
-| IN00113197 | esites |  FMNH: esites current name/synonomy functionality does not give prompts/ create synonyms | 5.1 (2208041) | | FIXED |
+| IN00113197 | esites |  FMNH: esites current name/synonomy functionality does not give prompts/ create synonyms | 5.1 (2208041) | | | FIXED |
 | IN00142522 | ecatalogue | Fields disappearing (CatDepartment field disappearing from the AllCatATab tab and the field CatCatalogSubset becomes readonly) for Anthro Groups | 5.1 (2208041) | JJ | | RESOLVED Registry |
 | FMNH-254 | esites | 2019 EMu Dev.- esites - AllLatTab : UTM Zone, Auto-fill UTM | (v. 2211081) | SG | | FIXED |
 | IN00140512 | etaxonomy | Incorrect Value is autogenerating in etaxonomy rank field instead of Infraorder | (v. 2211081) | JJ | | FIXED |
