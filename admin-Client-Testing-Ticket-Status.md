@@ -27,6 +27,10 @@
 | Ticket  | Table | Description | Version | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- |
 | FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (2306301) | KW | 2023-july-3 | FIXED - Pending Data Refresh |
+| FMNH-156 | ecatalogue | FMNH: ecatalogue Anthropology Accession year not remaining | | SG | | RESOLVED PENDING DATA REFRESH |
+| FMNH-395 | ecatalogue | FMNH: ecatalogue Paleo Darwin Core fields scrambled. | | SG | | FIXED + REFRESH DATA |
+| FMNH-398 | IN PROGRESS - ecatalogue | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding | v 2301101 issues are now in ticket | JJ | | Mostly RESOLVED + REFRESH DATA[?] |
+| FMNH-393 | esites | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | | SG | | FIXED + UPDATE REGISTRY |
 
 # STILL OPEN
 | Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
@@ -97,9 +101,6 @@
 | FMNH-254 | esites | 2019 EMu Dev.- esites - AllLatTab : UTM Zone, Auto-fill UTM | (v. 2211081) | SG | | FIXED |
 | IN00140512 | etaxonomy | Incorrect Value is autogenerating in etaxonomy rank field instead of Infraorder | (v. 2211081) | JJ | | FIXED |
 | IN00147072 | ecatalogue, efmnhtransactions, efmnhrepatriation, enhmstratigraphy | FMNH: Missing date field icons on Admin tab. | (v. 2211081) | SG | |  FIXED |
-| FMNH-395 | ecatalogue | FMNH: ecatalogue Paleo Darwin Core fields scrambled. | | SG | | FIXED + REFRESH DATA |
-| FMNH-398 | IN PROGRESS - ecatalogue | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding | v 2301101 issues are now in ticket | JJ | | Mostly RESOLVED + REFRESH DATA[?] |
-| FMNH-393 | esites | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | | SG | | FIXED + UPDATE REGISTRY |
 | FMNH-223 | ecatalogue | FMNH: ecatalogue BotanySQS tab erroneously appearing | | SG | | FIXED + UPDATE REGISTRY |
 | FMNH-246 | esites | 2019 EMu dev. - sites - Summary Data : LocPreciseLocation | | SG | | FIXED- LEGACY (from JIRA-256) |
 | FMNH-232 | esites | 2019 EMu Dev. - esites - Class: Political tab : PD2, PD3 Autofill | | SG | | FIXED - LEGACY (from JIRA-256) |
@@ -116,7 +117,6 @@
 | FMNH-250 | econservation | 2019 EMu dev. - conservation - Proposal tab : Estimated Hours Min and Max | | SG | | FIXED - LEGACY (from JIRA-256) |
 | FMNH-307 | emultimedia | 2019 EMu dev. - SupTXTXML_tab not displaying text for supp text files or image file metadata | | KW | | ABANDONED |
 | FMNH-308 | emultimedia | 2019 EMu dev. - SupTXTXML_tab functionality | | KW | | ABANDONED |
-| FMNH-156 | ecatalogue | FMNH: ecatalogue Anthropology Accession year not remaining | | SG | | RESOLVED PENDING DATA REFRESH |
 | [zendesk46394](https://fieldmuseum.zendesk.com/agent/tickets/46394) | ecatalogue | Cataloging Module Measurements Tab | | ED | | | 
 
 ***
