@@ -30,7 +30,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2306301) | KW | 2023-july-3 | FIXED |
 | IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2306301) | KW | 2023-july-3 | FIXED |
-| FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (2306301) | KW | 2023-july-3 | FIXED |
+| FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (2306301) | KW | 2023-july-3 | FIXED - Pending Data Refresh |
 | IN00146132 | efmnhrepatriation | FMNH: efmnhrepatriation increase table size | 5.1 (2301101) | SG | 2023-june-06 | FIXED |
 | IN00165004 | ecatalogue | FMNH: ecatalogue GeoPhysDescription text field does not wrap | 5.1 (2301101) | SG | 2023-june-06 | FIXED |
 | FMNH-401 | ecatalogue | FMNH: QryProTab not resizing correctly | 5.1 (2301101) | SG | 2023-june-06 | FIXED |
