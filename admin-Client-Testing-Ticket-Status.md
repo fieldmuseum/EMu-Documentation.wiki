@@ -32,7 +32,6 @@
 | FMNH-398 | IN PROGRESS - ecatalogue | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding | v 2301101 issues are now in ticket | JJ | | Mostly RESOLVED + REFRESH DATA[?] |
 | FMNH-393 | esites | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | | SG | | FIXED + UPDATE REGISTRY |
 | IN00142522 | ecatalogue | Fields disappearing (CatDepartment field disappearing from the AllCatATab tab and the field CatCatalogSubset becomes readonly) for Anthro Groups | 5.1 (2208041) | JJ | | RESOLVED Registry |
-| FMNH-223 | ecatalogue | FMNH: ecatalogue BotanySQS tab erroneously appearing | | SG | | FIXED + UPDATE REGISTRY |
 
 # OPEN
 | Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
@@ -65,6 +64,7 @@
 # DEPLOYED - [Version 5.1 (2307051/2306301)]
 | Ticket  | Table | Description | Version | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- |
+| FMNH-223 | ecatalogue | FMNH: ecatalogue BotanySQS tab erroneously appearing | | SG | | FIXED |
 | IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2306301) | KW | 2023-july-3 | FIXED |
 | IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2306301) | KW | 2023-july-3 | FIXED |
 | IN00146132 | efmnhrepatriation | FMNH: efmnhrepatriation increase table size | 5.1 (2301101) | SG | 2023-june-06 | FIXED |
