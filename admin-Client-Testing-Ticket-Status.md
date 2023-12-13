@@ -31,8 +31,10 @@
 | FMNH-395 | ecatalogue | FMNH: ecatalogue Paleo Darwin Core fields scrambled. | | SG | | FIXED + REFRESH DATA |
 | FMNH-398 | IN PROGRESS - ecatalogue | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding | v 2301101 issues are now in ticket | JJ | | Mostly RESOLVED + REFRESH DATA[?] |
 | FMNH-393 | esites | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | | SG | | FIXED + UPDATE REGISTRY |
+| IN00142522 | ecatalogue | Fields disappearing (CatDepartment field disappearing from the AllCatATab tab and the field CatCatalogSubset becomes readonly) for Anthro Groups | 5.1 (2208041) | JJ | | RESOLVED Registry |
+| FMNH-223 | ecatalogue | FMNH: ecatalogue BotanySQS tab erroneously appearing | | SG | | FIXED + UPDATE REGISTRY |
 
-# STILL OPEN
+# OPEN
 | Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [FMNH-439](https://jira.axiell.com/browse/FMNH-438)  | etaxonomy | NEXT RELEASE | FMNH: etaxonomy AllPhyTab - Dana Number/ScientificName logic for minerals | release created after v9(2310251) | SG | 31 Oct 2023 | OPEN |
@@ -97,11 +99,9 @@
 | IN00101441 | emultimedia | FMNH - AudAccessURI / case-sensitive logic | 5.1 (2208041) | KW | | FIXED |
 | IN00058313 | etaxonomy | FMNH: etaxonomy Confidence field inappropriately saves | 5.1 (2208041) | SG | | FIXED |
 | IN00113197 | esites |  FMNH: esites current name/synonomy functionality does not give prompts/ create synonyms | 5.1 (2208041) | | | FIXED |
-| IN00142522 | ecatalogue | Fields disappearing (CatDepartment field disappearing from the AllCatATab tab and the field CatCatalogSubset becomes readonly) for Anthro Groups | 5.1 (2208041) | JJ | | RESOLVED Registry |
 | FMNH-254 | esites | 2019 EMu Dev.- esites - AllLatTab : UTM Zone, Auto-fill UTM | (v. 2211081) | SG | | FIXED |
 | IN00140512 | etaxonomy | Incorrect Value is autogenerating in etaxonomy rank field instead of Infraorder | (v. 2211081) | JJ | | FIXED |
 | IN00147072 | ecatalogue, efmnhtransactions, efmnhrepatriation, enhmstratigraphy | FMNH: Missing date field icons on Admin tab. | (v. 2211081) | SG | |  FIXED |
-| FMNH-223 | ecatalogue | FMNH: ecatalogue BotanySQS tab erroneously appearing | | SG | | FIXED + UPDATE REGISTRY |
 | FMNH-246 | esites | 2019 EMu dev. - sites - Summary Data : LocPreciseLocation | | SG | | FIXED- LEGACY (from JIRA-256) |
 | FMNH-232 | esites | 2019 EMu Dev. - esites - Class: Political tab : PD2, PD3 Autofill | | SG | | FIXED - LEGACY (from JIRA-256) |
 | FMNH-239 | esites | 2019 EMu Dev. - esites - Class: Political tab : Currently Accepted Fields | | SG | | FIXED See IN00113197 - LEGACY (from JIRA-256) |
