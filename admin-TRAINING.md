@@ -38,7 +38,8 @@
 
 # Other Useful Things..
 ## github
-* [Basics and an introduction to EMu on github](https://github.com/fieldmuseum/EMu-Documentation/discussions/542)
+* [Basics and an introduction to EMu on github](https://docs.google.com/presentation/d/1ALr362tQBmL7NW1iFLAB8L3O0bGm-cPP)
+* [Workshop notes](https://github.com/fieldmuseum/EMu-Documentation/discussions/542)
 
 ***
 
