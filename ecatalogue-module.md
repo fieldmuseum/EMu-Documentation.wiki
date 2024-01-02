@@ -109,5 +109,4 @@ Post Axiell SOW FMNH Specific Relationship Tab - [Original FMNH Proposal (Pre Co
 
 [TPT Project Report for Axiell Development](https://docs.google.com/document/d/13RvBdGJks6CW4obZbTE-ImFBbWSANBPGB-QnqMYsXn0)
 
-[FMNH pdf](https://drive.google.com/file/d/1Vug6AUfCqx2Ff7SXfXYCuLYt1XCXyTp3/view?usp=share_link)
 
