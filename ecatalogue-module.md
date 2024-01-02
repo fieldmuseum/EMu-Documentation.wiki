@@ -76,7 +76,7 @@ The consolidated table is an extension of the existing multivalued table on the 
 ## Details
 The Measurements tab can be used to accommodate both quantitative and qualitative data. The data recorded here should be a measurable value, quantity or character. (Measurements of reproductive Organs are recorded here.) Use the Description tab for more verbose, formatted, descriptive information. (Observations of reproduction are recorded on the Description Tab.)
 
-[FMNH pdf](https://drive.google.com/file/d/1GyGUQTkIxT3k1KNPGJNAd0WbfEsJo2U-/view?usp=share_link) 
+[FMNH pdf](https://drive.google.com/file/d/1tFvu5GQ90Vobgt5RDujT3nrSWx9OhdP8/view?usp=sharing) 
 
 ***
 # STRUCTURAL CHANGES: Rationale
