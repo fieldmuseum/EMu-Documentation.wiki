@@ -26,7 +26,7 @@ The Museum has 55 concurrent licenses. forty-eight assigned to the live environm
 For further background in the implementation of EMu at the Field Museum see “[Collections Managements Systems at the FMNH: 2000 -12](https://docs.google.com/a/fieldmuseum.org/document/d/19DAVJ9lBQbaNF1QyPzgbnMQVKMCDsP2fNwM6ykG4V-I)”
 
 
-# DAMS
+# Digital Asset Management System (DAMS)
 In 2014 with the assistance of the Grainger Foundation, the Field Museum made the decision to utilize EMu’s multimedia asset handling functionality to function as the institutional digital asset management system (DAMS) - known as DAMu. In August 2014 asset archiving workflows and new EMu functionality were deployed museum-wide. This included the move to DNG as the standard FM archival format for images. See below for hardware implemented to support DAMu.
 
 In 2022 the Field Museum implemented NetX as its dedicated Digital Asset Management System.
