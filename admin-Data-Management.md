@@ -94,7 +94,11 @@ Collections are at the core of the Museum’s mission and vision. Images and met
 
 # EMu hardware
 
+Shackleton: Live DB server specifications - Purchased 2019
+Ross: Live Wev server specifications - Purchased 2014
 
+## Historic Server Specifications
+[Timeline/Sequence](https://docs.google.com/document/d/1mfNyvn09a74rvdKSf0CWrTeQhFbjPAh0Rp74CtpXnuw)
 
 
 
