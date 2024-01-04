@@ -3,7 +3,7 @@ Last Updated: July 2022
 # Purpose of Document
 NSF requires that projects which develop digital products as part of the outputs fill out a sustainability questionnaire as part of the application process. This document may be used to assist application to any grant awarding body that requires a data management plane. 
 
-Please contact IT ([helpdesk@fieldmuseum.org](mailto:helpdesk@fieldmuseum.org)) for further information, clarification or assistance.
+Please contact the Technology Department ([helpdesk@fieldmuseum.org](mailto:helpdesk@fieldmuseum.org)) for further information, clarification or assistance.
 
 [Example form](https://docs.google.com/a/fieldmuseum.org/file/d/1x6hRf8WnL9UT_zixXi8M4U9ADpGkgPnNy9b_QkI7GSFxHaBAZ3T4-JCdbUe8/edit)
 
