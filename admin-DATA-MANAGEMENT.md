@@ -19,7 +19,7 @@ Primary collections data are stored on a dedicated server, whilst vetted, non-se
 
 We host our publically available collections on the web and we’ve detailed [the history and decision-making process around our collections’ web presence](https://docs.google.com/document/d/1pZ9yHfuhH3Kr9-5hz-lSpHKG4goFiquNChYGaNJuAzw/edit#).
 
-A formal network of Field Museum collections managers, registrars, exhibition developers and the Technology Department are responsible for the integrity and safety of data held within EMu. See the FM Intranet for EMu [service level agreement](http://intranet.fieldmuseum.org/it/node/3618) and [data responsibility structure](http://intranet.fieldmuseum.org/emu/node/6431).
+A formal network of Field Museum collections managers, registrars, exhibition developers and the Technology Department are responsible for the integrity and safety of data held within EMu. See the FM Intranet for EMu [service level agreement](http://intranet.fieldmuseum.org/it/node/3618) and [data responsibility structure](https://github.com/fieldmuseum/EMu-Documentation/discussions/467).
 
 The Museum has 55 concurrent licenses. forty-eight assigned to the live environment and seven to the web environment.
 
