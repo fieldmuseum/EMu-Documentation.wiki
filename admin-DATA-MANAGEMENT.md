@@ -54,7 +54,7 @@ Current Field Museum collections data search properties:
 See https://emudata.fieldmuseum.org/ for a full list of emu driven FM web properties .
 
 # Data standards and interoperability
-The Anthropological, Botanical, Zoological and the majority of the Geological Collections Areas and the Exhibitions Department are integrated into EMu and manage the movement and history of The Museum’s objects, artifacts and specimens in its shared database. The Museum currently exports Darwin Core and Audubon Core datasets via its [IPT server](http://fmipt.fieldmuseum.org:8080/ipt/) (http://fmipt.fieldmuseum.org:8080/ipt/) from EMu to GBIF, VertNet, iDigBio, Lichen and Bryophyte portals and Symbiota as Darwin Core Archive files. 
+The Anthropological, Botanical, Zoological and the majority of the Geological Collections Areas and the Exhibitions Department are integrated into EMu and manage the movement and history of The Museum’s objects, artifacts and specimens in its shared database. The Museum currently exports Darwin Core and Audiovisual Core datasets via its [IPT server](http://fmipt.fieldmuseum.org:8080/ipt/) (http://fmipt.fieldmuseum.org:8080/ipt/) from EMu to GBIF, VertNet, iDigBio, Lichen and Bryophyte portals and Symbiota as Darwin Core Archive files. 
 
 In 2018, the Technology Department in close collaboration with Science and Education, began the process of overhauling and streamlining its collections management system. Cross-functional teams were assembled and each module reviewed. Development is currently ongoing. 
  In December 2018 EMu stats:
