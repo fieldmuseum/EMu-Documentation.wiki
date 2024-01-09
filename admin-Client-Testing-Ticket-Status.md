@@ -20,17 +20,17 @@
 # FIXED in TEST - [Version 5.1 (2306021)]
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| FMNH-404 | ecatalogue | FMNH: ecatalogue Preps/Parts/Phenology still creating extra rows | 5.1 (2306021) | removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-15 | BROKEN 6301 |
+| [FMNH-404](https://jira.axiell.com/browse/FMNH-404) | ecatalogue | FMNH: ecatalogue Preps/Parts/Phenology still creating extra rows | 5.1 (2306021) | removed from FMNH-398, elevated to its own ticket | JJ | 2023-june-15 | BROKEN 6301 |
 
 ***
 # PENDING DATA UPDATES- [Version 5.1 (2307051/2306301)]
 | Ticket  | Table | Description | Version | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- |
-| FMNH-406 |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (2306301) | KW | 2023-july-3 | FIXED - Pending Data Refresh |
-| FMNH-156 | ecatalogue | FMNH: ecatalogue Anthropology Accession year not remaining | | SG | | RESOLVED PENDING DATA REFRESH |
-| FMNH-395 | ecatalogue | FMNH: ecatalogue Paleo Darwin Core fields scrambled. | | SG | | FIXED + REFRESH DATA |
-| FMNH-398 | IN PROGRESS - ecatalogue | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding | v 2301101 issues are now in ticket | JJ | | Mostly RESOLVED + REFRESH DATA[?] |
-| FMNH-393 | esites | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | | SG | | FIXED + UPDATE REGISTRY |
+| [FMNH-406](https://jira.axiell.com/browse/FMNH-406) |  ecatalogue | FMNH: ecatalogue - PriIDHistory is not correct | 5.1 (2306301) | KW | 2023-july-3 | FIXED - Pending Data Refresh |
+| [FMNH-156](https://jira.axiell.com/browse/FMNH-156) | ecatalogue | FMNH: ecatalogue Anthropology Accession year not remaining | | SG | | RESOLVED PENDING DATA REFRESH |
+| [FMNH-395](https://jira.axiell.com/browse/FMNH-395) | ecatalogue | FMNH: ecatalogue Paleo Darwin Core fields scrambled. | | SG | | FIXED + REFRESH DATA |
+| [FMNH-398](https://jira.axiell.com/browse/FMNH-398) | IN PROGRESS - ecatalogue | [Proposed development to incorporate specimen and part schemas into a unified schema - Testing Notes](https://docs.google.com/document/d/1ClcZqEb8xu209z5IXuDEZ8sKHergKhAl7vn1iedL2gI/edit?usp=sharing) 1 Outstanding | v 2301101 issues are now in ticket | JJ | | Mostly RESOLVED + REFRESH DATA[?] |
+| [FMNH-393](https://jira.axiell.com/browse/FMNH-393) | esites | FMNH esites - SynAuthorityRef_tab (etaxonomy field) error in esites | | SG | | FIXED + UPDATE REGISTRY |
 | IN00142522 | ecatalogue | Fields disappearing (CatDepartment field disappearing from the AllCatATab tab and the field CatCatalogSubset becomes readonly) for Anthro Groups | 5.1 (2208041) | JJ | | RESOLVED Registry |
 
 # OPEN
