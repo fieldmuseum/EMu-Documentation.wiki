@@ -18,7 +18,7 @@
 | ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/onloan.jpg)|PriLoanStatus|Yes|onloan.jpg|This specimen is currently on loan. |
 | ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/rande.jpg)|PriRareAndEndangeredIndicator|Yes|rande.jpg|This taxon is currently listed as rare and/or endandered, check with the appropriate collection manager for more information. |
 | ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/ecatalog_rights_R42x42.png)|RigRightsRef_tab|NOT NULL|ecatalog_rights_R.png|Check Copyright/Rights for restrictions/requirements|
-| ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/ecatalog_repat.png)|RepRepatriation_tab|NOT NULL|ecatalog_rights_R.png|Check Repatriation Status|
+| ![image](https://raw.githubusercontent.com/fieldmuseum/EMu-Documentation/master/icons/pngs/ecatalog_repat.png)|RepRepatriation_tab|NOT NULL|ecatalog_repat.png|Check Repatriation Status|
 
 ### eevents
 
