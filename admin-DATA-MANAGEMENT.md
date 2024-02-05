@@ -27,10 +27,10 @@ For further background in the implementation of EMu at the Field Museum see “[
 
 
 # Digital Asset Management System (DAMS)
-In 2014 with the assistance of the Grainger Foundation, the Field Museum made the decision to utilize EMu’s multimedia asset handling functionality to function as the institutional digital asset management system (DAMS) - known as DAMu. In August 2014 asset archiving workflows and new EMu functionality were deployed museum-wide. This included the move to DNG as the standard FM archival format for images. See below for hardware implemented to support DAMu.
 
-In 2022 the Field Museum implemented NetX as its dedicated Digital Asset Management System.
+In 2022 the Field Museum implemented NetX as its Museumwide Digital Asset Management System. This system replaces EMu as the front-end for all Museum staff and authorised users to access the Field Museum's digital assets.
 
+**History:** In 2014 with the assistance of the Grainger Foundation, the Field Museum made the decision to utilize EMu’s multimedia asset handling functionality to function as the institutional digital asset management system (DAMS) - known as DAMu. In August 2014 asset archiving workflows and new EMu functionality were deployed museum-wide. This included the move to DNG as the standard FM archival format for images. See below for hardware implemented to support DAMu.
 
 # Dissemination / Access
 Primary public dissemination and access to collections data is via the museums departmental collections (eg http://collections-zoology.fieldmuseum.org/) and project websites (http://fieldmuseum.org/explore/our-collections). The Museum launched its new site in Drupal 7 in March 2011 and has undergone major updates in 2014, 2016 and 2018. A major feature of this was the development of an open source Drupal/Solr connection to the museum’s collections management system EMu (Axiell). This open source software is now available publicly at: https://github.com/palantirnet/kiwi 
