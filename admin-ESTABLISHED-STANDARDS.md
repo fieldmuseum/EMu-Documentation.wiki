@@ -313,7 +313,7 @@ Be mindful of entering data from the most general to the most specific and use a
 
 #### Parentheses/braces/brackets
 Square brackets “[]” are reserved for indicating a lack of legibility in the verbatim locality string. They should not be used in the precise locality
-Text contained within “()” in a precise locality should be used to indicate an additional piece of information relevant to the locality. They should not be used for qualifiers which belong in the Collection Event or or alternatives see the [Uncertainty Standard](https://github.com/fieldmuseum/EMu-Documentation/discussions/897).
+Text contained within “()” in a precise locality should be used to indicate an additional piece of information relevant to the locality. They should not be used for qualifiers which belong in the Collection Event or or alternatives see the [Qualifiers Standard](https://github.com/fieldmuseum/EMu-Documentation/discussions/897).
 
 #### Repeated terms
 Do NOT repeat the field name in the value unless it is a part of the official place name e.g. county or co. 
