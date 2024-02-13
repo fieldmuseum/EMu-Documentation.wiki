@@ -276,7 +276,7 @@ DECISION: [Nov 2021](https://github.com/fieldmuseum/EMu-Documentation/issues/55)
 
 > e.g. Locality = Yosemite National Park; Rank = LMA
 
-- If the park crosses political divisions then the parent should follow the rules for documenting ambiguity
+- If the park crosses political divisions then the parent should follow the rules for documenting [uncertainty](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#uncertainty)
 
 ## Standard Country Names
 
