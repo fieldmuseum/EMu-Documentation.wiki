@@ -95,7 +95,7 @@ Also See: [Question: Standards for audio recordings](https://github.com/fieldmus
 
 *** 
 
-# [Importing and Attaching Multimedia to the Catalogue](https://github.com/fieldmuseum/EMu-Documentation/discussions/331)
+# [Importing and Attaching Multimedia to the Catalogue](https://github.com/fieldmuseum/EMu-Documentation/discussions/364)
 
 ***
 
