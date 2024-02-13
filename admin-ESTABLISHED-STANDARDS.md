@@ -269,6 +269,15 @@ https://vocab.org/aiiso/
 
 ## [ALL esites STANDARD ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3ASTANDARD+label%3Aesites+)
 
+## LMA's - Human-constructed areas
+
+DECISION: [Nov 2021](https://github.com/fieldmuseum/EMu-Documentation/issues/55) These will have a rank = “LMA” which stands for Land Management Area. 
+- This rank should be used for localities such as National Parks; State Parks; “SSSI’s etc. It follows this definition: "From google: A land management unit (LMU) is defined as: “A homogeneous block of land that responds in a similar way under similar management.” Areas that need different management or that will show different responses need to be separated for good planning."
+
+> e.g. Locality = Yosemite National Park; Rank = LMA
+
+- If the park crosses political divisions then the parent should follow the rules for documenting ambiguity
+
 ## Standard Country Names
 
 All collections will use the ISO 3166 Country Names list (https://www.iso.org/iso-3166-country-codes.html; Search https://www.iso.org/obp/ui/#search) in the political hierarchy of all esites records country names. The official 2-letter code will be included in all Country records based on this value.
