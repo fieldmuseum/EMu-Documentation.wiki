@@ -64,10 +64,8 @@
 # DEPLOYED - [Version 5.1 (2307051/2306301)]
 | Ticket  | Table | Description | Version | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- |
-
-| [IN00206260](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00206260/) | ecollectionevents | Summary lines in ecolllectionevents logic is not working correctly | v5.1 | JJ | 29-Jan-2024 | deployed|
-| [IN00206804](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00206804/) | ecatalogue | GenGenBankAccnNo_tab truncating | v5.1 | JJ | 01-Feb-2024 | deployed|
-
+| [IN00206260](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00206260/) | ecollectionevents | Summary lines in ecolllectionevents logic is not working correctly | v5.1 | JJ | 29-Jan-2024 | FIXED |
+| [IN00206804](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00206804/) | ecatalogue | GenGenBankAccnNo_tab truncating | v5.1 | JJ | 01-Feb-2024 | FIXED |
 | FMNH-223 | ecatalogue | FMNH: ecatalogue BotanySQS tab erroneously appearing | | SG | | FIXED |
 | IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2306301) | KW | 2023-july-3 | FIXED |
 | IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2306301) | KW | 2023-july-3 | FIXED |
