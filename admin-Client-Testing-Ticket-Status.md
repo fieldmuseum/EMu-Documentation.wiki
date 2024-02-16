@@ -64,6 +64,10 @@
 # DEPLOYED - [Version 5.1 (2307051/2306301)]
 | Ticket  | Table | Description | Version | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- |
+
+| [IN00206260](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00206260/) | ecollectionevents | Summary lines in ecolllectionevents logic is not working correctly | v5.1 | JJ | 29-Jan-2024 | deployed|
+| [IN00206804](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00206804/) | ecatalogue | GenGenBankAccnNo_tab truncating | v5.1 | JJ | 01-Feb-2024 | deployed|
+
 | FMNH-223 | ecatalogue | FMNH: ecatalogue BotanySQS tab erroneously appearing | | SG | | FIXED |
 | IN00121052 | esites | aquatic summary string missing Freshwater fields. See also See JIRA-355 | 5.1 (2306301) | KW | 2023-july-3 | FIXED |
 | IN00169406 | esites | FMNH: add PolPopn to all summaradata in esites | 5.1 (2306301) | KW | 2023-july-3 | FIXED |
@@ -124,8 +128,6 @@
 # DEPLOYED
 | Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [IN00206260](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00206260/) | ecollectionevents | Summary lines in ecolllectionevents logic is not working correctly | v9 | Zendesk ticket | JJ | 29-Jan-2024 | deployed|
-| [IN00206804](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00206804/) | ecatalogue | GenGenBankAccnNo_tab truncating | v9 | Zendesk ticket | JJ | 01-Feb-2024 | deployed|
 | [FMNH-19](https://jira.axiell.com/browse/FMNH-19) | ecatalogue | DEPLOYED | FMNHL: Duplicate multimedia attachments | Delivered to test environment on Nov 16, 2020. | SG | 21-aug-2023 | deployed |
 | [FMNH-206](https://jira.axiell.com/browse/FMNH-206) | efmnhrepatriation | DEPLOYED | FMNH - problem in VisVisitSummary (efmnhrepatriation) add scroll | Delivered to test environment on Nov 16, 2020. | SG | 21-aug-2023 | deployed |
 | [FMNH-205](https://jira.axiell.com/browse/FMNH-205) | efmnhrepatriation  | DEPLOYED | FMNH - ResVisitDescription0 wrap text | This looks good in live in v5.1.(2012281) | KW | 06-feb-2021 | DEPLOYED |
