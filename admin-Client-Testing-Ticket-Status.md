@@ -15,7 +15,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | IN00200888 | esites | FMNH: esites Update summarydata | v9 | Zendesk ticket | SG | 11-Dec-2023 | SUBMITTED |
 | [IN00206260](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00206260/) | ecollectionevents | Summary lines in ecolllectionevents logic is not working correctly | v9 | Zendesk ticket | JJ | 29-Jan-2024 | SUBMITTED |
-
+| [IN00206804](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00206804/) | ecatalogue | GenGenBankAccnNo_tab truncating | v9 | Zendesk ticket | JJ | 01-Feb-2024 | SUBMITTED |
 
 ***
 
