@@ -6,3 +6,5 @@
 ## [Exhibitions EMu Guide](https://sites.google.com/fieldmuseum.org/exhibitions-emu-guide)
 
 ***
+
+## [How to Set up Installation Manuals in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/1016)
