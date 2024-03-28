@@ -7,6 +7,10 @@ The EMu-Documentation wiki is a place for us to share development and structural
 
 ### Current TEST version of EMu (v5.1 2307051/2306021)
 
+### v9 migration
+- [Current status](https://github.com/fieldmuseum/EMu-Documentation/issues/995)
+
+
 ---
 For more information on the rights and permissions pertaining to the data and information held within the Field Museum's collections management system (EMu) please take a look our [Use of Collections Data and Images](https://www.fieldmuseum.org/science/research/use-collections-data-and-images) page.
 
