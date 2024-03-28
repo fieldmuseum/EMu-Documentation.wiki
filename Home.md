@@ -27,6 +27,7 @@ To learn more about data management at at the Field Museum refer to the [Technol
 
 ## Other People's Jolly Good Repo's
 
+- [LUX project](https://github.com/project-lux/)
 - [South Australian Museum](https://github.com/samuseum)
 - [Museum of New Zealand Te Papa Tongarewa](https://github.com/te-papa)
 - [GBIF](https://github.com/gbif)
