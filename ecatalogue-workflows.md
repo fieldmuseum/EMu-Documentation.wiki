@@ -42,7 +42,16 @@
 ***
 
 # Exhibitions
-## [Preliminary Specimens in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/283)
+- [Preliminary Specimens in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/283)
+
+Please contact the Exhibitions Registrar if you have any questions regarding the process.
+- [Exhibits Development  EMu Guide (1-09-2018)](https://docs.google.com/document/d/1lqF8RbupHAF13x6gFKbShS0gGcfcdJOI) - Created by Exhibits Development Interns, covers most Development EMu processes and multiple modules.
+- [Exhibits Registration Event Creation Workflow pdf (pre-2018)](https://drive.google.com/file/d/1lEKzuGd377ZPripVWxMuRPDGU0tDIwVB)
+- [Exhibits Registration Event Creation Workflow Powerpoint (pre-2018)](https://docs.google.com/presentation/d/1RpFgqpO0xsALNXdX06BynjB8Y1qyT2QP)
+- [Adding uncatalogued objects to EMu](https://docs.google.com/document/d/1RPChtc3qX8hXhXNqrZw15mz75KW6cG4K)
+- [Footage Log template](https://drive.google.com/file/d/1n6mGi1_Dt7L5mJlVr3RUrq-DfMDj9nPe)
+- [Adding images to EMu](https://drive.google.com/file/d/1PVF3DF9jAaFLbUezhO8XQmTc_jr4Y494)
+- [EMu Changes to Existing Exhibitions (Mar 2019)](https://docs.google.com/document/d/11KIWJvkyG0EIpK7QWWwljzumaA_WZKEv)
 
 ***
 
