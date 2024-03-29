@@ -33,6 +33,7 @@
 - [Documenting Anthro Events - July 2016](https://drive.google.com/file/d/1-9azoGoG-VN-NlxocEM5ZV9cvUXgXBhK)
 
 *** 
+
 # Botany
 - <a href="https://docs.google.com/document/d/1aEDwaemSNrA1y_cXiPtBqtNzRkwXBpcN">Transactions Module</a> [DOC] 
 - <a href="https://drive.google.com/file/d/17GUsjwan3-yLP0MUyp0P4tSKJOWMKLoD">Botany EMu Manual - March 2010</a> [PDF]
@@ -56,6 +57,9 @@ Please contact the Exhibitions Registrar if you have any questions regarding the
 ***
 
 # Zoology
+## Fishes
+- [Thermal Printer Label] (J. McCaffery, author) [[DOC]](https://docs.google.com/document/d/1sgtZcRY3ThhqSLGv9NqMwL7m0EMaI1Uz)
+
 ## Insects
 - <a href="https://docs.google.com/document/d/1jSBdsNMUUht6El2lu-0JFKBPtBClVK6P">Insects Transactions Module [DOC]</a>
 - <a href="https://drive.google.com/file/d/1_hUfzhwRV0y-B1ibKSPVQ85tYQMvH1md">Insects Imaging Guidelines [PDF]</a> J. Boone, author
