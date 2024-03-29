@@ -19,5 +19,6 @@
 
 
 ## Invertebrates
+* [Invertebrates EMu Manual](https://docs.google.com/document/d/1ye2ZYlKsov78BPmArD9lde6zg0UErojS)
 * [BivAToL Records Workflow for general publication
 ](https://docs.google.com/document/d/1-XG5lTDvmeEdSvOpVQdRnK63FVJsoq3rZ8yydI5nyIg)
