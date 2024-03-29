@@ -10,6 +10,19 @@
 
 - [How to Catalog a “Sighting” (Observation) in EMu](https://docs.google.com/document/d/1vhZKr5xJNUGxyClhQD9Cgg8JZfVCMM0Kpr02zeDgXgA)
 
+## Training and Workshop Resources 2020-21
+
+- Day1
+<a href="https://docs.google.com/document/d/1dXDvORfQ37085S0KuwmieXSULFauBhjZsZKs-9lBP3s)">Guidelines and Q&A
+<a href="https://docs.google.com/presentation/d/17PzlqNLWJNYEx57uMkwD_8gQWccdnFstl8UTTwdQTts">presentation (ppt)</a> and <a href="https://drive.google.com/file/d/1n6Fa3jnVikvIoZ1XUKx8alpw_09z25Ue) ">recording
+
+- Day 2 
+<a href="https://docs.google.com/presentation/d/1cdQbcIfmhM113tIQatwdYxvH6b1cUb1vf7AgOEnuYEo">presentation (ppt  </a>and <a href="https://drive.google.com/file/d/1A4ktvDy-rEoBAv0MQ066dupEZK1nlN6g/view?usp=sharing">recording</a>
+
+- Follow-up 
+<a href="https://docs.google.com/presentation/d/1njR-hN0kBarF_ZwLNt-oZJsFYIpByturLFZ3N_7C4Yg">presentation</a> (ppt) and <a href="https://drive.google.com/file/d/1pNzyell6xEbJjq_aJUZmATKZsb3KRu4H">recording</a>
+
+
 *** 
 
 # Exhibitions
