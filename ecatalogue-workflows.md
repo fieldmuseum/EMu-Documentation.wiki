@@ -12,6 +12,12 @@
 ***
 
 # Zoology
+## Insects
+- <a href="http://intranet.fieldmuseum.org/sites/default/files/InsectsTransactionsManual_0.doc">Insects Transactions Module [DOC]</a>
+- <a href="http://intranet.fieldmuseum.org/sites/default/files/Imaging_Guidelines_Division_of_Insects_2012_0.pdf">Insects Imaging Guidelines [PDF]</a> J. Boone, author
+- <a href="http://intranet.fieldmuseum.org/sites/default/files/InsectsProposedCatalog_0.doc">Final Draft Catalog for Insects [DOC]</a> – Version 4.2 [3/2/2006] (does not include Taxonomy, Sites, Collection Events, Parties, Bibliography modules / metadata)
+
+
 ## Invertebrates
 * [BivAToL Records Workflow for general publication
 ](https://docs.google.com/document/d/1-XG5lTDvmeEdSvOpVQdRnK63FVJsoq3rZ8yydI5nyIg)
