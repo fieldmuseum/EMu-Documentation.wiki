@@ -37,7 +37,7 @@
 # Repatriation
 - [Repatriation: How to Enter Tribe/Org Data in EMu](https://docs.google.com/document/d/1wbGxgzvIIrcOwoa_dk60hC94THdli6Pr00vUEzGYcvU)
 - [Creating Interaction Records in the EMu Consultation Module](https://docs.google.com/document/d/1HzWUdTjR2dP5yebcOzuxsLaMi4y77TnA3d_bi8-Q74o)
-
+-[Repatriation: How to Add New Multimedia](https://docs.google.com/document/d/1C58CP7CZA_AJYe8j18zETtfW21MTl4ag0VswKNOGXPs)
 
 *** 
 
