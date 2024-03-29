@@ -13,9 +13,9 @@
 
 # Zoology
 ## Insects
-- <a href="http://intranet.fieldmuseum.org/sites/default/files/InsectsTransactionsManual_0.doc">Insects Transactions Module [DOC]</a>
-- <a href="http://intranet.fieldmuseum.org/sites/default/files/Imaging_Guidelines_Division_of_Insects_2012_0.pdf">Insects Imaging Guidelines [PDF]</a> J. Boone, author
-- <a href="http://intranet.fieldmuseum.org/sites/default/files/InsectsProposedCatalog_0.doc">Final Draft Catalog for Insects [DOC]</a> – Version 4.2 [3/2/2006] (does not include Taxonomy, Sites, Collection Events, Parties, Bibliography modules / metadata)
+- <a href="https://docs.google.com/document/d/1jSBdsNMUUht6El2lu-0JFKBPtBClVK6P">Insects Transactions Module [DOC]</a>
+- <a href="https://drive.google.com/file/d/1_hUfzhwRV0y-B1ibKSPVQ85tYQMvH1md">Insects Imaging Guidelines [PDF]</a> J. Boone, author
+- <a href="https://docs.google.com/document/d/1zIVSBi0aEEv7jpzS6Co0hLbbv_KFjenc">Final Draft Catalog for Insects [DOC]</a> – Version 4.2 [3/2/2006] (does not include Taxonomy, Sites, Collection Events, Parties, Bibliography modules / metadata)
 
 
 ## Invertebrates
