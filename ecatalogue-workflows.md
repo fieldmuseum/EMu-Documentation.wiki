@@ -6,6 +6,12 @@
 
 *** 
 
+# Action
+
+- [How to Catalog a “Sighting” (Observation) in EMu](https://docs.google.com/document/d/1vhZKr5xJNUGxyClhQD9Cgg8JZfVCMM0Kpr02zeDgXgA)
+
+*** 
+
 # Exhibitions
 ## [Preliminary Specimens in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/283)
 
