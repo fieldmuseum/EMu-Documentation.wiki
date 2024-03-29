@@ -22,6 +22,15 @@
 - Follow-up 
 <a href="https://docs.google.com/presentation/d/1njR-hN0kBarF_ZwLNt-oZJsFYIpByturLFZ3N_7C4Yg">presentation</a> (ppt) and <a href="https://drive.google.com/file/d/1pNzyell6xEbJjq_aJUZmATKZsb3KRu4H">recording</a>
 
+***
+# Anthropology
+
+- [Anthropology training manual](https://drive.google.com/file/d/1oTMUg9xEPhHtJuoAh0ku_AcB35EyoiCc)
+- [Anthropology imaging documentation](https://drive.google.com/file/d/1cmft41wX9_JgIndd_5NMLGpTUole0N-5)
+- [Uploading Barcode Data](http://intranet.fieldmuseum.org/sites/default/files/Uploading_barcode_data.pdf)
+- [Printing Barcode Labels](https://drive.google.com/file/d/1UK1vIOQDWEDTCSs1LzvRz_rrTAdoKJx8)
+- [Multimedia data entry standards - February 2018](https://drive.google.com/file/d/1WbWCGMooetatdFVzJ4Sq83OyiF_04A9R)
+- [Documenting Anthro Events - July 2016](https://drive.google.com/file/d/1-9azoGoG-VN-NlxocEM5ZV9cvUXgXBhK)
 
 *** 
 
