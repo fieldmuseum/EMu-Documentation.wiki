@@ -61,7 +61,16 @@ Please contact the Exhibitions Registrar if you have any questions regarding the
 - [EMu Exhibitions Loan Procedures](https://drive.google.com/file/d/1_3faKV_VBDabDkLHhTTHDBQ2mEZt4zIW/view) - V2 Mar 2014
 
 *** 
+# Library and Photo Archives
 
+- FADGI: Federal Agencies Digital Guidelines Initiative
+[Guidelines: Technical Guidelines for Digitizing Cultural Heritage Materials](https://drive.google.com/file/d/1kb-96N-R8-c4bBqc3N8un1gm257cpp6I)
+- [Library Collections EMu Notes](https://docs.google.com/document/d/15ESAAQEq0OZyqOET8rNaGkcrf7fXns_f)
+
+- [Photo Archives numbering conventions](https://drive.google.com/file/d/1_FOzkqQFBvnoe2yBZMJ0T5xAbGS22GPj)
+
+
+***
 # Zoology
 - [Image Naming Standards](https://docs.google.com/document/d/1groVI-VwfSe5YA_KpT1Ttp_9tqwUcWdzqlCiJsaSAN0)
 
