@@ -55,6 +55,12 @@ Please contact the Exhibitions Registrar if you have any questions regarding the
 - [EMu Changes to Existing Exhibitions (Mar 2019)](https://docs.google.com/document/d/11KIWJvkyG0EIpK7QWWwljzumaA_WZKEv)
 
 ***
+# Geology
+
+- [Imaging filename conventions](https://docs.google.com/document/d/1pnSIyo1h-4M9jMU34RO47tZtPDyQIzLiaAaNcJasoEM)
+- [EMu Exhibitions Loan Procedures](https://drive.google.com/file/d/1_3faKV_VBDabDkLHhTTHDBQ2mEZt4zIW/view) - V2 Mar 2014
+
+*** 
 
 # Zoology
 ## Fishes
