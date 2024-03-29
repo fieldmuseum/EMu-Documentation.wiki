@@ -63,6 +63,12 @@ Please contact the Exhibitions Registrar if you have any questions regarding the
 *** 
 
 # Zoology
+## Mammals
+
+- [Tissue label information [DOC]](https://docs.google.com/document/d/1V8i7UvBLxwpZf2JU4HzymJiNUecnwcIB)
+- [Tissue import instructions [DOC]](https://docs.google.com/document/d/1uHLCNIpuqAunuVpGpmMdeFP28lu-pxSj)
+- [Photographing skulls](https://drive.google.com/file/d/1pKLDcap9a95hf0BXAH0cJsxUJITHOc8m/view?usp=drive_link)
+
 ## Fishes
 - [Thermal Printer Label] (J. McCaffery, author) [[DOC]](https://docs.google.com/document/d/1sgtZcRY3ThhqSLGv9NqMwL7m0EMaI1Uz)
 
