@@ -33,6 +33,13 @@
 - [Documenting Anthro Events - July 2016](https://drive.google.com/file/d/1-9azoGoG-VN-NlxocEM5ZV9cvUXgXBhK)
 
 *** 
+# Botany
+- <a href="https://docs.google.com/document/d/1aEDwaemSNrA1y_cXiPtBqtNzRkwXBpcN">Transactions Module</a> [DOC] 
+- <a href="https://drive.google.com/file/d/17GUsjwan3-yLP0MUyp0P4tSKJOWMKLoD">Botany EMu Manual - March 2010</a> [PDF]
+- <a href="https://docs.google.com/document/d/1gLWudM7YU7de12Vi6bFsb7GxZlwjzFDk">Botany Data Policy</a> [DOC]
+- <a href="https://drive.google.com/file/d/1j-bVylzjn9XP-P3Sp8iPys4r79u5iW59">Botany Multimedia Manual</a> [DOC]
+
+***
 
 # Exhibitions
 ## [Preliminary Specimens in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/283)
