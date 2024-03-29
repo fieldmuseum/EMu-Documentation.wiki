@@ -63,6 +63,8 @@ Please contact the Exhibitions Registrar if you have any questions regarding the
 *** 
 
 # Zoology
+- [Image Naming Standards](https://docs.google.com/document/d/1groVI-VwfSe5YA_KpT1Ttp_9tqwUcWdzqlCiJsaSAN0)
+
 ## Mammals
 
 - [Tissue label information [DOC]](https://docs.google.com/document/d/1V8i7UvBLxwpZf2JU4HzymJiNUecnwcIB)
