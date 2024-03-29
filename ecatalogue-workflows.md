@@ -53,6 +53,7 @@ Please contact the Exhibitions Registrar if you have any questions regarding the
 - [Footage Log template](https://drive.google.com/file/d/1n6mGi1_Dt7L5mJlVr3RUrq-DfMDj9nPe)
 - [Adding images to EMu](https://drive.google.com/file/d/1PVF3DF9jAaFLbUezhO8XQmTc_jr4Y494)
 - [EMu Changes to Existing Exhibitions (Mar 2019)](https://docs.google.com/document/d/11KIWJvkyG0EIpK7QWWwljzumaA_WZKEv)
+- [Viewing catalog records on a specific Exhibition or Exhibitions](https://drive.google.com/file/d/1uCqlX-MggWTPIn_xZxOwVTPiSWQxquLw/view?usp=drive_link)
 
 ***
 # Geology
