@@ -239,6 +239,8 @@ Based on user feedback and conversations with librarian colleagues, we are propo
 
 **In these cases the institutional instance of EMu IS the authority record for the work, and needs to hold enough information to accurately describe it.**
 
+- Legacy SI documentation
+[SIBibliography_redesign_writeup_for_external.pdf](https://github.com/fieldmuseum/EMu-Documentation/files/14828814/SIBibliography_redesign_writeup_for_external.pdf)
 
 
 ***
