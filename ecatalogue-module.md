@@ -33,6 +33,20 @@ Subclassed?: **Yes**
 In this module, Parent/Child Associations can reflect a whole item and its related sub-parts. A child record can inherit data from its parent and/or there may be logic that changes data, based on the presence of a parent/child attachment.
 Network Relationships can also reflect natural history relationships between separate items, to document [Darwin Core Resource Relationships](https://rs.gbif.org/extension/dwc/resource_relationship_2022-02-02.xml).
 
+***
+# STRUCTURAL CHANGES: Rationale
+## Reason(s) for Change Request: [Shared Collection and Custody tabs](https://drive.google.com/file/d/1InhmTkfLuCJw20x4qB0qq9yID3-r1ysX/view)- April 2024
+* To consolidate all the catalogue/catalog/primary etc. tabs and provide a single place and workflow to generate collection events
+
+### Status
+* Version 9
+* Funded - FMIT 
+* FMNH Specific customisation
+
+## Details
+Two new tabs that will replace all the others includes connections to the new counts and preps/parts fields.
+
+
 
 ***
 # STRUCTURAL CHANGES: Rationale
@@ -53,7 +67,6 @@ Associated with all count fields across all disciplines is the need to provide i
 * Version 5.1
 * Funded - In Test
 * FMNH Specific customisation
-
 
 ## Details: 
 The consolidated table is an extension of the existing multivalued table on the AllPreMTab. New fields have been added to the table to replace the existing:
