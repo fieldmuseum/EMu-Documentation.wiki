@@ -1,3 +1,7 @@
+# [Create a workflow to handle qr codes in exhibitions](https://github.com/fieldmuseum/EMu-Documentation/discussions/1048)
+
+***
+
 # [Archiving DatoCMS web content](https://docs.google.com/document/d/1gCluMt5nD_CbjHMfAoo5sp0IH0uVHfkBu-iK6Ufd4QM)
 
 *** 
