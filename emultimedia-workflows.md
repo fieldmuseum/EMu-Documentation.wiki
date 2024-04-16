@@ -26,6 +26,10 @@
 
 ***
 
+# [Create a workflow to handle qr codes in exhibitions](https://github.com/fieldmuseum/EMu-Documentation/discussions/1048)
+
+***
+
 # [How to Export Multimedia](https://github.com/fieldmuseum/EMu-Documentation/discussions/315)
 
 ***
