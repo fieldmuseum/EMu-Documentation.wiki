@@ -2,6 +2,9 @@
 
 1. **Pre-EMu multimedia checklist**
     * Do you have the media/files already? (Or are you about to create them?)
+    * Why is/was the media generated?
+      - Create an Event record to document purpose for the imaging/media project. This can document who generated the media, when, permits & funding, and associated catalog & other records.
+      - e.g. - [How to document a Research Project in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/365)
     * Does it belong to the Field Museum? Can we use & archive it?
       - Permissions should be obtained using the Field Museum Media Agreement [draft] if no other contract/license otherwise exists for Multimedia generated for a Field Museum project.
       - For related workflows, see [erights module documentation](https://github.com/fieldmuseum/EMu-Documentation/wiki/erights-module#faq--qa--issues--project)
