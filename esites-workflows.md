@@ -3,6 +3,7 @@
 * [...document Centroid lat lons](https://github.com/fieldmuseum/EMu-Documentation/discussions/310)
 * [...document no site information](https://github.com/fieldmuseum/EMu-Documentation/discussions/312)
 * [...Redact Locality and Lat/Long Data](https://github.com/fieldmuseum/EMu-Documentation/discussions/313)
+* [...How to Document Geologic Core Samples](https://github.com/fieldmuseum/EMu-Documentation/discussions/287)
 
 ***
 # [Location Record Identifiers](https://github.com/fieldmuseum/EMu-Documentation/discussions/311)
