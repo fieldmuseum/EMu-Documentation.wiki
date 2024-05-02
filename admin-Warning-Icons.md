@@ -1,5 +1,6 @@
 ## Other Museum's icon sets
 - [NHSIG Alert Icons Folder](https://drive.google.com/drive/folders/1RfT8-Hmumd1IeUAEdmP0bX3ocbqtXNxa?usp=share_link)
+- [Te Papa folder](https://drive.google.com/drive/folders/1d1P4kfwhEqalwyL13Sqz2giWVKWAGIzf?usp=drive_link)
 - [Yale Peabody](https://docs.google.com/spreadsheets/d/1YGj0dtrMhApuQMnq6_Oe6J8vua8IPQuk)
 - [CMH](https://docs.google.com/spreadsheets/d/1TtdlufM_lVyDOzj5jKhRTdAbrgadtzpG)
 
