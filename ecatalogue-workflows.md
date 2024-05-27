@@ -33,6 +33,7 @@
 - [Printing Barcode Labels](https://drive.google.com/file/d/1UK1vIOQDWEDTCSs1LzvRz_rrTAdoKJx8)
 - [Multimedia data entry standards - February 2018](https://drive.google.com/file/d/1WbWCGMooetatdFVzJ4Sq83OyiF_04A9R)
 - [Documenting Anthro Events - July 2016](https://drive.google.com/file/d/1-9azoGoG-VN-NlxocEM5ZV9cvUXgXBhK)
+- [Catalog Module Data Entry Guide for Anthropology](https://docs.google.com/document/d/1ibN5MrLSy-HcMSqJ4RUfdSfnGSSi3YDEEQtq0ttqh1E)
 
 # Repatriation
 - [Repatriation: How to Enter Tribe/Org Data in EMu](https://docs.google.com/document/d/1wbGxgzvIIrcOwoa_dk60hC94THdli6Pr00vUEzGYcvU)
