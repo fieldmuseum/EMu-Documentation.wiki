@@ -98,7 +98,7 @@ Please contact the Exhibitions Registrar if you have any questions regarding the
 - <a href="https://docs.google.com/document/d/1jSBdsNMUUht6El2lu-0JFKBPtBClVK6P">Insects Transactions Module [DOC]</a>
 - <a href="https://drive.google.com/file/d/1_hUfzhwRV0y-B1ibKSPVQ85tYQMvH1md">Insects Imaging Guidelines [PDF]</a> J. Boone, author
 - <a href="https://docs.google.com/document/d/1zIVSBi0aEEv7jpzS6Co0hLbbv_KFjenc">Final Draft Catalog for Insects [DOC]</a> – Version 4.2 [3/2/2006] (does not include Taxonomy, Sites, Collection Events, Parties, Bibliography modules / metadata)
-- [INSECTS_Manual_for_Data_Entry_Formatted.pdf](https://github.com/fieldmuseum/EMu-Documentation/files/15458265/INSECTS_Manual_for_Data_Entry_Formatted.pdf)
+- [Manual for Data Entry Formatted - pdf](https://drive.google.com/file/d/1ChkyOLZ-LwwTpyrYeNMnTaP-g257LaBu/view)
 
 
 ## Invertebrates
