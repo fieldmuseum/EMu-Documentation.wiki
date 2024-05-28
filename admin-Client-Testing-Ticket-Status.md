@@ -24,7 +24,8 @@
 ***
 
 ## FIXED in version 9
-| Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
+| Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | [FMNH-451](https://jira.axiell.com/browse/FMNH-451) | estandards | FMNH: v9 estandards - exports with CSV filters throw errors | v9 | Jira ticket | KW | 22-May-2024 | FIXED |
 
 ***
