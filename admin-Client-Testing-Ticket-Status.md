@@ -15,9 +15,17 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | IN00200888 | esites | FMNH: esites Update summarydata | v9 | Zendesk ticket | SG | 11-Dec-2023 | SUBMITTED |
 | [FMNH-450](https://jira.axiell.com/browse/FMNH-450) | estandards | FMNH: v9 estandards - problems inserting new 'Standard'-type record | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
-| [FMNH-451](https://jira.axiell.com/browse/FMNH-451) | estandards | FMNH: v9 estandards - exports with CSV filters throw errors | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
 | [FMNH-452](https://jira.axiell.com/browse/FMNH-452) | estandards | FMNH: v9 estandards AllNteTab - attachment fields broken | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
 | [FMNH-453](https://jira.axiell.com/browse/FMNH-453) | estandards | FMNH: v9 estandards QryNteTab - NteType_tab missing lookup-button | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
+| [FMNH-454](https://jira.axiell.com/browse/FMNH-454) | estandards | FMNH: v9 estandards - Defining keys for Standards exports | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
+| [FMNH-455](https://jira.axiell.com/browse/FMNH-455) | estandards | FMNH: v9 estandards - Defining column order for exported Standards | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
+| [FMNH-456](https://jira.axiell.com/browse/FMNH-456) | etaxonomy | FMNH: v9 etaxonomy - Traits table Import problem - TraitID | v9 | Jira ticket | KW | 28-May-2024 | SUBMITTED |
+
+***
+
+## FIXED in version 9
+| Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
+| [FMNH-451](https://jira.axiell.com/browse/FMNH-451) | estandards | FMNH: v9 estandards - exports with CSV filters throw errors | v9 | Jira ticket | KW | 22-May-2024 | FIXED |
 
 ***
 
@@ -130,7 +138,7 @@
 # DEPLOYED
 | Ticket  | Table | Axiell status | Description | Notes | Tester | Date Last Mod | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [FMNH-19](https://jira.axiell.com/browse/FMNH-19) | ecatalogue | DEPLOYED | FMNHL: Duplicate multimedia attachments | Delivered to test environment on Nov 16, 2020. | SG | 21-aug-2023 | deployed |
+| [FMNH-19](https://jira.axiell.com/browse/FMNH-19) | ecatalogue | DEPLOYED | FMNH: Duplicate multimedia attachments | Delivered to test environment on Nov 16, 2020. | SG | 21-aug-2023 | deployed |
 | [FMNH-206](https://jira.axiell.com/browse/FMNH-206) | efmnhrepatriation | DEPLOYED | FMNH - problem in VisVisitSummary (efmnhrepatriation) add scroll | Delivered to test environment on Nov 16, 2020. | SG | 21-aug-2023 | deployed |
 | [FMNH-205](https://jira.axiell.com/browse/FMNH-205) | efmnhrepatriation  | DEPLOYED | FMNH - ResVisitDescription0 wrap text | This looks good in live in v5.1.(2012281) | KW | 06-feb-2021 | DEPLOYED |
 | [FMNH-207](https://jira.axiell.com/browse/FMNH-207) | efmnhrepatriation  | DEPLOYED | FMNH - button display problem on AllObjTab (efmnhrepatriation) | Thanks – This looks good in 5.1(2012281) | KW | 06-feb-2021 | DEPLOYED |
