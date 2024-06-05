@@ -76,7 +76,9 @@ Anthropology/Geology method shown here:
 - - In Transactions record/s, can attach each catalog record (representing a single duplicate), e.g., 
 
 > On the “Objects U” tab, enter data in a row for the Duplicate sent out to the other repository. (No catalogue record will actually be attached, but each row represents 1 duplicate)
+
 > On the “Objects”, the FMNH catalogue record for our own record will be attached with documentation that it is not loaned/sent out, but is a duplicate of what was sent out
+
 > In the catalogue record, the data for “how many” duplicates are “where” can be auto-built from that Transaction record
 
 - Action -- wants to keep seeing # of duplicates remaining at the Field Museum
