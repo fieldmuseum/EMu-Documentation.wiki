@@ -4,7 +4,7 @@
 # Media Creation & Assignment Agreement
 All Outgoing Loans will have a “Media Creation & Assignment Agreement” document that should be signed and returned either by email (as a pdf) or snail mail.  A PDF of that signed document should be uploaded to a Multimedia record, and attached to a Rights record.  The Rights record should overwrite the blank “Media Creation & Assignment Agreement” form attachment to the Transaction record in the “Right Details” (AccRightsDetailsRef_tab) field.
 
-[[See Post Development Workflows for future data entry steps.](https://docs.google.com/document/d/19g6UjzGb8RhBconr8wT7EXr1HzKf6dKxfDeGczZ8PCc/edit#heading=h.rt5qpmqpax0d)]
+[[See Post Development Workflows for future data entry steps.]
 **Used By: All**
 
 1. Print loan forms (including MCAA erights irn 743)
