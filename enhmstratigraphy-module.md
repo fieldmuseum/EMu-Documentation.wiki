@@ -145,7 +145,7 @@ AbsFrom_tab[first value] + “, “ + AbsErrorsFrom_tab[first value] + “, “ 
 * Collaboration FMNH/MPM customisation
 
 ## Details
-* Updated other stratigraphy tab
+* Updated other stratigraphy tab to include sequence stratigraphy field see [issue](https://github.com/fieldmuseum/EMu-Documentation/issues/834)
 
 *** 
 
