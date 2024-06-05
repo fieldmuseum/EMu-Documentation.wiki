@@ -1,7 +1,7 @@
 # [Transactions Module Workflows](https://docs.google.com/document/d/10FdbQELlOx6Y_yEZs_0vABY_C6BM9ZBfzXkt4Diw-Yo)
 - [Documenting Addresses in Accession records](https://docs.google.com/document/d/10FdbQELlOx6Y_yEZs_0vABY_C6BM9ZBfzXkt4Diw-Yo/edit#heading=h.nzm6e0s53lw9)
 
-# Workflow title: Media Creation & Assignment Agreement
+# Media Creation & Assignment Agreement
 All Outgoing Loans will have a “Media Creation & Assignment Agreement” document that should be signed and returned either by email (as a pdf) or snail mail.  A PDF of that signed document should be uploaded to a Multimedia record, and attached to a Rights record.  The Rights record should overwrite the blank “Media Creation & Assignment Agreement” form attachment to the Transaction record in the “Right Details” (AccRightsDetailsRef_tab) field.
 
 [[See Post Development Workflows for future data entry steps.](https://docs.google.com/document/d/19g6UjzGb8RhBconr8wT7EXr1HzKf6dKxfDeGczZ8PCc/edit#heading=h.rt5qpmqpax0d)]
@@ -18,18 +18,18 @@ Used By: All
 - If the signed MCAA has NOT been altered ie the creator accepts CC-BY-NC then the default multimedia rights attachment (erights irn 46) is all that is needed on any resulting multimedia records.
 
 
-# Workflow title: Specimen Transaction Manual
+# Specimen Transaction Manual
 Used By: Insects
 Locations: http://intranet.fieldmuseum.org/emu/node/6289 and \\Filer01\se\Collections\Anthropology\Policies and Procedures\Collection_Area_Procedures
 Insect Collections Standards: \filer01\SE\Collections\Zoology\Insects\Insect Collection\INS_Trans\Specimen_Transaction_Manual
 In Use? Yes, but will need updating
 
-# Workflow title: loans EMu cheatsheet
+# loans EMu cheatsheet
 Used By: Anthro
 Location (URL): \\Filer01\se\Collections\Anthropology\Registration\Loans
 In Use?: Yes, but will need updating
 
-# Workflow title: Botany
+# Botany
 Used by: Botany 
 Process: Collections Managers create groups of catalogued and barcoded specimens for Botany Loans to use in the transactions record. Action center with start to do the same.
 
