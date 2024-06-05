@@ -1,4 +1,9 @@
 # General 
+## If you need to document that an event has taken place in multiple locations.
+Create the appropriate elocations records and attach them to the Venue field on the Venue tab and include dates as as needed. See [issue 57](https://github.com/fieldmuseum/EMu-Documentation/issues/557)
+
+***
+
 ## Where to attach rights records to an event
 When you need to attach one or more rights records to an event create a group and attach the group to the Associted Records field on the Event2 Tab
 
