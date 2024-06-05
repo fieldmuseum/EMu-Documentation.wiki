@@ -1,4 +1,9 @@
 # General 
+## Where to attach rights records to an event
+When you need to attach one or more rights records to an event create a group and attach the group to the Associted Records field on the Event2 Tab
+
+***
+
 ## [EMu and ArcGIS at the Field Museum](https://github.com/fieldmuseum/EMu-Documentation/discussions/634)
 googledoc
 
