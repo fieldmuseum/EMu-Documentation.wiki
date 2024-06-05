@@ -45,16 +45,40 @@ Network; There are attachments to records of the same module (but different acti
 
 ## Fields
 ### Mandatory
-* 
+* SumDepartment
+* AccCatalogue
+* SumAction
+* AccAccessionNo if SumAction contains “Accession”
+* AccAccessionType if SumAction contains “Accession”
+* TraDirection if SumAction contains “Loan”
+* Purpose (new field) if SumAction contains “Loan”
+* TraInvoiceNo - Invoice #/Invoice/Loan # if SumAction contains “Loan”
+* TraTransactionType - Transaction Type if SumAction contains “Loan”
+* LoaStatus - if SumAction contains “Loan”
+
 ### Unique
 * 
 ### Ditto Skip
 *
-### Insert Deafults
-*
+### Insert Defaults
+SumDepartment and AccCatalogue should be auto-filled dependent on the user group (no changes requested)
+* If a value is entered in AccPurchasePrice, AccPurchasePriceCurrency = USD
+* If a value is entered in AccValue, AccCurrency = USD
+* If a value is entered in MovInsurance, MovTotalInsuranceCurrency = USD
+* If a value is entered in MovTotalCost, MovTotalCostCurrency = USD
+
 ### Query Defaults
+SumDepartment and AccCatalogue should be auto-filled in dependent on the user group
 
 ***
+
+## Record Security
+### General Statement
+
+Each record should be affiliated with a Security Department which has primary edit responsibility for the record but records should be shared as read-only by all Security Groups.
+The exception is the Purchase Price and Value fields, where only groups that have creation and edit rights can view. 
+
+*** 
 
 ## Software Dependencies
 *
