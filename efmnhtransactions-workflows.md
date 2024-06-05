@@ -42,3 +42,30 @@ Process: Collections Managers create groups of catalogued and barcoded specimens
 - Fill in the other fields where appropriate (for use by is our Researcher, Due date is the date the loan is due back at the loaning institution, etc.)
 - Record objects in the Objects (U) tab (in fact, this is what that tab was designed to record and nothing else.)
 - Use Task tab to send a reminder email to researcher who borrowed the specimens/objects of the upcoming return due.
+
+# Loans to FMNH Exhibitions
+- Along with the events record, the Department field on the Security tab must also have Exhibitions. http://intranet.fieldmuseum.org/emu/node/6289
+
+
+# Valuations
+**Used by: Everyone with a loan to Exhibitions**
+
+Process:When are values required? Whenever something goes on exhibition but otherwise not needed. 
+
+- Who enters them? Exhibitions will liaise with the catalogue collection to create the actual valuation record and then attach the catalogue record to it. 
+- Suggested contacts for how to determine these:
+- - Zoology - Alan Resetar (may have documentation)
+- - Geology - Jim Holstein
+- - Anthropology - Lauren Hancock
+- - Exhibitions - Mary Cochran / Chris McGarrity
+
+Anthropology/Geology method shown here:
+
+
+
+
+
+
+
+
+
