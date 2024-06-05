@@ -60,7 +60,27 @@ Process:When are values required? Whenever something goes on exhibition but othe
 - - Exhibitions - Mary Cochran / Chris McGarrity
 
 Anthropology/Geology method shown here:
+![workflow](https://github.com/fieldmuseum/EMu-Documentation/assets/702709/6aa06c1e-879f-42ff-95ed-7bb429808f04)
 
+# Botany Duplicates locations
+
+**Number of Duplicates **(ObjNumberOfDuplicates)
+- Where does Cryptogams record Duplicates?
+
+> MO - 1
+> NY - 1
+> BM - 1
+
+- For Lichens: Botany/Wyatt currently makes separate records for duplicates & indicate repository.
+- For other Botany areas, record # of duplicates all in 1 catalogue record, but don’t currently indicate where
+- - In Transactions record/s, can attach each catalog record (representing a single duplicate), e.g., 
+
+> On the “Objects U” tab, enter data in a row for the Duplicate sent out to the other repository. (No catalogue record will actually be attached, but each row represents 1 duplicate)
+> On the “Objects”, the FMNH catalogue record for our own record will be attached with documentation that it is not loaned/sent out, but is a duplicate of what was sent out
+> In the catalogue record, the data for “how many” duplicates are “where” can be auto-built from that Transaction record
+
+- Action -- wants to keep seeing # of duplicates remaining at the Field Museum
+This can be calculated from attached transaction (total # duplicates - # rows in the transaction)
 
 
 
