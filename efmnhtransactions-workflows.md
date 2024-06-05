@@ -1,1 +1,2 @@
-# [Transactions Module Worflows](https://docs.google.com/document/d/10FdbQELlOx6Y_yEZs_0vABY_C6BM9ZBfzXkt4Diw-Yo)
+# [Transactions Module Workflows](https://docs.google.com/document/d/10FdbQELlOx6Y_yEZs_0vABY_C6BM9ZBfzXkt4Diw-Yo)
+- [Documenting Addresses in Accession records](https://docs.google.com/document/d/10FdbQELlOx6Y_yEZs_0vABY_C6BM9ZBfzXkt4Diw-Yo/edit#heading=h.nzm6e0s53lw9)
