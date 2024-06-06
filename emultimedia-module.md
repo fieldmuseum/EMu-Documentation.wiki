@@ -44,6 +44,13 @@ Multimedia records can have hierarchical (parent/child) structure for derivative
 * DetMediaRightsRef [Rights]
 * Multimedia [Multimedia or Supplementary_tab]: At least one must not be null by 1 week from insert date (See decision under topic 6.)
 
+### SecDepartment Values
+* Embargoed
+* NC Only
+* Non-FMNH
+* Requires Approval
+* Restricted
+
 ### Unique Fields
 * ChaMd5Sum [Checksum]: (prevents upload of duplicate files as main multimedia)
 * AdmGUIDValue_tab; AdmGUIDIsPreferred_tab 
