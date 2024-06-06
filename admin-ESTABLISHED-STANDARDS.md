@@ -7,11 +7,13 @@
 
 | module | Value | Description |
 | --- | --- | --- |
-| emultimedia | Embargoed | | 
-| emultimedia | NC Only | | 
-| emultimedia | Non-FMNH | | 
-| emultimedia | Requires Approval | | 
-| emultimedia | Restricted | | 
+| emultimedia | Active | The default value in Multimedia (as of 2021) |
+| emultimedia | Embargoed | Indicates that the Multimedia record needs to remain unpublished for some amount of time.  (See the record's Tasks tab and/or associated Event record/s for further information.) | 
+| emultimedia | NC Only |  Indicates that the record contains images/media of non-FMNH individuals (those who are not working/volunteering for the museum), but without any corresponding signed release forms. Therefore, even if the museum holds the copyright, commercial use is not permitted.   | 
+| emultimedia | Non-FMNH | Indicates that the record contains files whose copyright is not held by the FMNH. Users need to check that they are following the media's licensed/permitted use -- e.g., include proper attribution and do not use an image in any promotional brochures if the copyright holder applied a "CC BY-NC" license. | 
+| emultimedia | Requires Approval | If someone requests permission to use a particular photo, their request must first be approved. The approval process should be documented in a Consultation 'Photo Request' record. | 
+| emultimedia | Restricted | Indicates that re-use of a photo is generally restricted, and no specific approval process is defined. | 
+| Retired | emultimedia | In Photo Archives, if there is a duplicate in the Associations tab, the duplicate's ID number is Retired in the Record Status. 7/12/2021 Nina Cummings | 
 
 ## Contributor Role
 ### ebibliography; emultimedia
