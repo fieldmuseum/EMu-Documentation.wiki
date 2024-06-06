@@ -44,7 +44,7 @@ Multimedia records can have hierarchical (parent/child) structure for derivative
 * DetMediaRightsRef [Rights]
 * Multimedia [Multimedia or Supplementary_tab]: At least one must not be null by 1 week from insert date (See decision under topic 6.)
 
-### SecDepartment Values
+### Security Record Status
 * [Values](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#security-record-status)
 
 ### Unique Fields
