@@ -1,4 +1,4 @@
-# [FAQ](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/faqs?discussions_q=category%3AFAQs+label%3Aetaxonomy) | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aetaxonomy++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aetaxonomy) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/9) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/etaxonomy) 
+# [FAQ](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/faqs?discussions_q=category%3AFAQs+label%3Aetaxonomy) | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aetaxonomy++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aetaxonomy)/[_closed_](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+label%3Aetaxonomy+is%3Aclosed)  | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/9) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/etaxonomy) 
 
 # Pending Structural Changes : Yes
 
