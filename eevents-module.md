@@ -86,7 +86,7 @@ Subclassed?: **Yes**
 * EveEventDescription 
 * DatCommencementDate
 ### SecDepartment Values
-* [CANCELLED - Indicates that an exhibition was initiaited but then was subsequently cancelled.](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#security-record-status)
+* * [Values](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#security-record-status)
 ### Unique
 * 
 ### Ditto Skip
