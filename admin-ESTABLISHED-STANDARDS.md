@@ -7,6 +7,7 @@
 
 | module | Value | Description |
 | --- | --- | --- |
+| eevents | CANCELLED | Indicates that an exhibition was initiaited/requested but then was subsequently cancelled. |
 | emultimedia | Active | The default value in Multimedia (as of 2021) |
 | emultimedia | Embargoed | Indicates that the Multimedia record needs to remain unpublished for some amount of time.  (See the record's Tasks tab and/or associated Event record/s for further information.) | 
 | emultimedia | NC Only |  Indicates that the record contains images/media of non-FMNH individuals (those who are not working/volunteering for the museum), but without any corresponding signed release forms. Therefore, even if the museum holds the copyright, commercial use is not permitted.   | 
