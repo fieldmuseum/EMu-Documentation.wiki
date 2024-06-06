@@ -13,7 +13,7 @@
 | emultimedia | Non-FMNH | Indicates that the record contains files whose copyright is not held by the FMNH. Users need to check that they are following the media's licensed/permitted use -- e.g., include proper attribution and do not use an image in any promotional brochures if the copyright holder applied a "CC BY-NC" license. | 
 | emultimedia | Requires Approval | If someone requests permission to use a particular photo, their request must first be approved. The approval process should be documented in a Consultation 'Photo Request' record. | 
 | emultimedia | Restricted | Indicates that re-use of a photo is generally restricted, and no specific approval process is defined. | 
-| Retired | emultimedia | In Photo Archives, if there is a duplicate in the Associations tab, the duplicate's ID number is Retired in the Record Status. 7/12/2021 Nina Cummings | 
+| emultimedia | Retired  | In Photo Archives, if there is a duplicate in the Associations tab, the duplicate's ID number is Retired in the Record Status. 7/12/2021 Nina Cummings | 
 
 ## Contributor Role
 ### ebibliography; emultimedia
