@@ -85,8 +85,9 @@ Subclassed?: **Yes**
 * EveTypeOfEvent 
 * EveEventDescription 
 * DatCommencementDate
-### SecDepartment Values
-* * [Values](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#security-record-status)
+
+### Security Record Status
+* [Values](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#security-record-status)
 ### Unique
 * 
 ### Ditto Skip
