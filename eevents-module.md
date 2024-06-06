@@ -90,7 +90,7 @@ Subclassed?: **Yes**
 * 
 ### Ditto Skip
 *
-### Insert Deafults
+### Insert Defaults
 *
 ### Query Defaults
 
