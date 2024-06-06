@@ -5,6 +5,13 @@
 
 ## Security Record Status
 
+| module | Value | Description |
+| --- | --- | --- |
+| emultimedia | Embargoed | | 
+| emultimedia | NC Only | | 
+| emultimedia | Non-FMNH | | 
+| emultimedia | Requires Approval | | 
+| emultimedia | Restricted | | 
 
 ## Contributor Role
 ### ebibliography; emultimedia
