@@ -3,6 +3,9 @@
 * [Why we think it's a good idea](https://db.fieldmuseum.org/)
 * [Use of Collections Data and Images at the Field Museum](https://www.fieldmuseum.org/science/research/use-collections-data-and-images)
 
+## Security Record Status
+
+
 ## Contributor Role
 ### ebibliography; emultimedia
 We limit these to values in the Dublin Core role list/definitions. 
