@@ -17,7 +17,7 @@ For more information on the rights and permissions pertaining to the data and in
 To learn more about data management at at the Field Museum refer to the [Technology Department Data Management](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-DATA-MANAGEMENT) documentation.
 
 ## EMu and the web at the Field Museum
-**Field Museum web properties that serve data from EMu can be found at:** [emudata.fieldmuseum.org](https://emudata.fieldmuseum.org)
+- A list of Field Museum web properties that serve data from EMu can be found at: [emudata.fieldmuseum.org](https://emudata.fieldmuseum.org)
 
 
 ## IPT at the Field Museum
