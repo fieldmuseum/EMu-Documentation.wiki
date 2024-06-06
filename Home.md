@@ -11,12 +11,12 @@ The EMu-Documentation wiki is a place for us to share development and structural
 - [Current status](https://github.com/fieldmuseum/EMu-Documentation/issues/995)
 
 
-### Rights and Permissions
+## Rights and Permissions
 For more information on the rights and permissions pertaining to the data and information held within the Field Museum's collections management system (EMu) please take a look our [Use of Collections Data and Images](https://www.fieldmuseum.org/science/research/use-collections-data-and-images) page.
 
 To learn more about data management at at the Field Museum refer to the [Technology Department Data Management](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-DATA-MANAGEMENT) documentation.
 
-#### EMu and the web at the Field Museum
+## EMu and the web at the Field Museum
 **Field Museum web properties that serve data from EMu can be found at:** [emudata.fieldmuseum.org](https://emudata.fieldmuseum.org)
 
 
