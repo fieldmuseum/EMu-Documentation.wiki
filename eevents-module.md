@@ -85,7 +85,8 @@ Subclassed?: **Yes**
 * EveTypeOfEvent 
 * EveEventDescription 
 * DatCommencementDate
-
+### SecDepartment Values
+* CANCELLED - Indicates that an exhibition was initiaited but then was subsequently cancelled.
 ### Unique
 * 
 ### Ditto Skip
