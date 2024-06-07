@@ -91,8 +91,19 @@ If ColDateVisited NOT= ColDateVisitedFrom
 	e.g.(2900121) - Sagástegui Alva [14929]; 28 Jul 1993 - South America, Peru, Cajamarca
 
 ***
-
 # STRUCTURAL CHANGES - Rationale (Most recent first)
+
+## Reason(s) for Change Request [[See ectalogue development](https://github.com/fieldmuseum/EMu-Documentation/wiki/ecatalogue-module#reasons-for-change-request-shared-collection-and-custody-tabs--april-2024)]
+### Status
+* Version v9
+* Funded - [IT]
+* FMNH Specific customisation
+
+## Details
+* ecatalogue development to cleanup and rationalise the autogeneration of collection events from the catalogue across all departments.
+
+***
+
 ## Reason(s) for Change Request [[version 3](https://drive.google.com/drive/u/0/folders/1LP_UVmb2uiXHzT6rhaTzPqnRJMNNQVkw)]
 ### Status
 * Version 5.1
