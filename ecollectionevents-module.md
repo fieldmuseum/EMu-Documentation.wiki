@@ -93,7 +93,7 @@ If ColDateVisited NOT= ColDateVisitedFrom
 ***
 # STRUCTURAL CHANGES - Rationale (Most recent first)
 
-## Reason(s) for Change Request [[See ectalogue development](https://github.com/fieldmuseum/EMu-Documentation/wiki/ecatalogue-module#reasons-for-change-request-shared-collection-and-custody-tabs--april-2024)]
+## Reason(s) for Change Request [[See ecatalogue collection tab development](https://github.com/fieldmuseum/EMu-Documentation/wiki/ecatalogue-module#reasons-for-change-request-shared-collection-and-custody-tabs--april-2024)]
 ### Status
 * Version v9
 * Funded - [IT]
