@@ -90,6 +90,30 @@ The exception is the Purchase Price and Value fields, where only groups that hav
 *
 
 ***
+## Summary String(s)
+Requests and updates to the summary string should be submitted as issues and tagged `eparties`. When approved they should be documented in structural changes.
+
+### Default:
+Department prefix + “-” + irn
+
+### Action (SumAction)
+#### WHERE SumAction CONTAINS Loan or Transaction or Deaccession
+Summary String = SumDepartment prefix + “-” + TraInvoiceNo + “: “ + (SumAction - Department -  “-”) + “: “ + TraDateProcessed + “ : “ TraContactPerson_tab + “ for “ + TraForUseBy_tab + “ : “ + DatLoanClosedDate + “: “ + LoaStatus
+
+IF SumDepartment = Anthropology
+
+ + [TraPrintedNotes]
+
+> e.g. (irn 55695 Z-50162) : Transaction : 04 May 2016 : P. J. Makovicky, The Field Museum - Geology Division, for S. Baumgartner : 01 Mar 2017: Closed)
+
+> e.g. (irn 63973) A-3668 : 25 Sep 2017 : University of Chicago - Oriental Institute ["The Book of the Dead: Becoming God in Ancient Egypt," 10/1/17 - 3/31/18]
+
+
+
+
+
+
+***
 
 # STRUCTURAL CHANGES - Rationale
 ## Reason(s) for Change Request [version 3]
