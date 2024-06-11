@@ -103,9 +103,24 @@ Summary String = SumDepartment prefix + “-” + TraInvoiceNo + “: “ + (Sum
 IF SumDepartment = Anthropology + [TraPrintedNotes]
 
 	e.g. (irn 55695 Z-50162) : Transaction : 04 May 2016 : P. J. Makovicky, The Field Museum - Geology Division, for S. Baumgartner : 01 Mar 2017: Closed)
-
 	e.g. (irn 63973) A-3668 : 25 Sep 2017 : University of Chicago - Oriental Institute ["The Book of the Dead: Becoming God in Ancient Egypt," 10/1/17 - 3/31/18]
 
+
+#### WHERE SumAction CONTAINS Accession 
+SumDepartment prefix + “-” + AccAccessionNo + “:” + AccAccessionType + “:” + AccDateAccessioned + “-” + AccReceivedFrom_tab + (Received from) 
+
+IF SumDepartment = Anthropology + “:” AccCollector_tab + (Collector) {limit to first collector in list only}
+
+	e.g. (irn 25323) Z-11877 : Accession : Museum Collected : 08 January 1959 : Emmet R. Blake : Chicago Natural History Museum)
+	e.g. (irn 63707) A-4460 : Purchase : 29 Dec 2016 : Bunky Echo-Hawk (Received from) : A. Wali :Field Museum of Natural History (Collector)
+
+#### WHERE SumAction CONTAINS Acquisition
+SumDepartment prefix + “-” + LoaOtherInstitutionNo + “:” + AccAccessionType + “:” + AccDateAccessioned + “-” + AccReceivedFrom_tab + (Received from) 
+
+IF SumDepartment = Anthropology + “:” AccCollector_tab + (Collector) {limit to first collector in list only}
+
+	e.g. (irn 25323) Z-11877 : Accession : Museum Collected : 08 January 1959 : Emmet R. Blake : Chicago Natural History Museum)
+	e.g. (irn 63707) A-4460 : Purchase : 29 Dec 2016 : Bunky Echo-Hawk (Received from) : A. Wali :Field Museum of Natural History (Collector)
 
 
 
