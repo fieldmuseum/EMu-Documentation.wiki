@@ -1,5 +1,7 @@
 # [FAQ](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/faqs?discussions_q=category%3AFAQs+label%3Aebibliography) | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aebibliography++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aebibliography)/[_closed_](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+label%3Aebibliography+is%3Aclosed) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/6) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/ebibliography) 
 
+# [Workflows](https://github.com/fieldmuseum/EMu-Documentation/wiki/ebibliography-workflows)
+
 # What does an ebibliography record represent? 
 A record in the Bibliography module represents a single published (or publishable) resource. If it is not directly attached to any other module it should be related in some way to our collections via a project.
 
