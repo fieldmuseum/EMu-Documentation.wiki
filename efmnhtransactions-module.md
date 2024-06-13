@@ -148,7 +148,7 @@ IF SumDepartment = Anthropology + “:” AccCollector_tab + (Collector) {limit 
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
 
 ### Status
-* Submitted for quote (June 2024)
+* Submitted for quote (13 June 2024)
 
 ## Details
 * Consolidate feature set, functionality and links for all departments. Expand for use by Exhibitions department
