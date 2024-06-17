@@ -281,6 +281,16 @@ https://vocab.org/aiiso/
 
 ## [ALL esites STANDARD ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3ASTANDARD+label%3Aesites+)
 
+## Working Group data decisions
+### New Zealand 
+- [DECISIONS](https://github.com/fieldmuseum/EMu-Documentation/issues/571)
+### Caribbean Islands 
+- [DECISIONS](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
+#### Barbados
+- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/46)
+### Karelia [DECISION]
+- (https://github.com/fieldmuseum/EMu-Documentation/issues/47)
+
 ## LMA's - Human-constructed areas
 
 DECISION: [Nov 2021](https://github.com/fieldmuseum/EMu-Documentation/issues/55) These will have a rank = “LMA” which stands for Land Management Area. 
