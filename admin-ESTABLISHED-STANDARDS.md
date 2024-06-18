@@ -244,12 +244,9 @@ examples: Chicago, IL;  Paris, France.
 
 Only when multiple (more than 2) individuals are unknown should the “et al.” Party record (irn 5645) be attached in collector, author or other party-attachment fields.
 
-
-
 ## Names with articles (e.g., “Thaís de Agostini”)
 
 Make sure the article is in the Last Name field (e.g., irn 205778)
-
 
 ## Recording people when no name is given (non-name records)
 
@@ -300,14 +297,39 @@ DECISION: [Nov 2021](https://github.com/fieldmuseum/EMu-Documentation/issues/55)
 
 - If the park crosses political divisions then the parent should follow the rules for documenting [uncertainty](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#uncertainty)
 
-## Standard Country Names
+## Country level records
+
+### Countries in one or more continents
+When the political boundaries of a country validly cross one or more continents it is acceptable to have multiple country level records. Examples include:
+
+- United States of America 1) Oceania/Pacific 2) North America
+- Turkey 1) Asia 2) Europe
+- Russia 1) Asia 2) Europe
+
+### Standard Country Names
 
 All collections will use the ISO 3166 Country Names list (https://www.iso.org/iso-3166-country-codes.html; Search https://www.iso.org/obp/ui/#search) in the political hierarchy of all esites records country names. The official 2-letter code will be included in all Country records based on this value.
 
 - See Also “Documenting synonyms and historical names” for information on how to handle names not found in this list.
 
-### [Established Political and Island Hierarchies](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3Aesites+label%3ASTANDARD)
-* [West Indies hierarchy](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
+### Country codes
+https://www.iso.org/iso-3166-country-codes.html
+
+UN Ocean Data Standards Volume 1: Recommendation to Adopt ISO 3166-1 and 3166-3 Country Codes as the Standard for Identifying Countries in Oceanographic Data Exchange
+
+### Use of the word “The” in a country name
+Unless it helps to disambiguate two country names then we will NOT include “The” in the name (at the beginning or end). So for example the country level record for “The Bahamas” will say “Bahamas”.
+
+Specific discussions where the rule may be reversed are documented here: https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA  
+
+See [#51](https://github.com/fieldmuseum/EMu-Documentation/issues/51) for discussion
+
+
+
+
+## [Established Political and Island Hierarchies](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3Aesites+label%3ASTANDARD)
+
+### [West Indies hierarchy](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
 
 ## Precise Localities
 These are transliterations of the verbatim locality strings that have been cleaned and standardised:
@@ -351,13 +373,6 @@ Where there is a measurement of distance in the locality string put the distance
 #### Geographic Ranks 
 Should not be abbreviated. They should also not be entered into the state or county fields e.g. “Cook” not “Cook Co.”
 
-#### Use of the word “The” in a country name
-Unless it helps to disambiguate two country names then we will NOT include “The” in the name (at the beginning or end). So for example the country level record for “The Bahamas” will say “Bahamas”.
-
-Specific discussions where the rule may be reversed are documented here: https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA  
-
-See [#51](https://github.com/fieldmuseum/EMu-Documentation/issues/51) for discussion
-
 ## Continent names and codes
 https://planetarynames.wr.usgs.gov/Abbreviations
 
@@ -383,11 +398,6 @@ Valid options:
 * Indian
 * Arctic
 * Southern
-
-## Country codes
-https://www.iso.org/iso-3166-country-codes.html
-
-UN Ocean Data Standards Volume 1: Recommendation to Adopt ISO 3166-1 and 3166-3 Country Codes as the Standard for Identifying Countries in Oceanographic Data Exchange
 
 ## City lists
 http://www.unece.org/fileadmin/DAM/cefact/locode/usa.htm
@@ -429,7 +439,6 @@ https://docs.gbif-uat.org/georeferencing-best-practices/1.0/en/
 
 **Collector Assigned**
 - At the 13 December EMu User group meeting it was agreed that the phrase "Collector Assigned" would be used when a georeference was acquired from the actual collector (either because it is written on the label or was found in a collection/field notebook).
-
 
 ## How to document dual place names
 Some place names are in two languages that have equal status. For example [some official place names in New Zealand are dual names](https://enwik.org/dict/List_of_dual_place_names_in_New_Zealand), incorporating both the original Māori place names and the English names given since European settlement, incorporating both the original Māori place names and the English names given since European settlement.
