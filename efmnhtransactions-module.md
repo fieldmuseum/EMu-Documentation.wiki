@@ -143,7 +143,7 @@ IF SumDepartment = Anthropology + “:” AccCollector_tab + (Collector) {limit 
 ***
 
 # STRUCTURAL CHANGES - Rationale
-## Reason(s) for Change Request [version 5](https://github.com/user-attachments/files/15825484/Standards_Structural_Changes_Doc_efmnhtransactions_v5.pdf)
+## Reason(s) for Change Request [version 5a](https://drive.google.com/file/d/1TT_aDnVv4TV66SelbIY4220EPtHXU7YU/view?usp=drive_link)
 
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
 
