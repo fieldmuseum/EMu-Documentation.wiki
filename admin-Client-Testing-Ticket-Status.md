@@ -20,8 +20,20 @@
 | [FMNH-454](https://jira.axiell.com/browse/FMNH-454) | estandards | FMNH: v9 estandards - Defining keys for Standards exports | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
 | [FMNH-455](https://jira.axiell.com/browse/FMNH-455) | estandards | FMNH: v9 estandards - Defining column order for exported Standards | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
 | [FMNH-456](https://jira.axiell.com/browse/FMNH-456) | etaxonomy | FMNH: v9 etaxonomy - Traits table Import problem - TraitID | v9 | Jira ticket | KW | 28-May-2024 | SUBMITTED |
-| [FMNH-457](https://jira.axiell.com/browse/FMNH-457) | ecatalogue | FMNH: v9 ecatalogue - Date fields missing calendar icons | v9 | Jira Ticket | JJ | 06-Jun-2024 | SUBMITTED | 
-
+| [FMNH-457](https://jira.axiell.com/browse/FMNH-457) | ecatalogue | FMNH: v9 ecatalogue - Date fields missing calendar icons | v9 | Jira Ticket | JJ | 04-Jun-2024 | SUBMITTED | 
+| [FMNH-458](https://jira.axiell.com/browse/FMNH-458) | ecatalogue | FMNH: v9 ecatalogue -Tabs with fields that have misaligned field labels. | v9 | Jira Ticket | JJ | 04-Jun-2024 | SUBMITTED | 
+| [FMNH-459](https://jira.axiell.com/browse/FMNH-459) | ecatalogue | FMNH-459	FMNH: v9 ecatalogue - Tabs with resizing issues | v9 | Jira Ticket | JJ | 04-Jun-2024 | SUBMITTED | 
+| [FMNH-460](https://jira.axiell.com/browse/FMNH-460) | ecatalogue | FMNH: v9 ecatalogue - Admin Tab Legacy data not readonly | v9 | Jira Ticket | JJ | 04-Jun-2024 | SUBMITTED | 
+| [FMNH-461](https://jira.axiell.com/browse/FMNH-461) | ecatalogue | FMNH: v9 ecatalogue - AllAtrribTab missing icon | v9 | Jira Ticket | JJ | 04-Jun-2024 | SUBMITTED | 
+| [FMNH-462](https://jira.axiell.com/browse/FMNH-462) | ecatalogue | FMNH: v9 ecatalogue - Report all Insect Unit Tray reports won't run. | v9 | Jira Ticket | JJ | 04-Jun-2024 | SUBMITTED | 
+| [FMNH-463](https://jira.axiell.com/browse/FMNH-463) | ecatalogue | FMNH: v9 ecatalogue - ElecTab indicators with logic that are inappropriately allowing manual checking in New and Edit modes | v9 | Jira Ticket | JJ | 04-Jun-2024 | SUBMITTED | 
+| [FMNH-464](https://jira.axiell.com/browse/FMNH-464) | ecatalogue | FMNH: v9 ecatalogue - Tabs missing from Display completely | v9 | Jira Ticket | JJ | 04-Jun-2024 | SUBMITTED | 
+| [FMNH-465](https://jira.axiell.com/browse/FMNH-465) | ecatalogue | FMNH: v9 ecatalogue - Columns that should be hyperlink fields that aren't behaving as such (and no icon) | v9 | Jira Ticket | JJ | 05-Jun-2024 | SUBMITTED |
+| [FMNH-466](https://jira.axiell.com/browse/FMNH-466) | ecatalogue | FMNH: v9 ecatalogue -  Incorrect field in QryPhenTab. | v9 | Jira Ticket | JJ | 05-Jun-2024 | SUBMITTED |  
+| [FMNH-467](https://jira.axiell.com/browse/FMNH-467) | ecatalogue | FMNH: v9 ecatalogue - adding criteria to CatItemsSubChild autofills the field in both Current Level and Lower level group boxes | v9 | Jira Ticket | JJ | 05-Jun-2024 | SUBMITTED | 
+| [FMNH-468](https://jira.axiell.com/browse/FMNH-468) | ecatalogue | FMNH: v9 ecatalogue - alookup list icon with no lookup list | v9 | Jira Ticket | JJ | 05-Jun-2024 | SUBMITTED | 
+| [FMNH-469](https://jira.axiell.com/browse/FMNH-469) | ecatalogue | FMNH: v9 ecatalogue - PriLoanStatus | v9 | Jira Ticket | JJ | 06-Jun-2024 | SUBMITTED | 
+| [FMNH-470](https://jira.axiell.com/browse/FMNH-470) | ecatalogue | FMNH: v9 ecatalogue - Fields missing from the Report Field list | v9 | Jira Ticket | JJ | 06-Jun-2024 | SUBMITTED |
 <!--EndFragment-->
 </body>
 </html>
