@@ -35,7 +35,7 @@
 | [FMNH-469](https://jira.axiell.com/browse/FMNH-469) | ecatalogue | FMNH: v9 ecatalogue - PriLoanStatus | v9 | Jira Ticket | JJ | 06-Jun-2024 | SUBMITTED | 
 | [FMNH-470](https://jira.axiell.com/browse/FMNH-470) | ecatalogue | FMNH: v9 ecatalogue - Fields missing from the Report Field list | v9 | Jira Ticket | JJ | 06-Jun-2024 | SUBMITTED |
 | [FMNH-473](https://jira.axiell.com/browse/FMNH-473) | ebibliography | FMNH: v9 ebibliography - None of the new tabs are available | v9 | Jira Ticket | JJ | 12-Jun-2024 | SUBMITTED |
-|  | ecatalogue | FMNH: v9 ecatalogue - GenGenBankAccnNo_tab does not appear to be part of the table | v9 | Jira Ticket | JJ | | |
+| [FMNH-474](https://jira.axiell.com/browse/FMNH-474) | ecatalogue | FMNH: v9 ecatalogue - GenGenBankAccnNo_tab does not appear to be part of the table | v9 | Jira and Hornbill Ticket | JJ | 02-Jul-2024 | SUBMITTED |
 <!--EndFragment-->
 </body>SUB
 </html>
