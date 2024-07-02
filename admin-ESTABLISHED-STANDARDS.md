@@ -403,6 +403,12 @@ Valid options:
 http://www.unece.org/fileadmin/DAM/cefact/locode/usa.htm
 
 ## Uncertainty
+### Questionable specimen locality
+* July 2024:If someone has made a note about a locality being incorrect: for example a researcher came in and looked at the specimen; or a report was made by someone looking at a record on an aggregator like GBIF. First decide at the collection department level that you are going to accept the suggestion. If the suggestion is accepted then:
+
+1. Make a note in the catalogue record (on the Notes tab) with attribution and dates etc. Kind = Locality
+2. Add a qualifier to the collectionevent using the [established standards for documenting uncertainty](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#uncertainty) workflow.
+
 ### Continents and Oceans
 * Updated May 2023: Continent should never be NULL use `Marine Waters` (irn 734114) for places that are in the sea but outside of any national boundary. Use `International Waters` (irn 695422)  where this is known.
 ### Country (PD1), PD2 and PD3 Levels
