@@ -279,6 +279,8 @@ https://vocab.org/aiiso/
 ## [ALL esites STANDARD ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3ASTANDARD+label%3Aesites+)
 
 ## Working Group data decisions
+### Eswatini/Swazilant
+- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/45)
 ### New Zealand 
 - [DECISIONS](https://github.com/fieldmuseum/EMu-Documentation/issues/571)
 ### Caribbean Islands 
@@ -293,6 +295,7 @@ https://vocab.org/aiiso/
 - [DECISION - Standard form of country name](https://github.com/fieldmuseum/EMu-Documentation/issues/53)
 - [DECISION - California Counties Butte and El Dorado](https://github.com/fieldmuseum/EMu-Documentation/issues/490)
 - [DECISION - New York Islands](https://github.com/fieldmuseum/EMu-Documentation/issues/58)
+
 
 
 ## LMA's - Human-constructed areas
