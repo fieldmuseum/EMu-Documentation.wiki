@@ -329,7 +329,7 @@ Unless it helps to disambiguate two country names then we will NOT include “Th
 
 Specific discussions where the rule may be reversed are documented here: https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA  
 
-See [#51](https://github.com/fieldmuseum/EMu-Documentation/issues/51) for discussion
+[DECSION](https://github.com/fieldmuseum/EMu-Documentation/issues/51) for discussion
 
 
 
