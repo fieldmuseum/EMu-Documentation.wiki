@@ -292,7 +292,7 @@ https://vocab.org/aiiso/
 ### United States of America
 - [DECISION - Standard form of country name](https://github.com/fieldmuseum/EMu-Documentation/issues/53)
 - [DECISION - California Counties Butte and El Dorado](https://github.com/fieldmuseum/EMu-Documentation/issues/490)
-
+- [DECISION - New York Islands](https://github.com/fieldmuseum/EMu-Documentation/issues/58)
 
 
 ## LMA's - Human-constructed areas
