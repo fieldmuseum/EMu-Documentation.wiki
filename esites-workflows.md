@@ -45,6 +45,8 @@
 ***
 
 # [Country Name equivalents - Working document](https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA)
+### Working with ISO Country Names
+- [DECISION - Can we use non-ISO country names?](https://github.com/fieldmuseum/EMu-Documentation/issues/35)
 
 # Proposed Workflows
 ## [How to Handle Non-collection Sites - document, post-dev](https://github.com/fieldmuseum/EMu-Documentation/discussions/314)
