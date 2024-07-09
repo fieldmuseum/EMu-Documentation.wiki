@@ -292,9 +292,9 @@ https://vocab.org/aiiso/
 ### New Zealand 
 - [DECISIONS](https://github.com/fieldmuseum/EMu-Documentation/issues/571)
 ### Caribbean Islands 
-- [DECISIONS](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
-#### Barbados
-- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/46)
+- [DECISION - Hierarchy](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
+- [DECISION - Barbados](https://github.com/fieldmuseum/EMu-Documentation/issues/46)
+- [DECISION - Dutch Islands](https://github.com/fieldmuseum/EMu-Documentation/issues/39)
 ### Karelia 
 - [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/47)
 ### Galapagos 
