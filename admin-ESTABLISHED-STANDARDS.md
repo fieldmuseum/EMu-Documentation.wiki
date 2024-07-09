@@ -410,6 +410,7 @@ Should not be abbreviated. They should also not be entered into the state or cou
 
 ## Continent names and codes
 Because continent cannot be NULL you should use one of the following options
+- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/1)
 
 https://planetarynames.wr.usgs.gov/Abbreviations
 
