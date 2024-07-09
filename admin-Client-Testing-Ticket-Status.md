@@ -36,7 +36,12 @@
 | [FMNH-470](https://jira.axiell.com/browse/FMNH-470) | ecatalogue | FMNH: v9 ecatalogue - Fields missing from the Report Field list | v9 | Jira Ticket | JJ | 06-Jun-2024 | SUBMITTED |
 | [FMNH-473](https://jira.axiell.com/browse/FMNH-473) | ebibliography | FMNH: v9 ebibliography - None of the new tabs are available | v9 | Jira Ticket | JJ | 12-Jun-2024 | SUBMITTED |
 | [FMNH-474](https://jira.axiell.com/browse/FMNH-474) | ecatalogue | FMNH: v9 ecatalogue - GenGenBankAccnNo_tab does not appear to be part of the table | v9 | Jira and Hornbill Ticket | JJ | 02-Jul-2024 | SUBMITTED |
+| [FMNH-475](https://jira.axiell.com/browse/FMNH-475) | ecollectionevents | FMNH: ecollectionevents: v9 - AllCol1Tab Field labels overrun eachother | V9 | Jira Ticket | JJ | 9-Jul-2024 | SUBMITTED|
+| [FMNH-476](https://jira.axiell.com/browse/FMNH-476) | ecollectionevents | FMNH: v9 ecollectionevents - QryAquTab Field labels overrun eachother | V9| Jira Ticket | JJ | 9-Jul-2024 | SUBMITTED |
+| [FMNH-477](https://jira.axiell.com/browse/FMNH-477) | ecollectionevents | FMNH: v9 ecollectionevents - AllNteTab field level help is not available for the NteNote_tab field | V9 | Jira Ticket | JJ | 9-Jul-2024 | SUBMITTED |
 <!--EndFragment-->
+[Verion2208041Mapping.xlsx](https://github.com/user-attachments/files/16147708/Verion2208041Mapping.xlsx)
+
 </body>SUB
 </html>
 ***
