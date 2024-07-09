@@ -285,8 +285,10 @@ https://vocab.org/aiiso/
 - [DECISIONS](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
 #### Barbados
 - [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/46)
-### Karelia [DECISION]
-- (https://github.com/fieldmuseum/EMu-Documentation/issues/47)
+### Karelia [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/47)
+### Galapagos [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/573)
+
+
 
 ## LMA's - Human-constructed areas
 
