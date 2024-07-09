@@ -317,7 +317,7 @@ When the political boundaries of a country validly cross one or more continents 
 
 All collections will use the ISO 3166 Country Names list (https://www.iso.org/iso-3166-country-codes.html; Search https://www.iso.org/obp/ui/#search) in the political hierarchy of all esites records country names. The official 2-letter code will be included in all Country records based on this value.
 
-- See Also “Documenting synonyms and historical names” for information on how to handle names not found in this list.
+- See Also [Documenting synonyms and historical names](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.aux68lr9iqu1) for information on how to handle names not found in this list.
 
 ### Country codes
 https://www.iso.org/iso-3166-country-codes.html
@@ -454,9 +454,13 @@ https://docs.gbif-uat.org/georeferencing-best-practices/1.0/en/
 - At the 13 December EMu User group meeting it was agreed that the phrase "Collector Assigned" would be used when a georeference was acquired from the actual collector (either because it is written on the label or was found in a collection/field notebook).
 
 ## How to document dual place names
-Some place names are in two languages that have equal status. For example [some official place names in New Zealand are dual names](https://enwik.org/dict/List_of_dual_place_names_in_New_Zealand), incorporating both the original Māori place names and the English names given since European settlement, incorporating both the original Māori place names and the English names given since European settlement.
+Some place names are in two languages that have equal status. For example [some official place names in New Zealand are dual names](https://enwik.org/dict/List_of_dual_place_names_in_New_Zealand), incorporating both the original Māori place names and the English names given since European settlement.
 
 - In EMu these should be placed in the field as written following the rules of that place so for example `Ahukawakawa (Sphagnum Moss Swamp)`
+
+See also:
+- [WORKFLOW - Documenting synonomy(https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.aux68lr9iqu1)
+- [DECISION - Names written as local and anglicised](https://github.com/fieldmuseum/EMu-Documentation/issues/52))
 
 ***
 # elocations
