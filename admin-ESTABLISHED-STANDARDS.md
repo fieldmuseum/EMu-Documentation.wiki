@@ -297,6 +297,8 @@ https://vocab.org/aiiso/
 - [DECISION - Hierarchy](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
 - [DECISION - Barbados](https://github.com/fieldmuseum/EMu-Documentation/issues/46)
 - [DECISION - Dutch Islands](https://github.com/fieldmuseum/EMu-Documentation/issues/39)
+- [DECISION - Lucayan Archipelago](https://github.com/fieldmuseum/EMu-Documentation/issues/36)
+- - Bermuda, Turks and Caicos, The Bahamas, Grenada and the Virgin Islands
 ### Karelia 
 - [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/47)
 ### Galapagos 
