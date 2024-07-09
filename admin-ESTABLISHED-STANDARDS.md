@@ -279,6 +279,8 @@ https://vocab.org/aiiso/
 ## [ALL esites STANDARD ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3ASTANDARD+label%3Aesites+)
 
 ## Working Group data decisions
+### Germany
+- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/43)
 ### Indonesia - New Guinea
 - [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/44)
 ### Eswatini/Swazilant
