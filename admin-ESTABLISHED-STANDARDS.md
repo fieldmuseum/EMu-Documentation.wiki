@@ -3,6 +3,9 @@
 * [Why we think it's a good idea](https://db.fieldmuseum.org/)
 * [Use of Collections Data and Images at the Field Museum](https://www.fieldmuseum.org/science/research/use-collections-data-and-images)
 
+## Outdated and derogatory language
+- [Disclaimers](https://github.com/fieldmuseum/EMu-Documentation/issues/31)
+
 ## Security Record Status
 
 | module | Value | Description |
