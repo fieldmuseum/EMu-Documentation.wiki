@@ -409,6 +409,8 @@ Where there is a measurement of distance in the locality string put the distance
 Should not be abbreviated. They should also not be entered into the state or county fields e.g. “Cook” not “Cook Co.”
 
 ## Continent names and codes
+Because continent cannot be NULL you should use one of the following options
+
 https://planetarynames.wr.usgs.gov/Abbreviations
 
 Valid Options:
@@ -419,6 +421,10 @@ Valid Options:
 * NA: North America
 * OC: Oceania
 * SA: South America
+
+When the location is aquatic AND no valid political country/continent combination can be assigned you may use:
+* International Waters
+* Marine Waters
 
 ## Ocean names
 Oceans should be entered WITHOUT the word Ocean at the end. Marine Waterbody boundaries are as indicated in the IHO Limits of Oceans and Seas publication https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf
