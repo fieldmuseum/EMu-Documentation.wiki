@@ -3,6 +3,10 @@
 * [Why we think it's a good idea](https://db.fieldmuseum.org/)
 * [Use of Collections Data and Images at the Field Museum](https://www.fieldmuseum.org/science/research/use-collections-data-and-images)
 
+## Identifiers
+### esites
+- [DECISION - When and how to use a LocationId](https://github.com/fieldmuseum/EMu-Documentation/issues/29)
+
 ## Outdated and derogatory language
 - [Disclaimers](https://github.com/fieldmuseum/EMu-Documentation/issues/31)
 
