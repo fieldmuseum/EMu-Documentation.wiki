@@ -279,8 +279,10 @@ https://vocab.org/aiiso/
 ## [ALL esites STANDARD ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3ASTANDARD+label%3Aesites+)
 
 ## Working Group data decisions
+### United Kingdom (England, Wales, Scotland, Northern Ireland) and the Republic of Ireland
+- [DECISION - hierarchy](https://github.com/fieldmuseum/EMu-Documentation/issues/37)
 ### Greenland
-- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/40)
+- [DECISION - hierarchy](https://github.com/fieldmuseum/EMu-Documentation/issues/40)
 ### Myamar/Burma
 - [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/42)
 ### Germany
