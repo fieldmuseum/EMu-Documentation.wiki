@@ -311,6 +311,7 @@ https://vocab.org/aiiso/
 - [DECISION - California Counties Butte and El Dorado](https://github.com/fieldmuseum/EMu-Documentation/issues/490)
 - [DECISION - New York Islands](https://github.com/fieldmuseum/EMu-Documentation/issues/58)
 
+## LocationIds
 
 
 ## LMA's - Human-constructed areas
