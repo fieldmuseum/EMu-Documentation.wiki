@@ -286,6 +286,9 @@ https://vocab.org/aiiso/
 ## [ALL esites STANDARD ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3ASTANDARD+label%3Aesites+)
 
 ## Working Group data decisions
+
+### Canary Islands & Saint Pierre & Miquelon
+- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/34)
 ### Samoa
 - [DECISION Pago Pago](https://github.com/fieldmuseum/EMu-Documentation/issues/611)
 ### United Kingdom (England, Wales, Scotland, Northern Ireland) and the Republic of Ireland
