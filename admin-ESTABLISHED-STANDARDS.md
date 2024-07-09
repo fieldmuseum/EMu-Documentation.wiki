@@ -285,8 +285,13 @@ https://vocab.org/aiiso/
 - [DECISIONS](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
 #### Barbados
 - [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/46)
-### Karelia [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/47)
-### Galapagos [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/573)
+### Karelia 
+- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/47)
+### Galapagos 
+- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/573)
+### United States of America
+- [DECISION - Standard form of country name](https://github.com/fieldmuseum/EMu-Documentation/issues/53)
+- [DECISION - California Counties Butte and El Dorado](https://github.com/fieldmuseum/EMu-Documentation/issues/490)
 
 
 
