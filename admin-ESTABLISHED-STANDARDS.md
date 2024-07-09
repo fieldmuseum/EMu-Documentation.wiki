@@ -363,6 +363,7 @@ These are transliterations of the verbatim locality strings that have been clean
 - as consolidations of duplicate site strings (e.g. Field notes vs label copy or botanical specimen duplicates.)
 
 The following recommendations and agreed standards are also a good guide for creating locality strings for new collections.
+- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/30)
 
 ### General recommendations:
 #### Abbreviations 
