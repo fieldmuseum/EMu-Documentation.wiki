@@ -385,6 +385,8 @@ Be aware that conversion from a written fraction e.g. ¼ to a decimal e.g. 0.5 c
 #### Sentence Case and Capitalization 
 Wherever possible use proper sentence structure and capitalization i.e. capitalize the first letter, end with a period.
 
+Note: The should be NO capitalised Country Name records. This is a DEPRECATED Botany workflow. See https://github.com/fieldmuseum/EMu-Documentation/issues/27
+
 #### Hierarchical site information
 Be mindful of entering data from the most general to the most specific and use a consistent delimiter that is not a comma e.g. “Yellowstone Park; Pines Trail.” not “Pines Trail, Yellowstone Park”. This will assist greatly when data is parsed into its parent/child hierarchy.
 
