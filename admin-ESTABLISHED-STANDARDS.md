@@ -342,6 +342,7 @@ When the political boundaries of a country validly cross one or more continents 
 - Russia 1) Asia 2) Europe
 
 ### Standard Country Names
+-[DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/32)
 
 All collections will use the ISO 3166 Country Names list (https://www.iso.org/iso-3166-country-codes.html; Search https://www.iso.org/obp/ui/#search) in the political hierarchy of all esites records country names. The official 2-letter code will be included in all Country records based on this value.
 
