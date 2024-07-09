@@ -459,7 +459,7 @@ Some place names are in two languages that have equal status. For example [some 
 - In EMu these should be placed in the field as written following the rules of that place so for example `Ahukawakawa (Sphagnum Moss Swamp)`
 
 See also:
-- [WORKFLOW - Documenting synonomy(https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.aux68lr9iqu1)
+- [WORKFLOW - Documenting synonomy](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.aux68lr9iqu1)
 - [DECISION - Names written as local and anglicised](https://github.com/fieldmuseum/EMu-Documentation/issues/52))
 
 ***
