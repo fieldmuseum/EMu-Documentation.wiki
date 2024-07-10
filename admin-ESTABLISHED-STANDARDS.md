@@ -325,13 +325,13 @@ https://vocab.org/aiiso/
 
 ## Rivers
 
-[DECISION - Do we include river or not in the string?](https://github.com/fieldmuseum/EMu-Documentation/issues/57)
+- [DECISION - Do we include river or not in the string?](https://github.com/fieldmuseum/EMu-Documentation/issues/57)
 
 Yes, you should include the word for River (in which ever language you re using) for example `River` `Rio`
 
 ## LMA's - Human-constructed areas
 
-DECISION: [Nov 2021](https://github.com/fieldmuseum/EMu-Documentation/issues/55) These will have a rank = “LMA” which stands for Land Management Area. 
+- [DECISION - Nov 2021](https://github.com/fieldmuseum/EMu-Documentation/issues/55) These will have a rank = “LMA” which stands for Land Management Area. 
 - This rank should be used for localities such as National Parks; State Parks; “SSSI’s etc. It follows this definition: "From google: A land management unit (LMU) is defined as: “A homogeneous block of land that responds in a similar way under similar management.” Areas that need different management or that will show different responses need to be separated for good planning."
 
 > e.g. Locality = Yosemite National Park; Rank = LMA
