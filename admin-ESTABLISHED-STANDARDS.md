@@ -323,6 +323,11 @@ https://vocab.org/aiiso/
 
 ## LocationIds
 
+## Rivers
+
+[DECISION - Do we include river or not in the string?](https://github.com/fieldmuseum/EMu-Documentation/issues/57)
+
+Yes, you should include the word for River (in which ever language you re using) for example `River` `Rio`
 
 ## LMA's - Human-constructed areas
 
