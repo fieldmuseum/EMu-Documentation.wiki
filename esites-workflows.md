@@ -35,9 +35,9 @@
 * ### [Islands Only](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.wj4hwleu4j9j)
 * ### [Precise Locality with Island parent](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.vobxbfuzk959)
 
-## [Rivers and Drainage Basins](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.8si6f6b1n581)
-* ### Creating a new river record
-* ### Adding a river to a Precise Locality
+## [Rivers and Basins](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.8si6f6b1n581)
+* ### [Creating a new river record](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.73et41r2niqf)
+* ### [Adding a river to a Precise Locality](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.u6cx68y9f9oq)
 
 ## [Master records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.2zftqxjvxvfc)
 * ### [Searching for master records to use as parents](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.137ewgfbl66j)
