@@ -488,6 +488,9 @@ Follow these guidelines and best practices where possible:
 
 https://docs.gbif-uat.org/georeferencing-best-practices/1.0/en/
 
+### Determination Source vs. Determination Method
+- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/discussions/1132)
+
 ### Documenting who did the work to georeference a record.
 
 **Collector Assigned**
