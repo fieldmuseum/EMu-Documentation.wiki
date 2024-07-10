@@ -493,7 +493,7 @@ https://docs.gbif-uat.org/georeferencing-best-practices/1.0/en/
 
 ### Documenting who did the work to georeference a record.
 
-**Collector Assigned**
+[DECISION - Collector Assigned](https://github.com/fieldmuseum/EMu-Documentation/discussions/733)
 - At the 13 December EMu User group meeting it was agreed that the phrase "Collector Assigned" would be used when a georeference was acquired from the actual collector (either because it is written on the label or was found in a collection/field notebook).
 
 ## How to document dual place names
