@@ -23,4 +23,5 @@ Expeditions should be documented in detail in the events module, but will also e
 # Duplicates
 ## Using Role to disambiguate possible duplicates
 - [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/72)
-NamRoles_tab is a useful way to give context to a record. For example "Fishes Collector". It should not be used for a person's job title(s) or position(s) for this information use the Associations tab and associate it with to an organization.
+
+The NamRoles_tab field is a useful way to give context to a record. For example "Fishes Collector". It should not be used for a person's job title(s) or position(s) for this information use the Associations tab and associate it with to an organization.
