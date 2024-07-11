@@ -13,7 +13,7 @@
 ## [Address records](https://github.com/fieldmuseum/EMu-Documentation/discussions/305)
 
 ***
-# Expeditions
+# [Expeditions](https://github.com/fieldmuseum/EMu-Documentation/wiki/eevents-workflows#expeditions)
 - [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/70)
 
 Expeditions should be documented in detail in the events module, but will also exist as a Collaboration record in Parties where the word “Expedition” should appear in the ColCollaborationName field. The Parties record can then be attached to the corresponding Events record with role Expedition or elsewhere as needed.
