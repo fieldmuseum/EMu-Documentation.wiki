@@ -251,6 +251,16 @@ examples: Chicago, IL;  Paris, France.
 
 Only when multiple (more than 2) individuals are unknown should the “et al.” Party record (irn 5645) be attached in collector, author or other party-attachment fields.
 
+## Abbreviations
+### Titles, Prefixes and Suffixes
+- DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/77) 
+
+Titles, prefixes and suffixes should be written out in full EXCEPT:
+
+- **Title**: Dr, Mr, Ms, Mrs
+- **Suffix**: Jr, Sr, [+roman numerals]
+
+
 ## Names with articles (e.g., “Thaís de Agostini”)
 
 Make sure the article is in the Last Name field (e.g., irn 205778)
