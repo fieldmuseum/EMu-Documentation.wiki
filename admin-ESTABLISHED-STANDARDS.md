@@ -247,6 +247,16 @@ examples: Chicago, IL;  Paris, France.
 
 # eparties
 
+## Synonymy
+- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/78)
+
+The aim is to only have a single record for any individual or organisation therefore:
+
+1. One party record for an individual where possible
+2. A Persons history should be tracked on Associations Tab
+3. The Synonym Tab is deprecated
+4. No creation of new party records where one exists
+
 ## How to handle "et al"
 
 Only when multiple (more than 2) individuals are unknown should the “et al.” Party record (irn 5645) be attached in collector, author or other party-attachment fields.
