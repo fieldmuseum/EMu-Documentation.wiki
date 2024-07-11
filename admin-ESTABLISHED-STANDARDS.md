@@ -253,7 +253,7 @@ Only when multiple (more than 2) individuals are unknown should the “et al.”
 
 ## Abbreviations
 ### Titles, Prefixes and Suffixes
-- DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/77) 
+- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/77) 
 
 Titles, prefixes and suffixes should be written out in full EXCEPT:
 
