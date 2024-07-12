@@ -1,3 +1,11 @@
+# Handling Correspondence
+- [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/155)
+
+* If we have the actual physical correspondence then its location should be recorded in a catalog record. 
+* If it is an email/phone call then it should be recorded as a reference in efmnhrepatriation module. 
+* If you are referring to a thing held by another institution, then record it as a bibliography reference.
+
+*** 
 # [Create a workflow to handle qr codes in exhibitions](https://github.com/fieldmuseum/EMu-Documentation/discussions/1048)
 
 ***
