@@ -6,7 +6,7 @@
 
 *** 
 
-# [Interviews in EMu - 2015](https://github.com/fieldmuseum/EMu-Documentation/discussions/577)
+# [Interviews in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/577)
 
 ***
 
