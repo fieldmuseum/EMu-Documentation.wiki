@@ -73,7 +73,7 @@ Other(s):
 # STRUCTURAL CHANGES - Rationale
 ## Reason(s) for Change Request: NMAI/FMNH Combined proposal - [FMNH/](https://drive.google.com/file/d/1Sq-g1YrD0aWhA1p_KhkSLkPWSB2dqcP8/view?usp=drive_link)[NMAI](https://drive.google.com/file/d/1U3y_B1J0BVnBvcgeGcTZez4nUoirN2wr/view?usp=drive_link)
 
-Streamline and standardise the module between institutions. Specific developments for FMNH IMLS Empowered grant.
+Streamline and standardise the module between institutions. Specific developments for FMNH IMLS Empowered Grant ME-249136-OMS-21.
 
 ### Status
 * Version 9 - 31 July 2023: In test. [Testing Notes](https://docs.google.com/document/d/1zwxLokzBhKhrVRYXZaMrU3GlZqf-gCRjlmwt_pOzNdY)
