@@ -75,7 +75,7 @@ If the following does not cover your situation then this is a [useful reference 
 - "Barcode" + "[summary data from the catalog record it attaches to, taxon]"
 > e.g., "V001234F.jpg"
 
-[from Botany EMu Manual](http://intranet.fieldmuseum.org/sites/default/files/BotanyEMuManual.pdf)
+[from Botany EMu Manual](https://drive.google.com/file/d/1zNVneHv8zgfa8Yo3Z4vyF3W7ehIScvxZ/view?usp=drive_link)
 
 #### Conservation
 - Project code_Catalog number_subnumbers (if any)_Shot description_ETC tag (if any).Filename extension
