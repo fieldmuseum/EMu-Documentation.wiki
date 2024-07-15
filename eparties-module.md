@@ -1,4 +1,5 @@
-# [FAQ](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/faqs?discussions_q=category%3AFAQs+label%3Aeparties) | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aeparties++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aeparties) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/2) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/eparties) 
+# [FAQ](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/faqs?discussions_q=category%3AFAQs+label%3Aeparties) | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aeparties++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aeparties) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/eparties) | [data cleanup](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3A%22data+cleanup%22+label%3Aeparties) | [Workflows](https://github.com/fieldmuseum/EMu-Documentation/wiki/eparties-workflows)
+
 
 # Pending Structural Changes: NONE
 
