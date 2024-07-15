@@ -1,4 +1,4 @@
-# [FAQ]() | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aenarratives++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aenarratives) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/4) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/enarratives) 
+# [FAQ]() | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aenarratives++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aenarratives) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/enarratives) | [data cleanup](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3A%22data+cleanup%22+label%3Aenarratives) | [Workflows](https://github.com/fieldmuseum/EMu-Documentation/wiki/enarratives-workflows)
 
 # Pending Structural Changes: Yes
 
