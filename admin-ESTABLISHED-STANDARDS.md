@@ -51,8 +51,6 @@ We use the ISO 639 Language List for acceptable values.
 
 ### EMu Databasing Standards and Appropriate Use
 [Googledoc](https://docs.google.com/document/d/1m0iqslzv2LW7xDFUzg-DWxH9sXgQzmeTPcZwOrL_YeI/edit)
-## Cataloging multimedia - standards & protocols
-[Intranet page](http://intranet.fieldmuseum.org/emu/node/6297)
 
 ### File Naming conventions
 1. No special characters, diacritics or spaces should be used in filenames.  Specifically, avoid these:
