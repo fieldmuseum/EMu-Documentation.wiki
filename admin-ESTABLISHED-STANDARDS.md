@@ -107,7 +107,7 @@ If the following does not cover your situation then this is a [useful reference 
 > e.g., "Wiyot_Agreement_20170120.pdf"
 
 #### Zoology
-- (and specifically [Insects](http://intranet.fieldmuseum.org/emu/node/4923)) "Catalog number_Descriptive info_Division abbreviation"
+- Insects "Catalog number_Descriptive info_Division abbreviation"
 > e.g., "999999_Genus_species_typestatus_view_IN.jpg"
 
 
