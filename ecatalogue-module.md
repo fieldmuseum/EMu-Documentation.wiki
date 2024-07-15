@@ -37,12 +37,12 @@ Network Relationships can also reflect natural history relationships between sep
 
 ***
 # STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request: Completion of cross department standardization [v9](https://drive.google.com/file/d/1qZzbmxWfvxIcuJH9BmecbB6GrzVB2Oin/view?usp=sharing)- July 2024 
+## Reason(s) for Change Request: Completion of cross department standardization [v9](https://drive.google.com/file/d/1qZzbmxWfvxIcuJH9BmecbB6GrzVB2Oin/view?usp=sharing) - July 2024 
 * To complete standardization of catalogue across departments as part of cross-Museum collections security project 2025.
 
 ### Status
 * Version 9
-* Fund Pending - FMCollections Security 
+* Fund Pending - FMCollections Security 1st quarter 2025
 * FMNH Specific customisation
 
 ## Details
