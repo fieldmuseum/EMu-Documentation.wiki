@@ -150,6 +150,7 @@ Standardise the use of the module to make it more efficient and reflect consolid
 ### Status
 * Submitted for quote (13 June 2024)
 * Clarification meeting (27 June 2024)
+* Quoted (July 2024 for FMNH funding 1st quarter 2025)
 
 ## Details
 * Consolidate feature set, functionality and links for all departments. Expand for use by Exhibitions department
