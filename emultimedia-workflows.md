@@ -26,7 +26,8 @@
 
 ***
 
-# [Create a workflow to handle qr codes in exhibitions](https://github.com/fieldmuseum/EMu-Documentation/discussions/1048)
+# [Workflow to handle qr codes in exhibitions](https://docs.google.com/document/d/1CQbu3GGMaDcK-7UoJPXGJF-zNKqxBlI2wbsTrf3CMVc)
+* [DISCUSSION](https://github.com/fieldmuseum/EMu-Documentation/discussions/1048)
 
 ***
 
