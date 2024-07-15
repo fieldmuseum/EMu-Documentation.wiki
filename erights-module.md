@@ -1,4 +1,4 @@
-# [FAQ]() | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aerights++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aerights) | [PROJECT](https://github.com/fieldmuseum/EMu-Documentation/projects/8) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/erights) 
+# [FAQ]() | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aerights++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aerights) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/erights) | [data cleanup](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3A%22data+cleanup%22+label%3Aerights) | [Workflows](https://github.com/fieldmuseum/EMu-Documentation/wiki/erights-workflows)
 
 # What does an erights record represent? 
 
