@@ -124,7 +124,7 @@ A warning indicator will display if a value in these fields indicates some type 
 * FMNH Specific customisation
 ## Details
 * Consolidate feature set, functionality and links for all departments.
-* Addition of Audubon Core standard fields
+* Addition of Audiovisual(previously Audubon) Core standard fields
 * Updated rights attachment field logic and read-through
 * Include tasks tab, reverse attached exhibitobjects table
 
