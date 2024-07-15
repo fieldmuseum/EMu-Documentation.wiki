@@ -46,15 +46,15 @@ We use the ISO 639 Language List for acceptable values.
 # emultimedia
 
 ## General DAMS standards
-[Intranet page](http://intranet.fieldmuseum.org/emu/node/5970)
-## General Imaging standards:
-[Intranet page](http://intranet.fieldmuseum.org/it/node/6308)
-## EMu Databasing Standards and Appropriate Use
+
+### [General Imaging standards](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-IMAGING-%26-MEDIA-STANDARDS)
+
+### EMu Databasing Standards and Appropriate Use
 [Googledoc](https://docs.google.com/document/d/1m0iqslzv2LW7xDFUzg-DWxH9sXgQzmeTPcZwOrL_YeI/edit)
 ## Cataloging multimedia - standards & protocols
 [Intranet page](http://intranet.fieldmuseum.org/emu/node/6297)
 
-## File Naming conventions
+### File Naming conventions
 1. No special characters, diacritics or spaces should be used in filenames.  Specifically, avoid these:
 > . , : ; - ~ ! @ # $ % & ^ * ` / \ () [] {} <> ? ' “
 > áÁàÀâ äÄãÃåÅæÆçÇéÉèÈêÊëËíÍìÌîÎïÏñÑóÓòÒôÔöÖõÕøØœŒßúÚùÙûÛüÜ
@@ -65,61 +65,60 @@ We use the ISO 639 Language List for acceptable values.
 
 If the following does not cover your situation then this is a [useful reference on naming conventions](https://support.apple.com/en-us/HT202808).
 
-### Action
+#### Action
 - For event photos: [Event irn or short name]_[Photographer last name]_[sequence number]
 > e.g., "MembersNight2019_Suwa_1.jpg", "7781_Smith_2.jpg"
 
-### Anthropology
+#### Anthropology
 - For objects: "CatalogueNumber_Angle_Side"
 - For catalogue cards:  "CatalogueNumber" + "CC" + "front"/"back"
 
-### Botany
+#### Botany
 - "Barcode" + "[summary data from the catalog record it attaches to, taxon]"
 > e.g., "V001234F.jpg"
 
 [from Botany EMu Manual](http://intranet.fieldmuseum.org/sites/default/files/BotanyEMuManual.pdf)
 
-### Conservation
+#### Conservation
 - Project code_Catalog number_subnumbers (if any)_Shot description_ETC tag (if any).Filename extension
 > e.g., "CV2286_9725518_1_CaseInterior_ETC.jpg"
 
-### Exhibitions
+#### Exhibitions
 - For object-specific images:  "ExhibitObjectNumber_description_optional_EX"
 - Remove dashes ("-") in Exhibit Object Numbers.
 > e.g., "AAD013_snap_EX.jpg"
 
-### Geology
+#### Geology
 - Collection prefix_specimen Catalog number_suffix (if any)_descriptive term
 > e.g., "PE100a_label.jpg", "PE100a_lateral.jpg", "PE100a_closeup.jpg", "PE100a_view2.jpg"
 
-### Fossil Prep Lab:
+#### Fossil Prep Lab:
 - Field number_Sequence number_Collection code
 > e.g., "UT130994219_1_PR.jpg"
 
-### Photo Archives
+#### Photo Archives
 - Deptcode (A/B/GEO/Z/GN) + Neg# + _ + negsub# + c or d; 
 
 - from [Photo Archives Digital Identifier documentation](https://github.com/fieldmuseum/EMu-Documentation/files/10502683/foremu_photoarchives_assign_numbers_0.pdf)
 
 > e.g., "GN92442d.jpg"
 
-### Repatriation
+#### Repatriation
 - For correspondence and agreements (e.g., MOUs):
 "[Tribe/Group/Person-name]_[Document Type]_YYYYMMDD_[optional brief document title]"
 > e.g., "Wiyot_Agreement_20170120.pdf"
 
-### Zoology
+#### Zoology
 - (and specifically [Insects](http://intranet.fieldmuseum.org/emu/node/4923)) "Catalog number_Descriptive info_Division abbreviation"
 > e.g., "999999_Genus_species_typestatus_view_IN.jpg"
 
 
-### Others
-#### For ledger-book scans:
+#### Others
+##### For ledger-book scans:
 - Volume# + catalog number range (e.g., "1_4000" = 1 to 4000) + (Ledger Series Name, if any) + Collection
 > e.g., "Vol1_1_4000_InvertsCat_IZ.pdf"
 
-
-#### Documentation for photo-shoots or projects with Event #s:
+##### Documentation for photo-shoots or projects with Event #s:
 - "[project#]_[optional sequence ##]_delivery_email.pdf"
 - "[project#]_[optional sequence ##]_request.pdf"
 - "[project#]_[optional sequence ##]_notes.pdf"
@@ -130,9 +129,8 @@ If not sure what kind of email/correspondence, use:
 - "[project#]_[optional sequence ##]_correspondence.pdf"
 
 
-### MorphoSource: [Institution code]_[Collection Code]_[Catalog #]_[Genus]_[part, if specified]
+#### MorphoSource: [Institution code]_[Collection Code]_[Catalog #]_[Genus]_[part, if specified]
 > e.g., "FMNH_M_12345_Genus_cranium.zip"
-
 
 
 ## 2D Still images
