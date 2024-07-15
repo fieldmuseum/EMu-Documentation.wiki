@@ -37,6 +37,22 @@ Network Relationships can also reflect natural history relationships between sep
 
 ***
 # STRUCTURAL CHANGES: Rationale
+## Reason(s) for Change Request: Completion of cross department standardization [v9](https://drive.google.com/file/d/1qZzbmxWfvxIcuJH9BmecbB6GrzVB2Oin/view?usp=sharing)- July 2024 
+* To complete standardization of catalogue across departments as part of cross-Museum collections security project 2025.
+
+### Status
+* Version 9
+* Fund Pending - FMCollections Security 
+* FMNH Specific customisation
+
+## Details
+* Enhanced object tracking 
+* Cultural collections - legislation compliance
+* Submitted with efmnhtransactions structural changes [v5a](https://github.com/fieldmuseum/EMu-Documentation/wiki/efmnhtransactions-module#reasons-for-change-request-version-5a)
+
+
+***
+# STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request: [Shared Collection and Custody tabs](https://drive.google.com/file/d/1InhmTkfLuCJw20x4qB0qq9yID3-r1ysX/view)- April 2024
 * To consolidate all the catalogue/catalog/primary etc. tabs and provide a single place and workflow to generate collection events
 
