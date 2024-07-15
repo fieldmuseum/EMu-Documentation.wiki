@@ -78,7 +78,7 @@ SumDepartment and AccCatalogue should be auto-filled dependent on the user group
 | Z | Zoology |
 | L | Library |
 | E | Exhibitions |
-| D | Educationor or Learning |
+| D | Education or Learning |
 | P | Photo Archives or Photography |
 
 
