@@ -133,9 +133,9 @@ If not sure what kind of email/correspondence, use:
 
 ## 2D Still images
 
-### [Audubon Core ](https://terms.tdwg.org/wiki/Audubon_Core_Term_List)
+### [Audiovisual Core ](https://ac.tdwg.org/introduction/#12-the-scope-of-audiovisual-core)
 (Natural History Media Standard based on Dublin Core)
-* Mapping fields between EMu emultimedia & Audubon Core [Googledoc mapping](https://docs.google.com/spreadsheets/d/1ET4g6uCXSjWQTa6HPJIV2Qs7643tq8h_cAw_BPR_GAQ)
+* Mapping fields between EMu emultimedia & Audiovisual Core [Googledoc mapping](https://docs.google.com/spreadsheets/d/1ET4g6uCXSjWQTa6HPJIV2Qs7643tq8h_cAw_BPR_GAQ)
 
 ### Embedded Metadata for Images
 1. Rights - “(c) FMNH - CC BY NC” + Year  [KW]
@@ -154,7 +154,7 @@ If not sure what kind of email/correspondence, use:
 - http://iiif.io/ 
 
 ## 3D Media
-* Community Standards [CS3DP](https://osf.io/ewt2h/) (Community Standards for 3D Data Preservation) -- overlaps with Audubon Core
+* Community Standards [CS3DP](https://osf.io/ewt2h/) (Community Standards for 3D Data Preservation) -- overlaps with Audiovisual Core
 
 ## Audio/Video
 
@@ -162,7 +162,7 @@ If not sure what kind of email/correspondence, use:
 
 ## Controlled Vocabs for Resource Types
 
-* [Audubon Core List](https://terms.tdwg.org/wiki/Audubon_Core_Term_List#Type)
+* [Audiovisual Core List](https://ac.tdwg.org/termlist/#dc_type)
 * [Library of Congress List](http://id.loc.gov/)
   * [Library of Congress Media Types Schemes](http://id.loc.gov/vocabulary/mediaTypes.html)
 
