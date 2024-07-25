@@ -39,8 +39,10 @@
 | [FMNH-475](https://jira.axiell.com/browse/FMNH-475) | ecollectionevents | FMNH: ecollectionevents: v9 - AllCol1Tab Field labels overrun eachother | V9 | Jira Ticket | JJ | 9-Jul-2024 | SUBMITTED|
 | [FMNH-476](https://jira.axiell.com/browse/FMNH-476) | ecollectionevents | FMNH: v9 ecollectionevents - QryAquTab Field labels overrun eachother | V9| Jira Ticket | JJ | 9-Jul-2024 | SUBMITTED |
 | [FMNH-477](https://jira.axiell.com/browse/FMNH-477) | ecollectionevents | FMNH: v9 ecollectionevents - AllNteTab field level help is not available for the NteNote_tab field | V9 | Jira Ticket | JJ | 9-Jul-2024 | SUBMITTED |
+| [FMNH-478](https://jira.axiell.com/browse/FMNH-478) | Reports | FMNH: v9 Reports - We've tested 32 bit versus 64 bit computers and Microsoft reports | V9 | Jira Ticket | JJ | 25-Jul-2024 | SUBMITTED |
 <!--EndFragment-->
 [Verion2208041Mapping.xlsx](https://github.com/user-attachments/files/16147708/Verion2208041Mapping.xlsx)
+
 
 </body>SUB
 </html>
