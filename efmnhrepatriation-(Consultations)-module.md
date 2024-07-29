@@ -25,7 +25,7 @@ Subclassed?: **Yes**
       - **Object Locate**
 2. **Meeting** - for in-house meetings related to collections, for example: Anthro Acquisition Committee meetings. 
 3. **Non-Research Visit** - for visits not involving the academic use of specimens/collections/library, e.g. - school groups, students, artists, tour groups, handling of teaching collections
-4. **Photo Request** - where the primary purpose of the request is that a member of staff eg in-house photographer, collections staff or contractor photographs objects/specimens/collections.
+4. **Photo Request** - where the primary purpose of the request is that a member of staff eg in-house photographer, collections staff or contractor [see eparties workflow](https://docs.google.com/document/d/1RATk4HSMGNH5fRBHxRkfk6PLGJfLucmxL3DMxjSTkOM/edit#heading=h.770i92x4a2og) photographs objects/specimens/collections.
     - Purpose (ResPurpose):
       - **Special Event** - for a photography request for an event. Used by special events staff mainly.
       - **Object Documentation** - for photography request of collections objects or specimens.
