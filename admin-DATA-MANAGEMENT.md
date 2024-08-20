@@ -57,7 +57,11 @@ Current Field Museum collections data search properties:
 - collections-botany.fieldmuseum.org
 - collections-geology.fieldmuseum.org
 
-See https://emudata.fieldmuseum.org/ for a full list of emu driven FM web properties .
+See https://emudata.fieldmuseum.org/ for a full list of emu driven FM web properties.
+
+## DatoCMS (fieldmuseum.org and science websites)
+
+The current version of the fieldmuseum.org website launched on March 15, 2023. A big part of that process was exporting and scraping all of the page data from Drupal 7 and importing it into DatoCMS. Kate Webbink was primarily responsible for this data exfiltration process and the majority of the code used for the ETL (extract-transform-load) process is located in the [parascraper](https://github.com/fieldmuseum/para-scraper) repository. DatoCMS is currently our CMS of choice for housing web-ready, web-related data for use with any of our websites, or apps.
 
 # Data standards and interoperability
 The Anthropological, Botanical, Zoological and the majority of the Geological Collections Areas and the Exhibitions Department are integrated into EMu and manage the movement and history of The Museum’s objects, artifacts and specimens in its shared database. The Museum currently exports Darwin Core and Audiovisual Core datasets via its [IPT server](http://fmipt.fieldmuseum.org:8080/ipt/) (http://fmipt.fieldmuseum.org:8080/ipt/) from EMu to GBIF, VertNet, iDigBio, Lichen and Bryophyte portals and Symbiota as Darwin Core Archive files. 
