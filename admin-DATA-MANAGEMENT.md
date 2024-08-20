@@ -42,7 +42,11 @@ Transfer of existing collections sites to this platform is on-going and will mak
  
 Data is served to the GBIF data portal (http://data.gbif.org/datasets/provider/49) from a dedicated IPT (http://fmipt.fieldmuseum.org:8080/ipt/) service which is currently providing over 2 million records to the public and peers. Field Museum data from these publicly available sources are currently in use by VertNet (http://vertnet.org/index.php), EOL ([http://eol.org/)](http://eol.org/);), The Lichen Consortium ([http://lichenportal.org/portal/)](http://lichenportal.org/portal/);), iDigBIO https://www.idigbio.org/ amongst others, SpeciesLink (http://www.splink.org.br/), MorphoSource (https://www.morphosource.org/) (The FM DiGIR portal was de-commissioned in 2015).
 
-The Field Museum is committed to the integration of its primary collections and research systems data. As part of the Museum’s 2011-12 data strategy our collections management software, server and cloud based storage solutions and web technologies are being integrated to provide a holistic approach to protecting and providing access to these important datasets. 
+The Field Museum is committed to the integration of its primary collections and research systems data. As part of the Museum’s 2011-12 data strategy our collections management software, server and cloud based storage solutions and web technologies are being integrated to provide a holistic approach to protecting and providing access to these important datasets.
+
+## DatoCMS
+
+The current version of the fieldmuseum.org website launched on March 15, 2023. We moved from the Drupal 7 platform, hosted with Pantheon to Next.js/DatoCMS, hosted on Vercel. A big part of that process was exporting and scraping all of the page data from Drupal 7 and importing it into DatoCMS. Kate Webbink was primarily responsible for this data exfiltration process and the majority of the code used for the ETL (extract-transform-load) process is located in the [parascraper](https://github.com/fieldmuseum/para-scraper) repository. DatoCMS is currently our CMS of choice for housing web-ready, web-related data for use with any of our websites, or apps.
 
 Current Field Museum collections data search properties:
 
@@ -58,10 +62,6 @@ Current Field Museum collections data search properties:
 - collections-geology.fieldmuseum.org
 
 See https://emudata.fieldmuseum.org/ for a full list of emu driven FM web properties.
-
-## DatoCMS
-
-The current version of the fieldmuseum.org website launched on March 15, 2023. We moved from the Drupal 7 platform, hosted with Pantheon to Next.js/DatoCMS, hosted on Vercel. A big part of that process was exporting and scraping all of the page data from Drupal 7 and importing it into DatoCMS. Kate Webbink was primarily responsible for this data exfiltration process and the majority of the code used for the ETL (extract-transform-load) process is located in the [parascraper](https://github.com/fieldmuseum/para-scraper) repository. DatoCMS is currently our CMS of choice for housing web-ready, web-related data for use with any of our websites, or apps.
 
 # Data standards and interoperability
 The Anthropological, Botanical, Zoological and the majority of the Geological Collections Areas and the Exhibitions Department are integrated into EMu and manage the movement and history of The Museum’s objects, artifacts and specimens in its shared database. The Museum currently exports Darwin Core and Audiovisual Core datasets via its [IPT server](http://fmipt.fieldmuseum.org:8080/ipt/) (http://fmipt.fieldmuseum.org:8080/ipt/) from EMu to GBIF, VertNet, iDigBio, Lichen and Bryophyte portals and Symbiota as Darwin Core Archive files. 
