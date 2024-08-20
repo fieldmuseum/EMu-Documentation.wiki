@@ -23,7 +23,9 @@ A formal network of Field Museum collections managers, registrars, exhibition de
 
 The Museum has 55 concurrent licenses. forty-eight assigned to the live environment and seven to the web environment.
 
-For further background in the implementation of EMu at the Field Museum see “[Collections Managements Systems at the FMNH: 2000 -12](https://docs.google.com/a/fieldmuseum.org/document/d/19DAVJ9lBQbaNF1QyPzgbnMQVKMCDsP2fNwM6ykG4V-I)”
+For further background in the implementation of EMu at the Field Museum see “[Collections Managements Systems at the FMNH: 2000 -12](https://docs.google.com/a/fieldmuseum.org/document/d/19DAVJ9lBQbaNF1QyPzgbnMQVKMCDsP2fNwM6ykG4V-I)”.
+
+The Field Museum's implementation of EMu is documented on the [EMu Documentation](https://github.com/fieldmuseum/EMu-Documentation) github repo.
 
 
 # Digital Asset Management System (DAMS)
