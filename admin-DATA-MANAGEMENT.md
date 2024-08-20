@@ -43,13 +43,15 @@ Data is served to the GBIF data portal (http://data.gbif.org/datasets/provider/4
 The Field Museum is committed to the integration of its primary collections and research systems data. As part of the Museum’s 2011-12 data strategy our collections management software, server and cloud based storage solutions and web technologies are being integrated to provide a holistic approach to protecting and providing access to these important datasets. 
 
 Current Field Museum collections data search properties:
+**Whitebox sites**
+- mm.fieldmuseum.org
+- db.fieldmuseum.org
+- pj.fieldmuseum.org
+**Collections Search Sites**
 - collections-zoology.fieldmuseum.org
 - collections-anthropology.fieldmuseum.org
 - collections-botany.fieldmuseum.org
 - collections-geology.fieldmuseum.org
-- mm.fieldmuseum.org
-- db.fieldmuseum.org
-- pj.fieldmuseum.org
 
 See https://emudata.fieldmuseum.org/ for a full list of emu driven FM web properties .
 
