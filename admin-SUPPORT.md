@@ -74,7 +74,7 @@ The IT Department requires at least 2 Business days from the time the case is en
 * New EMu user accounts or changes to EMu groups must be submitted, to the EMu PP via the Technology Department helpdesk software, by the departmental Security Authority or Power User for your department (or their delegate). Any other party submitting a request for a new EMu account will be directed to the relevant SA/PU for authorisation.
 * Indicate if the user has an existing FMNH user account and or access to FM email (ie network login)? If they do please provide the username.
 * Indicate for how long should the user be granted access to EMu? Please let us know as exact an end date for the account as possible.
-* Indicate which EMu user group they should be assigned to?. See [What are the EMu user groups?](/node/3741) for further information on user groups.
+* Indicate which EMu user group they should be assigned to?. See [What are the EMu user groups?](https://docs.google.com/spreadsheets/d/1dhsZmoHQgt_Hx3l6ETJytzvJd0SnI-ube3VoqbE_9Bw) for further information on user groups.
 
 ### II. Requests
 
