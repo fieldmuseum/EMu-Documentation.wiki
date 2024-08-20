@@ -59,7 +59,7 @@ Current Field Museum collections data search properties:
 
 See https://emudata.fieldmuseum.org/ for a full list of emu driven FM web properties.
 
-## DatoCMS (fieldmuseum.org and science websites)
+## DatoCMS
 
 The current version of the fieldmuseum.org website launched on March 15, 2023. A big part of that process was exporting and scraping all of the page data from Drupal 7 and importing it into DatoCMS. Kate Webbink was primarily responsible for this data exfiltration process and the majority of the code used for the ETL (extract-transform-load) process is located in the [parascraper](https://github.com/fieldmuseum/para-scraper) repository. DatoCMS is currently our CMS of choice for housing web-ready, web-related data for use with any of our websites, or apps.
 
