@@ -41,6 +41,9 @@
 | [FMNH-477](https://jira.axiell.com/browse/FMNH-477) | ecollectionevents | FMNH: v9 ecollectionevents - AllNteTab field level help is not available for the NteNote_tab field | V9 | Jira Ticket | JJ | 9-Jul-2024 | SUBMITTED |
 | [FMNH-478](https://jira.axiell.com/browse/FMNH-478) | Reports | FMNH: v9 Reports - We've tested 32 bit versus 64 bit computers and Microsoft reports | V9 | Jira Ticket | JJ | 25-Jul-2024 | SUBMITTED |
 | [FMNH-479](https://jira.axiell.com/projects/FMNH/issues/FMNH-479) | ecatalogue | FMNH: v9 ecatalogue - multivalue table field with missing data DesKDescription0 | V9 | Jira Ticket | JJ | 30-Aug-2024 | SUBMITTED |
+| [FMNH-480](https://jira.axiell.com/browse/FMNH-480) | ecatalogue | FMNH: V9 ecatalogue - Date data missing after first row in Mea2Tab	| V9 | Jira Ticket | JJ | 30-Aug-2024 | SUBMITTED |															
+| [FMNH-481](https://jira.axiell.com/browse/FMNH-481) | ecatalogue | FMNH: V9 ecatalogue - Missing fields from AdmTab | V9 | Jira Ticket | JJ | 30-Aug-2024 | SUBMITTED |																	
+| [FMNH-481](https://jira.axiell.com/browse/FMNH-482) | ecatalogue | FMNH: V9 ecatalogue - PheRecordedBy_tab incorrect field label | V9 | Jira Ticket | JJ | 30-Aug-2024 | SUBMITTED	
 <!--EndFragment-->
 [Verion2208041Mapping.xlsx](https://github.com/user-attachments/files/16147708/Verion2208041Mapping.xlsx)
 
