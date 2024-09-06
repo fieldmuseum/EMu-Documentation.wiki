@@ -44,13 +44,13 @@
 | [FMNH-480](https://jira.axiell.com/browse/FMNH-480) | ecatalogue | FMNH: V9 ecatalogue - Date data missing after first row in Mea2Tab	| V9 | Jira Ticket | JJ | 30-Aug-2024 | SUBMITTED |															
 | [FMNH-481](https://jira.axiell.com/browse/FMNH-481) | ecatalogue | FMNH: V9 ecatalogue - Missing fields from AdmTab | V9 | Jira Ticket | JJ | 30-Aug-2024 | SUBMITTED |																	
 | [FMNH-482](https://jira.axiell.com/browse/FMNH-482) | ecatalogue | FMNH: V9 ecatalogue - PheRecordedBy_tab incorrect field label | V9 | Jira Ticket | JJ | 30-Aug-2024 | SUBMITTED |
-| [FMNH-483](https://jira.axiell.com/browse/FMNH-483) | etaxonomy | FMNH: V9 etaxonomy -  misspelled field label | v9 | Jira Ticket | JJ | 45541 | SUBMITTED |
-| [FMNH-484](https://jira.axiell.com/browse/FMNH-484) | etaxonomy | FMNH: V9 etaxonomy - incorrect field logic | v9 | Jira Ticket | JJ | 45541 | SUBMITTED |
-| [FMNH-485](https://jira.axiell.com/browse/FMNH-485) | etaxonomy | FMNH: V9 etaxonomy -  Legacy data field | v9 | Jira Ticket | JJ | 45541 | SUBMITTED |
-| [FMNH-486](https://jira.axiell.com/browse/FMNH-486) | etaxonomy | FMNH: V9 etaxonomy -  missing calendar icon | v9 | Jira Ticket | JJ | 45541 | SUBMITTED |
-| [FMNH-487](https://jira.axiell.com/browse/FMNH-487) | etaxonomy | FMNH: V9 etaxonomy -  incorrect field label in report field list | v9 | Jira Ticket | JJ | 45541 | SUBMITTED |
-| [FMNH-488](https://jira.axiell.com/browse/FMNH-488) | ecatalogue | FMNH: V9 ecatalogue - column missing from Global Replace tool | v9 | Jira Ticket | JJ | 45541 | SUBMITTED |
-| [FMNH-489](https://jira.axiell.com/browse/FMNH-489) | Tasks notification | FMNH: V9 General - Task tab notification functionality | v9 | Jira Ticket | JJ | 45541 | SUBMITTED |
+| [FMNH-483](https://jira.axiell.com/browse/FMNH-483) | etaxonomy | FMNH: V9 etaxonomy -  misspelled field label | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
+| [FMNH-484](https://jira.axiell.com/browse/FMNH-484) | etaxonomy | FMNH: V9 etaxonomy - incorrect field logic | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
+| [FMNH-485](https://jira.axiell.com/browse/FMNH-485) | etaxonomy | FMNH: V9 etaxonomy -  Legacy data field | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
+| [FMNH-486](https://jira.axiell.com/browse/FMNH-486) | etaxonomy | FMNH: V9 etaxonomy -  missing calendar icon | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
+| [FMNH-487](https://jira.axiell.com/browse/FMNH-487) | etaxonomy | FMNH: V9 etaxonomy -  incorrect field label in report field list | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
+| [FMNH-488](https://jira.axiell.com/browse/FMNH-488) | ecatalogue | FMNH: V9 ecatalogue - column missing from Global Replace tool | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
+| [FMNH-489](https://jira.axiell.com/browse/FMNH-489) | Tasks notification | FMNH: V9 General - Task tab notification functionality | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
 <!--EndFragment-->
 [Verion2208041Mapping.xlsx](https://github.com/user-attachments/files/16147708/Verion2208041Mapping.xlsx)
 
