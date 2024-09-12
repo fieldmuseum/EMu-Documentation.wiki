@@ -178,8 +178,8 @@ Only make Multimedia records for URLs that reference online resources -- i.e., N
   - ZIP* or TAR*
 
 ### _Resource Type_ "**Image**"
-- _Resource Subtype_ "**3D model**" = PLY, STL, or OBJ. 
-  - For models that need to display & render online = GLB or GLTF.
+- _Resource Subtype_ "**3D model**" = GLB, GLTF, PLY, STL, or OBJ (+MTL & JPG). 
+  - For models that need to display & render online = **GLB or GLTF**.
 - _Resource Subtype_ "**CT Data**" = ZIP* or TAR* containing folder for 1 scan dataset (set of TIFF or BMP) 
 - _Resource Subtype_ "**Image Set**" = ZIP* or TAR* containing folder for 1 image set (set of JPG, TIFF, or BMP files)
 
