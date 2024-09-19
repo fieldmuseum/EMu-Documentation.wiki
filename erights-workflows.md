@@ -8,6 +8,8 @@
 
 ## [How to put a Standard Media Agreement in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/589)
 
+- #### Related: [How to put a NON-Standard Media Agreement in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/1176)
+
 ***
 
 ## [Documenting a Release Form for images of people in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/459)
