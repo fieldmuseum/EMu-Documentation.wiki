@@ -51,6 +51,10 @@
 | [FMNH-487](https://jira.axiell.com/browse/FMNH-487) | etaxonomy | FMNH: V9 etaxonomy -  incorrect field label in report field list | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
 | [FMNH-488](https://jira.axiell.com/browse/FMNH-488) | ecatalogue | FMNH: V9 ecatalogue - column missing from Global Replace tool | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
 | [FMNH-489](https://jira.axiell.com/browse/FMNH-489) | Tasks notification | FMNH: V9 General - Task tab notification functionality | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
+| [FMNH-491](https://jira.axiell.com/browse/FMNH-491)| efmnhrepatriation | FMNH: V9 efmnhrepatriation - Field label spacing issues | V9 | Jira Ticket | JJ | 23-Sep-2024 | SUBMITTED |
+| [FMNH-492](https://jira.axiell.com/browse/FMNH-492) | efmnhrepatriation | FMNH: V9 efmnhrepatriation - Fields disappear in one or more modes during tab resizing | V9 | Jira Ticket | JJ | 23-Sep-2024 | SUBMITTED |
+| [FMNH-493](https://jira.axiell.com/browse/FMNH-493) | efmnhrepatriation| FMNH: V9 efmnhrepatriation - Can not check box on QryInf3Tab | V9 | Jira Ticket | JJ | 23-Sep-2024 | SUBMITTED |
+
 <!--EndFragment-->
 [Verion2208041Mapping.xlsx](https://github.com/user-attachments/files/16147708/Verion2208041Mapping.xlsx)
 
