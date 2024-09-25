@@ -12,9 +12,9 @@
       - See [Standard formats](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#standard-file-formats-permitted-for-a-given-resource-type--subtype-in-emu)
       - Check for the relevant emultimedia workflow/s on this page
     * What does its filename look like?  
-      - See existing [File Naming conventions](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#file-naming-conventions)]
+      - See existing [File Naming conventions](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#file-naming-conventions)
     * How big is it? 
-      - Do you need to [request scratch_space](https://github.com/fieldmuseum/EMu-Documentation/discussions/346)?]
+      - Do you need to [request scratch_space](https://github.com/fieldmuseum/EMu-Documentation/discussions/346)?
     * Once it’s in EMu, what do you need to do with it?
       - e.g., Do you need to serve/publish it online somewhere else?
 
