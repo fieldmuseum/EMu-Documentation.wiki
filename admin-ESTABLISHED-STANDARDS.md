@@ -9,6 +9,7 @@
 
 ## Outdated and derogatory language
 - [Disclaimers](https://github.com/fieldmuseum/EMu-Documentation/issues/31)
+- [Derogatory Language Capstone paper: Harvard 2024](https://github.com/fieldmuseum/EMu-Documentation/discussions/1185)
 
 ## Security Record Status
 
