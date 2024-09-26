@@ -1,7 +1,4 @@
-# [FAQ](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/faqs?discussions_q=category%3AFAQs+label%3Aesites) | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aesites++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aesites) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/esites) | [data cleanup](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3A%22data+cleanup%22+label%3Aesites) | [Workflows](https://github.com/fieldmuseum/EMu-Documentation/wiki/esites-workflows) | [STANDARDS](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#esites)
-
-
-
+# [FAQ](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/faqs?discussions_q=category%3AFAQs+label%3Aesites) | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aesites++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aesites)/[_closed_](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+label%3Aesites+is%3Aclosed)  | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/esites) | [data cleanup](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3A%22data+cleanup%22+label%3Aesites) | [Workflows](https://github.com/fieldmuseum/EMu-Documentation/wiki/esites-workflows) | [STANDARDS](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#esites)
 
 ## [Pending Structural Changes](https://github.com/fieldmuseum/EMu-Documentation/discussions/866)
 
