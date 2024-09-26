@@ -18,6 +18,7 @@ To learn more about data management at at the Field Museum refer to the [Technol
 ## EMu and the web at the Field Museum
 - A list of Field Museum web properties that serve data from EMu can be found at: [emudata.fieldmuseum.org](https://emudata.fieldmuseum.org)
 
+## [Historical Structural changes: 2010-2023](https://github.com/fieldmuseum/EMu-Documentation/discussions/1186)
 
 ## IPT at the Field Museum
 - [Frequently Asked Questions about the IPT](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aipt+)
