@@ -2,8 +2,6 @@
 
 ## [Pending Structural Changes](https://github.com/fieldmuseum/EMu-Documentation/discussions/866)
 
-## [Historical Structural changes: 2010-2023](https://github.com/fieldmuseum/EMu-Documentation/discussions/1186)
-
 # What does an esites record represent? 
 A record in the sites module represents a place and is a record of a position or point in space. There is no time element associated with a site record other than as a result of a place name no longer being used commonly. Detailed time elements such as collection date and/or chronostratigraphy should be captured at the catalogue level as part of a collection event or stratigraphy attachment
 
