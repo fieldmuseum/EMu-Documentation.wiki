@@ -44,8 +44,7 @@ Process: Collections Managers create groups of catalogued and barcoded specimens
 - Use Task tab to send a reminder email to researcher who borrowed the specimens/objects of the upcoming return due.
 
 # Loans to FMNH Exhibitions
-- Along with the events record, the Department field on the Security tab must also have Exhibitions. http://intranet.fieldmuseum.org/emu/node/6289
-
+- Along with the events record, the Department field on the Security tab must also have Exhibitions. https://github.com/fieldmuseum/EMu-Documentation/discussions/688
 
 # Valuations
 **Used by: Everyone with a loan to Exhibitions**
