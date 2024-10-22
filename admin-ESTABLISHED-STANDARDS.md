@@ -54,6 +54,12 @@ We use the ISO 639 Language List for acceptable values.
 [Googledoc](https://docs.google.com/document/d/1m0iqslzv2LW7xDFUzg-DWxH9sXgQzmeTPcZwOrL_YeI/edit)
 
 ### File Naming conventions
+IT recommends not using any special characters (including periods except before the filetype eg .jpg). 
+
+- This is because different platforms (macOS, unix, windows) all handle those special characters slightly differently and so retrieving files that use them is problematic. 
+
+- There is a move to use hyphens/dashes in the world however, there is often confusion about the difference between an en-dash and and em-dash. So to keep it simple we stick with underscores which (so far) work much more reliably across platforms
+
 1. No special characters, diacritics or spaces should be used in filenames.  Specifically, avoid these:
 > . , : ; - ~ ! @ # $ % & ^ * ` / \ () [] {} <> ? ' “
 > áÁàÀâ äÄãÃåÅæÆçÇéÉèÈêÊëËíÍìÌîÎïÏñÑóÓòÒôÔöÖõÕøØœŒßúÚùÙûÛüÜ
