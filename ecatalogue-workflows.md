@@ -52,6 +52,7 @@
 
 # Exhibitions
 - [Preliminary Specimens in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/283)
+- [How to catalogue items for use in an exhibition](https://github.com/fieldmuseum/EMu-Documentation/discussions/688)
 
 Please contact the Exhibitions Registrar if you have any questions regarding the process.
 - [Exhibits Development  EMu Guide (1-09-2018)](https://docs.google.com/document/d/1lqF8RbupHAF13x6gFKbShS0gGcfcdJOI) - Created by Exhibits Development Interns, covers most Development EMu processes and multiple modules.
