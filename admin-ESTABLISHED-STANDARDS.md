@@ -60,10 +60,10 @@ IT recommends not using any special characters (including periods except before 
 
 - There is a move to use hyphens/dashes in the world however, there is often confusion about the difference between an en-dash and and em-dash. So to keep it simple we stick with underscores which (so far) work much more reliably across platforms
 
-1. No special characters, diacritics or spaces should be used in filenames.  Specifically, avoid these:
+#### 1. No special characters, diacritics or spaces should be used in filenames.  Specifically, avoid these:
 > . , : ; - ~ ! @ # $ % & ^ * ` / \ () [] {} <> ? ' “
 > áÁàÀâ äÄãÃåÅæÆçÇéÉèÈêÊëËíÍìÌîÎïÏñÑóÓòÒôÔöÖõÕøØœŒßúÚùÙûÛüÜ
-2. Keep filenames under 100 characters -- Preferably under 50.
+#### 2. Keep filenames under 100 characters -- Preferably under 50.
 
 - Here's what can happen if you try to transfer files with longer names across network storage:
 <img width="447" alt="too_long_filename" src="https://user-images.githubusercontent.com/702709/214654741-b33918bb-18b9-4f1a-91e0-8b9a079e90c5.png">
