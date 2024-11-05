@@ -10,7 +10,7 @@ A is the public instance of EMu
 - A to B uses [emuout](https://github.com/fieldmuseum/emuout) -
 Go CLI to export data from EMu and import into MongoDB
 
-B is MongoDB
+B is MongoDB (internally hosted on the cluster)
 
 - B to C uses Pat's Python syncing script; ask Pat for more info
 
