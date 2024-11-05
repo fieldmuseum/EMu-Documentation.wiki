@@ -8,7 +8,7 @@ diagram of data flow from our public instance of EMu to Elasticsearch.
 EMu (Ross EMu, only publically available records)
 
 - EMu to MongoDB uses [emuout](https://github.com/fieldmuseum/emuout) -
-Go CLI to export data (`texql` and `texexport` on the command line) from EMu and import into MongoDB
+Go CLI to export data (`texql` and `texexport` on the command line)
 
 MongoDB (internally hosted on the cluster)
 
