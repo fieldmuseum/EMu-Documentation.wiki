@@ -1,5 +1,7 @@
 # EMu data for the web
 
+(Updated November 5, 2024)
+
 This page documents EMu infrastructure for the web. It's meant to present a clear
 diagram of the data flow from Ross EMu to Elasticsearch.
 
