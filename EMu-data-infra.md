@@ -3,11 +3,12 @@
 (Updated November 5, 2024)
 
 This page documents EMu infrastructure for the web. It's meant to present a clear
-diagram of the data flow from Ross EMu to Elasticsearch.
+diagram of the data flow from our public instance of EMu to Elasticsearch.
 
 A is Ross EMu
 
-- A to B uses [emuout](https://github.com/fieldmuseum/emuout) - Go CLI to export data from Ross EMu to MongoDB
+- A to B uses [emuout](https://github.com/fieldmuseum/emuout) -
+Go CLI to export data from public instance of EMu to MongoDB
 
 B is MongoDB
 
