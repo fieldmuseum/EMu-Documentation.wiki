@@ -7,11 +7,11 @@ diagram of the data flow from Ross EMu to Elasticsearch.
 
 A is Ross EMu
 
-- A to B is [emuout](https://github.com/fieldmuseum/emuout) - Go CLI to export data from Ross EMu
+- A to B uses [emuout](https://github.com/fieldmuseum/emuout) - Go CLI to export data from Ross EMu to MongoDB
 
 B is MongoDB
 
-- B to C is Pat's Python syncing script; ask Pat for more info
+- B to C uses Pat's Python syncing script; ask Pat for more info
 
 C is Elasticsearch (managed at elastic.co)  
 
