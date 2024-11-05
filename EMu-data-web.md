@@ -20,8 +20,8 @@ C is Elasticsearch (managed at elastic.co)
 
 ```mermaid
 graph TD;
-    A-->B;
-    B-->C;
+    EMu-->MongoDB;
+    MongoDB-->Elasticsearch;
 ```
 
 ## Elasticsearch
