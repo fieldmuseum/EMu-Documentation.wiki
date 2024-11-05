@@ -54,7 +54,8 @@
 | [FMNH-491](https://jira.axiell.com/browse/FMNH-491)| efmnhrepatriation | FMNH: V9 efmnhrepatriation - Field label spacing issues | V9 | Jira Ticket | JJ | 23-Sep-2024 | SUBMITTED |
 | [FMNH-492](https://jira.axiell.com/browse/FMNH-492) | efmnhrepatriation | FMNH: V9 efmnhrepatriation - Fields disappear in one or more modes during tab resizing | V9 | Jira Ticket | JJ | 23-Sep-2024 | SUBMITTED |
 | [FMNH-493](https://jira.axiell.com/browse/FMNH-493) | efmnhrepatriation| FMNH: V9 efmnhrepatriation - Can not check box on QryInf3Tab | V9 | Jira Ticket | JJ | 23-Sep-2024 | SUBMITTED |
-| [FMNH-494](https://jira.axiell.com/browse/FMNH-494) | [efmnhrepatriation] | FMNH: V9 efmnhrepatriation - make the IntDetails field larger. | V10 | Jira Ticket | JJ | 25-Sep-2024 | SUBMITTED |
+| [FMNH-494](https://jira.axiell.com/browse/FMNH-494) | efmnhrepatriation | FMNH: V9 efmnhrepatriation - make the IntDetails field larger. | V9 | Jira Ticket | JJ | 25-Sep-2024 | SUBMITTED |
+| [FMNH-495](https://jira.axiell.com/browse/FMNH-495) | ecatalogue | FMNH: v9 ecatalogue - Last Modified field updating for the entire table | V9 | Jira Ticket | JJ | 5-Nov-2024 | SUBMITTED |
 
 <!--EndFragment-->
 [Verion2208041Mapping.xlsx](https://github.com/user-attachments/files/16147708/Verion2208041Mapping.xlsx)
