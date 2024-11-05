@@ -5,16 +5,16 @@
 This page documents EMu infrastructure for the web. It's meant to present a clear
 diagram of data flow from our public instance of EMu to Elasticsearch.
 
-A is the public instance of EMu
+EMu (Ross EMu, only publically available records)
 
-- A to B uses [emuout](https://github.com/fieldmuseum/emuout) -
+- Uses [emuout](https://github.com/fieldmuseum/emuout) -
 Go CLI to export data from EMu and import into MongoDB
 
-B is MongoDB (internally hosted on the cluster)
+MongoDB (internally hosted on the cluster)
 
-- B to C uses Pat's Python syncing script; ask Pat for more info
+- MongoDB to Elasticsearch uses Pat's Python syncing script; ask Pat for more info
 
-C is Elasticsearch (managed at elastic.co)  
+Elasticsearch (managed at elastic.co)  
 
 ------------
 
