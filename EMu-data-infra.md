@@ -7,6 +7,8 @@ A == Ross EMu (emuout)
 B == MongoDB (Pat's Python syncing script)
 C == Elasticsearch (managed at elastic.co)
 
+------------
+
 ```mermaid
 graph TD;
     A-->B;
