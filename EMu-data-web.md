@@ -23,3 +23,8 @@ graph TD;
     A-->B;
     B-->C;
 ```
+
+## Elasticsearch
+
+Elasticsearch is the primary source for our data served to the web.
+Especially for our Vercel hosted websites.
