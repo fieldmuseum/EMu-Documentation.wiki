@@ -14,7 +14,7 @@ MongoDB (internally hosted on the cluster)
 
 - MongoDB to Elasticsearch uses Pat's Python syncing script; ask Pat for more info
 
-Elasticsearch (managed at elastic.co)  
+Elasticsearch (managed at Elastic Cloud)  
 
 ------------
 
