@@ -3,8 +3,12 @@
 This page documents EMu infrastructure for the web. It's meant to present a clear
 diagram of the data flow from Ross EMu to Elasticsearch.
 
+A == Ross EMu (emuout)  
+B == MongoDB (Pat's Python syncing script)
+C == Elasticsearch (managed at elastic.co)
+
 ```mermaid
 graph TD;
-    Ross EMu (emuout)-->MongoDB;
-    MongoDB (Pat's Python syncing script)-->Elasticsearch (managed at elastic.co);
+    A-->B;
+    B-->C;
 ```
