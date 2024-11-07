@@ -25,58 +25,62 @@
     * DetLanguage (_[ac:metadataLanguageLiteral](http://rs.tdwg.org/ac/terms/metadataLanguageLiteral)_) [“English” - default for now]
 
 ***
+# Importing and Exporting
 
-# [Workflow to handle qr codes in exhibitions](https://docs.google.com/document/d/1CQbu3GGMaDcK-7UoJPXGJF-zNKqxBlI2wbsTrf3CMVc)
+## [How to Export Multimedia](https://github.com/fieldmuseum/EMu-Documentation/discussions/315)
+## [FMNH Image Import into KE EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/339)
+## [Importing and Attaching Multimedia to the Catalogue](https://github.com/fieldmuseum/EMu-Documentation/discussions/364)
+
+***
+
+# Documentation
+## [How to Document Media in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/316) - *For individual Image, Audio, & Video files*
+## [How to document Embargoed media](https://github.com/fieldmuseum/EMu-Documentation/discussions/329)
+## [How to Document a Release Form for images of people in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/317)
+
+*** 
+
+# Working with the Museum's website
+## [Workflow to handle qr codes in exhibitions](https://docs.google.com/document/d/1CQbu3GGMaDcK-7UoJPXGJF-zNKqxBlI2wbsTrf3CMVc)
 * [DISCUSSION](https://github.com/fieldmuseum/EMu-Documentation/discussions/1048)
-
-***
-
-# [How to Export Multimedia](https://github.com/fieldmuseum/EMu-Documentation/discussions/315)
-
-***
-
-# [How to Document Media in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/316) - *For individual Image, Audio, & Video files*
-
-***
-
-# [How to Document a Release Form for images of people in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/317)
 
 ***
 # [How to Convert TIFF to DNG with Photoshop](https://github.com/fieldmuseum/EMu-Documentation/discussions/318)
 
 ***
+# Different RecordTypes
+## [How and When to Create a URL multimedia record](https://github.com/fieldmuseum/EMu-Documentation/discussions/325)
+## [How to Catalog an Interactive in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/320)
+## [How to Catalog External Repository URLs in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/319)
 
-# [How to Catalog External Repository URLs in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/319)
+## Artwork and Illustrations
+### [Illustrations with documented permission](https://github.com/fieldmuseum/EMu-Documentation/discussions/327)
+### [Illustrations without documented permission/usage license](https://github.com/fieldmuseum/EMu-Documentation/discussions/328)
+### [Artwork/Illustrations/Scanned Pages and Transcriptions in EMu](https://docs.google.com/document/d/1gr7dX_1VtRNcVGw5HA1Qoc5wQThrr7cgvP69e0es6Vg/edit#heading=h.tz20qgoyjyi2)
+
+***
+## Audio
+### "How to Document Media in EMu" workflow [above](https://github.com/fieldmuseum/EMu-Documentation/wiki/emultimedia-workflows/#how-to-document-media-in-emu) - for individual audio files
+### [How to Document Interviews in EMu (enarratives)](https://github.com/fieldmuseum/EMu-Documentation/discussions/577)
+* Also See: [Question: Standards for audio recordings](https://github.com/fieldmuseum/EMu-Documentation/discussions/764)
+
+***
+## Video
+### [Footage / Media Backup (on FMNH Networked Storage](https://github.com/fieldmuseum/EMu-Documentation/discussions/321)
+### [Video Footage archive file format instructions](https://github.com/fieldmuseum/EMu-Documentation/discussions/322)
+### [How to Catalog Raw Video Footage in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/323)
+
+***
+## 3D Data at the Field Museum
+### [Workflow and Standards for Generating and Publishing Field Museum 3D Data](https://github.com/fieldmuseum/EMu-Documentation/discussions/334)
+### [How to Catalog a 3D Model (PLY or OBJ) in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/335)
+### [How to Catalog CT Scans in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/336)
+### [How to Catalog Photogrammetry Image Sets in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/337)
+### [SketchFab and EMu](https://docs.google.com/document/d/17f2wdiyn6pIMM8SNnROko6euaUnLFyizJGur0GjJKCA)
 
 *** 
 
-# [How to Catalog an Interactive in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/320)
-
-***
-
-# Audio
-
-## "How to Document Media in EMu" workflow [above](https://github.com/fieldmuseum/EMu-Documentation/wiki/emultimedia-workflows/#how-to-document-media-in-emu) - for individual audio files
-
-## [How to Document Interviews in EMu (enarratives)](https://github.com/fieldmuseum/EMu-Documentation/discussions/577)
-
-Also See: [Question: Standards for audio recordings](https://github.com/fieldmuseum/EMu-Documentation/discussions/764)
-
-***
-# Video
-## [Footage / Media Backup (on FMNH Networked Storage](https://github.com/fieldmuseum/EMu-Documentation/discussions/321)
-
-## [Video Footage archive file format instructions](https://github.com/fieldmuseum/EMu-Documentation/discussions/322)
-
-## [How to Catalog Raw Video Footage in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/323)
-
-***
-
 # [Photo Requests](https://github.com/fieldmuseum/EMu-Documentation/discussions/324)
-
-***
-
-# [How and When to Create a URL multimedia record](https://github.com/fieldmuseum/EMu-Documentation/discussions/325)
 
 ***
 
@@ -84,26 +88,7 @@ Also See: [Question: Standards for audio recordings](https://github.com/fieldmus
 
 ***
 
-# [Illustrations with documented permission](https://github.com/fieldmuseum/EMu-Documentation/discussions/327)
-
-***
-
-# [Illustrations without documented permission/usage license](https://github.com/fieldmuseum/EMu-Documentation/discussions/328)
-
-***
-# [Artwork/Illustrations/Scanned Pages and Transcriptions in EMu](https://docs.google.com/document/d/1gr7dX_1VtRNcVGw5HA1Qoc5wQThrr7cgvP69e0es6Vg/edit#heading=h.tz20qgoyjyi2)
-
-***
-
-# [How to document Embargoed media](https://github.com/fieldmuseum/EMu-Documentation/discussions/329)
-
-***
-
 # [Subject/Keyword workflow](https://github.com/fieldmuseum/EMu-Documentation/discussions/330)
-
-*** 
-
-# [Importing and Attaching Multimedia to the Catalogue](https://github.com/fieldmuseum/EMu-Documentation/discussions/364)
 
 ***
 
@@ -115,21 +100,7 @@ Also See: [Question: Standards for audio recordings](https://github.com/fieldmus
 
 ***
 
-# 3D Data at the Field Museum
-## [Workflow and Standards for Generating and Publishing Field Museum 3D Data](https://github.com/fieldmuseum/EMu-Documentation/discussions/334)
-
-## [How to Catalog a 3D Model (PLY or OBJ) in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/335)
-
-## [How to Catalog CT Scans in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/336)
-
-## [How to Catalog Photogrammetry Image Sets in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/337)
-
-## [SketchFab and EMu](https://docs.google.com/document/d/17f2wdiyn6pIMM8SNnROko6euaUnLFyizJGur0GjJKCA)
-
-***
-
 # EMu Admin access
-## [FMNH Image Import into KE EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/339)
 
 ## [Footage Log - Terminal Cheat Sheet](https://github.com/fieldmuseum/EMu-Documentation/discussions/340)
 
