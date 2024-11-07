@@ -43,6 +43,7 @@
 # Working with the Museum's website
 ## [Workflow to handle qr codes in exhibitions](https://docs.google.com/document/d/1CQbu3GGMaDcK-7UoJPXGJF-zNKqxBlI2wbsTrf3CMVc)
 * [DISCUSSION](https://github.com/fieldmuseum/EMu-Documentation/discussions/1048)
+## [Working with NetX collections](https://docs.google.com/document/d/17sExPNd9Y0MtfuwKGYgTP-GOhAy3Qp1La4cRLEfREF0)
 
 ***
 # [How to Convert TIFF to DNG with Photoshop](https://github.com/fieldmuseum/EMu-Documentation/discussions/318)
