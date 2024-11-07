@@ -56,6 +56,7 @@
 ## Interactives
 ### [How to Catalog an Interactive in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/320)
 
+***
 ## Artwork and Illustrations
 ### [Illustrations with documented permission](https://github.com/fieldmuseum/EMu-Documentation/discussions/327)
 ### [Illustrations without documented permission/usage license](https://github.com/fieldmuseum/EMu-Documentation/discussions/328)
@@ -82,7 +83,6 @@
 ### [SketchFab and EMu](https://docs.google.com/document/d/17f2wdiyn6pIMM8SNnROko6euaUnLFyizJGur0GjJKCA)
 
 *** 
-
 # [Photo Requests](https://github.com/fieldmuseum/EMu-Documentation/discussions/324)
 
 ***
