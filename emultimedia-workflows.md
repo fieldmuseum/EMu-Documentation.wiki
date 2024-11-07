@@ -53,6 +53,7 @@
 ### [How and When to Create a URL multimedia record](https://github.com/fieldmuseum/EMu-Documentation/discussions/325)
 ### [How to Catalog External Repository URLs in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/319)
 
+***
 ## Interactives
 ### [How to Catalog an Interactive in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/320)
 
