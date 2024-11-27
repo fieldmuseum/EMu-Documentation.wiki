@@ -73,7 +73,7 @@ IT recommends not using any special characters (including periods except before 
 If the following does not cover your situation then this is a [useful reference on naming conventions](https://support.apple.com/en-us/HT202808).
 
 ##### Action
-- For event photos: [Event irn or short name]_[Photographer last name]_[sequence number]
+- For event photos: [Event irn or short name]\_[Photographer last name]\_[sequence number]
 > e.g., "MembersNight2019_Suwa_1.jpg", "7781_Smith_2.jpg"
 
 ##### Anthropology
@@ -112,7 +112,7 @@ If the following does not cover your situation then this is a [useful reference 
 
 ##### Repatriation
 - For correspondence and agreements (e.g., MOUs):
-"[Tribe/Group/Person-name]_[Document Type]_YYYYMMDD_[optional brief document title]"
+"[Tribe/Group/Person-name]_[Document Type]\_YYYYMMDD\_[optional brief document title]"
 > e.g., "Wiyot_Agreement_20170120.pdf"
 
 ##### Zoology
@@ -136,7 +136,7 @@ If not sure what kind of email/correspondence, use:
 - "[project#]_[optional sequence ##]_correspondence.pdf"
 
 
-#### MorphoSource: [Institution code]_[Collection Code]_[Catalog #]_[Genus]_[part, if specified]
+#### MorphoSource: [Institution code]\_[Collection Code]\_[Catalog #]\_[Genus]\_[part, if specified]
 > e.g., "FMNH_M_12345_Genus_cranium.zip"
 
 
