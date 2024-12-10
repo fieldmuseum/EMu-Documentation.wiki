@@ -24,7 +24,7 @@
 | [FMNH-458](https://jira.axiell.com/browse/FMNH-458) | ecatalogue | FMNH: v9 ecatalogue -Tabs with fields that have misaligned field labels. | v9 | Jira Ticket | JJ | 04-Jun-2024 | PARTIAL V9.1 (2411271) | 
 | [FMNH-459](https://jira.axiell.com/browse/FMNH-459) | ecatalogue | FMNH-459	FMNH: v9 ecatalogue - Tabs with resizing issues | v9 | Jira Ticket | JJ | 04-Jun-2024 | PARTIAL V 9.1 (2411271)| 
 | [FMNH-460](https://jira.axiell.com/browse/FMNH-460) | ecatalogue | FMNH: v9 ecatalogue - Admin Tab Legacy data not readonly | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED V9.1 (2411271) | 
-| [FMNH-461](https://jira.axiell.com/browse/FMNH-461) | ecatalogue | FMNH: v9 ecatalogue - AllAtrribTab missing icon | v9 | Jira Ticket | JJ | 04-Jun-2024 | SUBMITTED | 
+| [FMNH-461](https://jira.axiell.com/browse/FMNH-461) | ecatalogue | FMNH: v9 ecatalogue - AllAtrribTab missing icon | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED V9.1 (2411271) | 
 | [FMNH-462](https://jira.axiell.com/browse/FMNH-462) | ecatalogue | FMNH: v9 ecatalogue - Report all Insect Unit Tray reports won't run. | v9 | Jira Ticket | JJ | 04-Jun-2024 | WORKING 21-Nov-2024 | 
 | [FMNH-463](https://jira.axiell.com/browse/FMNH-463) | ecatalogue | FMNH: v9 ecatalogue - ElecTab indicators with logic that are inappropriately allowing manual checking in New and Edit modes | v9 | Jira Ticket | JJ | 04-Jun-2024 | SUBMITTED | 
 | [FMNH-464](https://jira.axiell.com/browse/FMNH-464) | ecatalogue | FMNH: v9 ecatalogue - Tabs missing from Display completely | v9 | Jira Ticket | JJ | 04-Jun-2024 | SUBMITTED [github #1225](https://github.com/fieldmuseum/EMu-Documentation/issues/1225) and [#1227](https://github.com/fieldmuseum/EMu-Documentation/issues/1227) | 
