@@ -49,7 +49,7 @@
 | [FMNH-485](https://jira.axiell.com/browse/FMNH-485) | etaxonomy | FMNH: V9 etaxonomy -  Legacy data field | v9 | Jira Ticket | JJ | 6-Sep-2024 | RESOLVED V 9.1 (2411271) |
 | [FMNH-486](https://jira.axiell.com/browse/FMNH-486) | etaxonomy | FMNH: V9 etaxonomy -  missing calendar icon | v9 | Jira Ticket | JJ | 6-Sep-2024 | RESOLVED V 9.1 (2411271) |
 | [FMNH-487](https://jira.axiell.com/browse/FMNH-487) | etaxonomy | FMNH: V9 etaxonomy -  incorrect field label in report field list | v9 | Jira Ticket | JJ | 6-Sep-2024 | RESOLVED V 9.1 (2411271) |
-| [FMNH-488](https://jira.axiell.com/browse/FMNH-488) | ecatalogue | FMNH: V9 ecatalogue - column missing from Global Replace tool | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
+| [FMNH-488](https://jira.axiell.com/browse/FMNH-488) | ecatalogue | FMNH: V9 ecatalogue - column missing from Global Replace tool | v9 | Jira Ticket | JJ | 6-Sep-2024 | RESOLVED V9.1 (2411271) added Global replace question |
 | [FMNH-489](https://jira.axiell.com/browse/FMNH-489) | Tasks notification | FMNH: V9 General - Task tab notification functionality | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
 | [FMNH-491](https://jira.axiell.com/browse/FMNH-491)| efmnhrepatriation | FMNH: V9 efmnhrepatriation - Field label spacing issues | V9 | Jira Ticket | JJ | 23-Sep-2024 | SUBMITTED |
 | [FMNH-492](https://jira.axiell.com/browse/FMNH-492) | efmnhrepatriation | FMNH: V9 efmnhrepatriation - Fields disappear in one or more modes during tab resizing | V9 | Jira Ticket | JJ | 23-Sep-2024 | SUBMITTED |
