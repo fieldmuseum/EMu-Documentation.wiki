@@ -36,6 +36,7 @@
 | [FMNH-495](https://jira.axiell.com/browse/FMNH-495) | ecatalogue | FMNH: v9 ecatalogue - Last Modified field updating for the entire table | V9 | Jira Ticket | JJ | 5-Nov-2024 | SUBMITTED |
 |[FMNH-496](https://jira.axiell.com/browse/FMNH-496) | ecatalogue | FMNH: v9 ecatalogue - SliHStain_tab incorrect field and discrepancy between query and display  | V9.1 | Jira Ticket | JJ | 10-Dec-2024 | SUBMITTED |
 |[FMNH-497](https://jira.axiell.com/browse/FMNH-497) | ecatalogue / eevents | FMNH: v9.1 ecatalogue/eevents - relocate tool not working/missing. This is also an issue for [Deanna at MSI](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00242410) | V9.1 | Jira Ticket | SG | 12-Dec-2024 | SUBMITTED |
+|[FMNH-498](https://jira.axiell.com/browse/FMNH-498) | esites | QrySitTab has wrong fields labels associated with columns | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | SUBMITTED |
 
 ***
 ## FIXED IN version 9.1 (2411271)
