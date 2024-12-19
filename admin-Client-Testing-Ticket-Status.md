@@ -38,6 +38,7 @@
 |[FMNH-497](https://jira.axiell.com/browse/FMNH-497) | ecatalogue / eevents | FMNH: v9.1 ecatalogue/eevents - relocate tool not working/missing. This is also an issue for [Deanna at MSI](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00242410) | V9.1 | Jira Ticket | SG | 12-Dec-2024 | SUBMITTED |
 |[FMNH-498](https://jira.axiell.com/browse/FMNH-498) | esites | QrySitTab has wrong fields labels associated with columns | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | SUBMITTED |
 | [FMNH-499](https://jira.axiell.com/browse/FMNH-499) | ecatalogue | FMNH: V9.1 ecatalogue - Wrong label of Movement history table | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | SUBMITTED |
+| [FMNH-500](FMNH: V9.1 esites - Reports aren't running correctly) | esites | FMNH: V9.1 esites - Reports aren't running correctly | V9.1 | Jira Ticket | 19-Dec-2024 | SUBMITTED |
 
 ***
 ## FIXED IN version 9.1 (2411271)
