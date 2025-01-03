@@ -6,7 +6,7 @@
       - Create an Event record to document the purpose of the imaging/media project. This should document who generated the media, when, permits & funding, and associated catalog/event/other records, if any.
       - e.g. - [How to document a Research Project in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/365)
     * Does it belong to the Field Museum? Can we use & archive it?
-      - Permissions should be obtained using the Field Museum Media Agreement [draft] if no other contract/license otherwise exists for Multimedia generated for a Field Museum project.
+      - Permissions should be obtained using the Field Museum Media Agreement [draft] if no other contract/license otherwise exists for Multimedia generated for a Field Museum project.  See the [decision-tree here for permission-types to document](https://docs.google.com/presentation/d/1lVCeOL8cDSk1oqU-5kOrAzCyz89e_H_HldpSC1f0KdE/edit#slide=id.g1670aaae50a_0_5).
       - For related workflows, see [erights module documentation](https://github.com/fieldmuseum/EMu-Documentation/wiki/erights-module#faq--qa--issues--project)
     * What type of file is it?
       - See [Standard formats](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#standard-file-formats-permitted-for-a-given-resource-type--subtype-in-emu)
