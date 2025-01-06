@@ -13,9 +13,13 @@ Subclassed?: **Yes**
 * Lookup List: Conservation Record Type
 * Tab switching: Yes
 
+### User Group Name:  AnthroConservation
+* Query Tabs: QryDscTab, QryCndTab, QryTrtTab, QryAnyTab, QryReqTab, QryObj2Tab, QryAnyTab, QryTasTab, QryNteTab, QryMedTab, QrySecTab, QryAdmTab
+* Edit Tabs: AllDscTab, AllCndTab, AllTrtTab, AllAnyTab, AllReqTab, AllObj2Tab, AllAnyTab, AllTasTab, AllNteTab, AllMedTab, AllSecTab, AllAdmTab
 
 ### Default: 
 **InfRecordType (Conservation Record Type: 1)**
+
 #### Condition, Condition Report
 * Query Tabs:
 * Edit Tabs: NEW TAB: “Conservation Media”
@@ -42,11 +46,6 @@ Subclassed?: **Yes**
 
 #### Proposal
 * Tabs(Query and Edit same): AllObj2Tab, AllProTab, AllDscTab, AllCndTab, AllFinTab, NEW Conservation Media, AllTasTab, AllNteTab, AllMedTab, AllSecTab, AllAdmTab
-
-### User Group Name:  AnthroConservation
-* Query Tabs: QryDscTab, QryCndTab, QryTrtTab, QryAnyTab, QryReqTab, QryObj2Tab, QryAnyTab, QryTasTab, QryNteTab, QryMedTab, QrySecTab, QryAdmTab
-* Edit Tabs: AllDscTab, AllCndTab, AllTrtTab, AllAnyTab, AllReqTab, AllObj2Tab, AllAnyTab, AllTasTab, AllNteTab, AllMedTab, AllSecTab, AllAdmTab
-
 
 
 ## Record Types:
