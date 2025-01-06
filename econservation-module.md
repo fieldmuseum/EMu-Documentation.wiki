@@ -13,6 +13,42 @@ Subclassed?: **Yes**
 * Lookup List: Conservation Record Type
 * Tab switching: Yes
 
+
+### Default: 
+**InfRecordType (Conservation Record Type: 1)**
+#### Condition, Condition Report
+* Query Tabs:
+* Edit Tabs: NEW TAB: “Conservation Media”
+
+#### Loan Condition 
+(all 4)
+* Query Tabs:
+* Edit Tabs:
+
+#### Loan Report
+* Query Tabs:
+* Edit Tabs:
+
+#### Condition Check
+* Query Tabs: 
+* Edit Tabs: NEW TAB: Conservation Media; NEW TAB Checks
+* AllObj2Tab, AllDscTab, AllCndTab, AllTrtTab, AllRecTab; AllAnyTab (Examination)
+* Preparation
+* Tabs (Query and Edit same): AllObj2Tab, AllTrtTab, AllAccTab, AllDscTab, AllTasTab, AllNteTab, AllMedTab, AllSecTab, AllAdmTab, 
+
+#### Treatment Report
+* Query Tabs:
+* Edit Tabs:  NEW TAB: “Conservation Media”
+
+#### Proposal
+* Tabs(Query and Edit same): AllObj2Tab, AllProTab, AllDscTab, AllCndTab, AllFinTab, NEW Conservation Media, AllTasTab, AllNteTab, AllMedTab, AllSecTab, AllAdmTab
+
+### User Group Name:  AnthroConservation
+* Query Tabs: QryDscTab, QryCndTab, QryTrtTab, QryAnyTab, QryReqTab, QryObj2Tab, QryAnyTab, QryTasTab, QryNteTab, QryMedTab, QrySecTab, QryAdmTab
+* Edit Tabs: AllDscTab, AllCndTab, AllTrtTab, AllAnyTab, AllReqTab, AllObj2Tab, AllAnyTab, AllTasTab, AllNteTab, AllMedTab, AllSecTab, AllAdmTab
+
+
+
 ## Record Types:
 
 * **Analysis Report** - A description of a test run on an object to determine presence or absence of specific attributes (chemicals, eg arsenic etc.)
