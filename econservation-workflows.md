@@ -164,3 +164,13 @@ How to write up reports/condition checks/conservation data off-line?
 List (with links to) any workflow/procedure documents that is CURRENTLY active and in use where this is the primary module.
 
 ### [Conservation data entry existing standards.](http://intranet.fieldmuseum.org/emu/node/6292)
+
+## Topic 10: Workflows Post development. 
+DISCUSSION POINTS: (see discussions in Workflows segment)
+DECISION(S): Condition Checks, Parent/Child, record sharing and Preparations need to be created/finalized after development
+
+This topic was not transferred to github as a separate issue. The information here is now on the workflows wiki page here: 
+DATA CHANGES:
+[Data Changes Doc](https://docs.google.com/spreadsheets/d/1lnQg-MNZy2iVQ0OV1GtWUGrShPeAYzHP6GK7cz53zfI/edit#gid=0)
+Pre new development
+Post development
