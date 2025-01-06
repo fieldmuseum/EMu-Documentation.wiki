@@ -54,8 +54,8 @@ Subclassed?: **Yes**
 ***
 
 ## Resources -> Tools
-1. Create Child Record
-Purpose:  Create a new child conservation record. For example if you do subsequent condition checks after a baseline condition check has been carried out.
+### Create Child Record
+**Purpose**:  Create a new child conservation record. For example if you do subsequent condition checks after a baseline condition check has been carried out.
 
 
 ***
