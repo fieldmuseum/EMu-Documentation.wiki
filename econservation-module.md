@@ -54,7 +54,9 @@ Subclassed?: **Yes**
 ***
 
 ## Resources -> Tools
-*
+* Create Child Record
+- - Create a new child conservation record. For example if you do subsequent condition checks after a baseline condition check has been carried out.
+
 
 ***
 ## Summary String(s)
