@@ -39,6 +39,7 @@
 |[FMNH-498](https://jira.axiell.com/browse/FMNH-498) | esites | QrySitTab has wrong fields labels associated with columns | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | SUBMITTED |
 | [FMNH-499](https://jira.axiell.com/browse/FMNH-499) | ecatalogue | FMNH: V9.1 ecatalogue - Wrong label of Movement history table | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | SUBMITTED |
 | [FMNH-500](https://jira.axiell.com/browse/FMNH-500) | esites | FMNH: V9.1 esites - Reports aren't running correctly | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | SUBMITTED |
+| [FMNH-501](https://jira.axiell.com/browse/FMNH-501) | esites | FMNH: V9.1 esites - Error message when trying to save an edited record | V9.1 | Jira Ticket | JJ | 10-Jan-2025 | SUBMITTED |
 
 ***
 ## FIXED IN version 9.1 (2411271)
