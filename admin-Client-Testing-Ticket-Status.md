@@ -41,6 +41,12 @@
 | [FMNH-500](https://jira.axiell.com/browse/FMNH-500) | esites | FMNH: V9.1 esites - Reports aren't running correctly | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | SUBMITTED |
 | [FMNH-501](https://jira.axiell.com/browse/FMNH-501) | esites | FMNH: V9.1 esites - Error message when trying to save an edited record | V9.1 | Jira Ticket | JJ | 10-Jan-2025 | SUBMITTED |
 | [FMNH-502](https://jira.axiell.com/browse/FMNH-502) | esites | MNH: V9.1 esites - In Query Tab LatPreferredRadiusProbability is hidden behind Preferred Lat/Long Details group box. | V9.1 | Jira Ticket | JJ | 10-Jan-2025 | SUBMITTED |
+| [FMNH-503](https://jira.axiell.com/browse/FMNH-503) | ebibliography | FMNH: V9.1 ebibliography - summary line begins with a - | v9.1 | Jira Ticket | JJ | 14-Jan-2025 | SUBMITTED |
+| [FMNH-504](https://jira.axiell.com/browse/FMNH-504) | ebibliography | FMNH: V9.1 ebibliography - AdmModifiedBy is missing data for all records | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
+| [FMNH-505](https://jira.axiell.com/browse/FMNH-505) | ebibliography | FMNH: V9.1 ebibliography - NteTab - the rows were not migrated correctly | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
+| [FMNH-506](https://jira.axiell.com/browse/FMNH-506) | ebibliography | FMNH: V9.1 ebibliography - RefOtherIdentifierSource lookup list not showing migrated values even after resave | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
+| [FMNH-507](https://jira.axiell.com/browse/FMNH-507) | ebibliography | FMNH: V9.1 ebibliography - Not all fields were migrated  | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
+| [FMNH-508](https://jira.axiell.com/browse/FMNH-508) | ebibliography | FMNH: V9.1 ebibliography - QryRef1FTab - RefManuscript are hidden behind the Publication Details (cont) group box | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | INFORMATIONAL |
 
 ***
 ## FIXED IN version 9.1 (2411271)
