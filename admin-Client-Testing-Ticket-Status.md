@@ -13,6 +13,7 @@
 # IN PROGRESS - [Version 9.0]
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [FMNH-509](https://jira.axiell.com/browse/FMNH-509) | esites | FMNH: v9.1 esites LatLonTab - UTM fields and autocalculation | v9.1 | UTM Autocalc broken again | SG | 14-Jan-2025 | SUBMITTED |
 | IN00200888 | esites | FMNH: esites Update summarydata | v9 | Zendesk ticket | SG | 11-Dec-2023 | SUBMITTED |
 | [FMNH-450](https://jira.axiell.com/browse/FMNH-450) | estandards | FMNH: v9 estandards - problems inserting new 'Standard'-type record | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
 | [FMNH-452](https://jira.axiell.com/browse/FMNH-452) | estandards | FMNH: v9 estandards AllNteTab - attachment fields broken | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
