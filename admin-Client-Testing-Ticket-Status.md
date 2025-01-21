@@ -54,7 +54,7 @@
 | [FMNH-513](https://jira.axiell.com/browse/FMNH-513) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The following fields on the noted Tabs are missing calendar icons in query, display, edit and new modes. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
 | [FMNH-514](https://jira.axiell.com/browse/FMNH-514) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Crystal Reports aren't responding like they should | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
 | [FMNH-515](https://jira.axiell.com/browse/FMNH-515) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The logic between the Object tabs and the Loan Return tabs isn't working as expected | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
-
+| [FMNH-516](https://jira.axiell.com/browse/FMNH-516) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - No rows after the first on the Notes Tab [NteText0] field did not migrate. | v9.1 | Jira Ticket | JJ | 21-Jan-2025 | SUBMITTED |
 
 
 
