@@ -68,7 +68,7 @@
 | [FMNH-527](https://jira.axiell.com/browse/FMNH-527) | econservation | FMNH: V9.1 econservation - missing calendar icon | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-528](https://jira.axiell.com/browse/FMNH-528) | econservation | FMNH: V9.1 econservation - missing luts for CheRank | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-529](https://jira.axiell.com/browse/FMNH-529) | econservation | FMNH: V9.1 econservation - Logic on the CheVenue is not functioning as expected | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
-| [FMNH-530](https://jira.axiell.com/browse/FMNH-530) | econservation | FMNH: V9.1 Tools General- View Attachments tool is missing a column | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
+| [FMNH-530](https://jira.axiell.com/browse/FMNH-530) | Tools General | FMNH: V9.1 Tools General- View Attachments tool is missing a column | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-531](https://jira.axiell.com/browse/FMNH-531) | econservation | FMNH: V9.1 econservation - Create Child Record tool missing icons and a luts | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 
 
