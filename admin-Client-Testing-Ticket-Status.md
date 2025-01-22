@@ -13,7 +13,7 @@
 # IN PROGRESS - [Version 9.x]
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [FMNH-517](https://jira.axiell.com/browse/FMNH-517) | systemwide | FMNH: v9.1 Cannot remove gazeteer from favourites | 22-Jan-2025v9.1 | missing remove option | SG | 22-Jan-2025 | SUBMITTED |
+| [FMNH-517](https://jira.axiell.com/browse/FMNH-517) | systemwide | FMNH: v9.1 Cannot remove gazeteer from favourites | v9.1 | missing remove option | SG | 22-Jan-2025 | SUBMITTED |
 | [FMNH-509](https://jira.axiell.com/browse/FMNH-509) | esites | FMNH: v9.1 esites LatLonTab - UTM fields and autocalculation | v9.1 | UTM Autocalc broken again | SG | 14-Jan-2025 | SUBMITTED |
 | IN00200888 | esites | FMNH: esites Update summarydata | v9 | Zendesk ticket | SG | 11-Dec-2023 | SUBMITTED |
 | [FMNH-450](https://jira.axiell.com/browse/FMNH-450) | estandards | FMNH: v9 estandards - problems inserting new 'Standard'-type record | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
