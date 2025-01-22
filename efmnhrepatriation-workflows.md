@@ -11,3 +11,5 @@
 - ### [Repatriation - Website How-to](https://github.com/fieldmuseum/EMu-Documentation/discussions/1003) [~2024] 
   - Documentation related to https://repatriation.fieldmuseum.org
 
+- ### [How to import Intranet tours data to EMu](https://docs.google.com/document/d/1FO3swv5oDsXY9DAVt2tm_lk1m26Ww2Hk5Ty2z4kkgO0)
+- - See Theresa Reilly
