@@ -74,6 +74,7 @@
 | [FMNH-532](https://jira.axiell.com/browse/FMNH-532) | econservation | FMNH: V9.1 econservation - NteTab data did not migrate | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-534](https://jira.axiell.com/browse/FMNH-534) | eparties | FMNH: v9.1 eparties - NteTab resizing issue | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | SUBMITTED |
 | [FMNH-535](https://jira.axiell.com/browse/FMNH-535) | eparties | FMNH: v9.1 eparties - TasTab multiple issues | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | SUBMITTED |
+| [FMNH-536](https://jira.axiell.com/browse/FMNH-536) | econservation | FMNH: V9.1 econservation - User Groups  ExhibitsConservation and AnthroConservation are getting weird error messages. | v9.1 | Jira Ticket | JJ | 27-Jan-2025 | SUBMITTED |
 
 ***
 ## FIXED IN version 9.1 (2411271)
