@@ -77,6 +77,7 @@
 | [FMNH-537](https://jira.axiell.com/browse/FMNH-537) | eevents | FMNH: v9.1 eevents - VenVenueCompletionDate0 -resizing issue. | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
 | [FMNH-538](https://jira.axiell.com/browse/FMNH-538) | erights | FMNH: v9.1 erights - reverse attachment search | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
 | [FMNH-539](https://jira.axiell.com/browse/FMNH-539) | erights | FMNH: v9.1 erights - AllRig1Tab - Rig1WebLink missing link button | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
+| [FMNH-540](https://jira.axiell.com/browse/FMNH-540) | Tools | FMNH: v9.1 Tools - clarification and consistancy on Hierarchy Tabs "Add Records" button | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
 
 ***
 ## FIXED IN version 9.1 (2411271)
