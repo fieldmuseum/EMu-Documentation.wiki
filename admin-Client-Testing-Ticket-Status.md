@@ -38,7 +38,6 @@
 | [FMNH-491](https://jira.axiell.com/browse/FMNH-491)| efmnhrepatriation | FMNH: V9 efmnhrepatriation - Field label spacing issues | V9 | Jira Ticket | JJ | 23-Sep-2024 | UNRESOLVED Qry V 9.1 (2411271) |
 | [FMNH-495](https://jira.axiell.com/browse/FMNH-495) | ecatalogue | FMNH: v9 ecatalogue - Last Modified field updating for the entire table | V9 | Jira Ticket | JJ | 5-Nov-2024 | SUBMITTED |
 |[FMNH-496](https://jira.axiell.com/browse/FMNH-496) | ecatalogue | FMNH: v9 ecatalogue - SliHStain_tab incorrect field and discrepancy between query and display  | V9.1 | Jira Ticket | JJ | 10-Dec-2024 | SUBMITTED |
-|[FMNH-497](https://jira.axiell.com/browse/FMNH-497) | ecatalogue / eevents | FMNH: v9.1 ecatalogue/eevents - relocate tool not working/missing. This is also an issue for [Deanna at MSI](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00242410) | V9.1 | Jira Ticket | SG | 12-Dec-2024 | SUBMITTED |
 |[FMNH-498](https://jira.axiell.com/browse/FMNH-498) | esites | QrySitTab has wrong fields labels associated with columns | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | SUBMITTED |
 | [FMNH-499](https://jira.axiell.com/browse/FMNH-499) | ecatalogue | FMNH: V9.1 ecatalogue - Wrong label of Movement history table | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | SUBMITTED |
 | [FMNH-500](https://jira.axiell.com/browse/FMNH-500) | esites | FMNH: V9.1 esites - Reports aren't running correctly | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | SUBMITTED |
@@ -105,6 +104,7 @@
 | [FMNH-492](https://jira.axiell.com/browse/FMNH-492) | efmnhrepatriation | FMNH: V9 efmnhrepatriation - Fields disappear in one or more modes during tab resizing | V9 | Jira Ticket | JJ | 23-Sep-2024 | RESOLVED |
 | [FMNH-493](https://jira.axiell.com/browse/FMNH-493) | efmnhrepatriation| FMNH: V9 efmnhrepatriation - Can not check box on QryInf3Tab | V9 | Jira Ticket | JJ | 23-Sep-2024 | RESOLVED |
 | [FMNH-494](https://jira.axiell.com/browse/FMNH-494) | efmnhrepatriation | FMNH: V9 efmnhrepatriation - make the IntDetails field larger. | V9 | Jira Ticket | JJ | 25-Sep-2024 | RESOLVED |
+|[FMNH-497](https://jira.axiell.com/browse/FMNH-497) | ecatalogue / eevents | FMNH: v9.1 ecatalogue/eevents - relocate tool not working/missing. This is also an issue for [Deanna at MSI](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00242410) | V9.1 | Jira Ticket | SG | 12-Dec-2024 | RESOLVED |
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
