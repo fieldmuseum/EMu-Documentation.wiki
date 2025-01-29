@@ -70,5 +70,13 @@ Used by: EAF Lab staff, Anthropology
 Data entry standards [googledoc](https://docs.google.com/document/d/1ENKI6Zc8O7LFQU62QQUYSnjjyS-vvFWepS8qglve_7Y)
 In Use? Yes
 
+***
+
+## XCT - Scan Requests
+Used by: XCT Lab staff
+- Data entry standards & instructions -- **[googledoc](https://docs.google.com/document/d/1kLUV5J3KTG5kaOm-dVFvtnxAsiKw3ZRmvrqPiHPtrl4)**
+- EMu Events Import prep-sheet -- **[googledoc](https://docs.google.com/spreadsheets/d/1NvpUAHpc7NkzgtuSNH3aQq5w1bBWZsnxb8WJSPCWejo/edit?gid=1931654859#gid=1931654859&range=A1)**
+In Use? Yes
+
 
 
