@@ -73,7 +73,7 @@
 | [FMNH-532](https://jira.axiell.com/browse/FMNH-532) | econservation | FMNH: V9.1 econservation - NteTab data did not migrate | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-534](https://jira.axiell.com/browse/FMNH-534) | eparties | FMNH: v9.1 eparties - NteTab resizing issue | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | SUBMITTED |
 | [FMNH-535](https://jira.axiell.com/browse/FMNH-535) | eparties | FMNH: v9.1 eparties - TasTab multiple issues | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | SUBMITTED |
-| [FMNH-536](https://jira.axiell.com/browse/FMNH-536) | econservation | FMNH: V9.1 econservation - User Groups  ExhibitsConservation and AnthroConservation are getting weird error messages. | v9.1 | Jira Ticket | JJ | 27-Jan-2025 | SUBMITTED |
+| [FMNH-536](https://jira.axiell.com/browse/FMNH-536) | econservation | FMNH: V9.1 econservation - User Groups  ExhibitsConservation and AnthroConservation are getting weird error messages. | v9.1 | Jira Ticket [ZenDask 76278](https://fieldmuseum.zendesk.com/agent/tickets/76278) | JJ | 27-Jan-2025 | SUBMITTED |
 | [FMNH-537](https://jira.axiell.com/browse/FMNH-537) | eevents | FMNH: v9.1 eevents - VenVenueCompletionDate0 -resizing issue. | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
 | [FMNH-538](https://jira.axiell.com/browse/FMNH-538) | erights | FMNH: v9.1 erights - reverse attachment search | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
 | [FMNH-539](https://jira.axiell.com/browse/FMNH-539) | erights | FMNH: v9.1 erights - AllRig1Tab - Rig1WebLink missing link button | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
