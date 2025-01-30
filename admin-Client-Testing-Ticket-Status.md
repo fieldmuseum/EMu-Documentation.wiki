@@ -13,6 +13,7 @@
 # IN PROGRESS - [Version 9.x]
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [FMNH-541](https://jira.axiell.com/browse/FMNH-541) | eexhibitobjects | FMNH: v9.1 eexhibitobjects - AllOveTab - StaCurrentLocationRef rnot reading through  | v9.1 | StaCurrentLocationRef field | SG | 30-Jan-2025 | SUBMITTED |
 | [FMNH-533](https://jira.axiell.com/browse/FMNH-533) | enarratives | FMNH: v9.1 enarratives - AllColTab - field not displaying summarydata | v9.1 | ColCollectionEventsRef_tab field | SG | 23-Jan-2025 | SUBMITTED |
 | [FMNH-517](https://jira.axiell.com/browse/FMNH-517) | systemwide | FMNH: v9.1 Cannot remove gazeteer from favourites | v9.1 | missing remove option | SG | 22-Jan-2025 | SUBMITTED |
 | [FMNH-509](https://jira.axiell.com/browse/FMNH-509) | esites | FMNH: v9.1 esites LatLonTab - UTM fields and autocalculation | v9.1 | UTM Autocalc broken again | SG | 14-Jan-2025 | SUBMITTED |
