@@ -16,7 +16,7 @@
 | [FMNH-541](https://jira.axiell.com/browse/FMNH-541) | eexhibitobjects | FMNH: v9.1 eexhibitobjects - AllOveTab - StaCurrentLocationRef rnot reading through  | v9.1 | StaCurrentLocationRef field | SG | 30-Jan-2025 | SUBMITTED |
 | [FMNH-533](https://jira.axiell.com/browse/FMNH-533) | enarratives | FMNH: v9.1 enarratives - AllColTab - field not displaying summarydata | v9.1 | ColCollectionEventsRef_tab field | SG | 23-Jan-2025 | SUBMITTED |
 | [FMNH-517](https://jira.axiell.com/browse/FMNH-517) | systemwide | FMNH: v9.1 Cannot remove gazeteer from favourites | v9.1 | missing remove option | SG | 22-Jan-2025 | SUBMITTED |
-| [FMNH-509](https://jira.axiell.com/browse/FMNH-509) | esites | FMNH: v9.1 esites LatLonTab - UTM fields and autocalculation | v9.1 | UTM Autocalc broken again | SG | 14-Jan-2025 | SUBMITTED |
+| [FMNH-509](https://jira.axiell.com/browse/FMNH-509) | esites | FMNH: v9.1 esites LatLonTab - UTM fields and autocalculation | v9.1 | UTM Autocalc broken again | SG | 14-Jan-2025 | RESOLVED in v9.1|
 | IN00200888 | esites | FMNH: esites Update summarydata | v9 | Zendesk ticket | SG | 11-Dec-2023 | SUBMITTED |
 | [FMNH-450](https://jira.axiell.com/browse/FMNH-450) | estandards | FMNH: v9 estandards - problems inserting new 'Standard'-type record | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
 | [FMNH-452](https://jira.axiell.com/browse/FMNH-452) | estandards | FMNH: v9 estandards AllNteTab - attachment fields broken | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
