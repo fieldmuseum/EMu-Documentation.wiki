@@ -24,7 +24,7 @@
 | [FMNH-454](https://jira.axiell.com/browse/FMNH-454) | estandards | FMNH: v9 estandards - Defining keys for Standards exports | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
 | [FMNH-455](https://jira.axiell.com/browse/FMNH-455) | estandards | FMNH: v9 estandards - Defining column order for exported Standards | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
 | [FMNH-456](https://jira.axiell.com/browse/FMNH-456) | etaxonomy | FMNH: v9 etaxonomy - Traits table Import problem - TraitID | v9 | Jira ticket | KW | 28-May-2024 | SUBMITTED |
-| [FMNH-457](https://jira.axiell.com/browse/FMNH-457) | ecatalogue | FMNH: v9 ecatalogue - Date fields missing calendar icons | v9 | Jira Ticket | JJ | 04-Jun-2024 | PARTIAL V9.1 (2411271) | 
+| [FMNH-457](https://jira.axiell.com/browse/FMNH-457) | ecatalogue | FMNH: v9 ecatalogue - Date fields missing calendar icons | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED V9.1 (2502181) | 
 | [FMNH-458](https://jira.axiell.com/browse/FMNH-458) | ecatalogue | FMNH: v9 ecatalogue -Tabs with fields that have misaligned field labels. | v9 | Jira Ticket | JJ | 04-Jun-2024 | PARTIAL V9.1 (2411271) | 
 | [FMNH-459](https://jira.axiell.com/browse/FMNH-459) | ecatalogue | FMNH-459	FMNH: v9 ecatalogue - Tabs with resizing issues | v9 | Jira Ticket | JJ | 04-Jun-2024 | PARTIAL V 9.1 (2411271)| 
 | [FMNH-463](https://jira.axiell.com/browse/FMNH-463) | ecatalogue | FMNH: v9 ecatalogue - ElecTab indicators with logic that are inappropriately allowing manual checking in New and Edit modes | v9 | Jira Ticket | JJ | 04-Jun-2024 | PARTIAL V 9.1 | 
