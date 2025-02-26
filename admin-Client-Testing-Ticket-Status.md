@@ -21,7 +21,6 @@
 | [FMNH-454](https://jira.axiell.com/browse/FMNH-454) | estandards | FMNH: v9 estandards - Defining keys for Standards exports | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
 | [FMNH-455](https://jira.axiell.com/browse/FMNH-455) | estandards | FMNH: v9 estandards - Defining column order for exported Standards | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
 | [FMNH-456](https://jira.axiell.com/browse/FMNH-456) | etaxonomy | FMNH: v9 etaxonomy - Traits table Import problem - TraitID | v9 | Jira ticket | KW | 28-May-2024 | SUBMITTED |
-| [FMNH-457](https://jira.axiell.com/browse/FMNH-457) | ecatalogue | FMNH: v9 ecatalogue - Date fields missing calendar icons | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED V9.1 (2502181) | 
 | [FMNH-459](https://jira.axiell.com/browse/FMNH-459) | ecatalogue | FMNH-459	FMNH: v9 ecatalogue - Tabs with resizing issues | v9 | Jira Ticket | JJ | 04-Jun-2024 | PARTIAL V 9.1 (2411271)| 
 | [FMNH-463](https://jira.axiell.com/browse/FMNH-463) | ecatalogue | FMNH: v9 ecatalogue - ElecTab indicators with logic that are inappropriately allowing manual checking in New and Edit modes | v9 | Jira Ticket | JJ | 04-Jun-2024 | PARTIAL V 9.1 | 
 | [FMNH-468](https://jira.axiell.com/browse/FMNH-468) | ecatalogue | FMNH: v9 ecatalogue - alookup list icon with no lookup list | v9 | Jira Ticket | JJ | 05-Jun-2024 | UNRESOLVED V 9.1 (2411271) | 
@@ -50,7 +49,6 @@
 | [FMNH-526](https://jira.axiell.com/browse/FMNH-526) | econservation | FMNH: V9.1 econservation - we need more room for field. | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-527](https://jira.axiell.com/browse/FMNH-527) | econservation | FMNH: V9.1 econservation - missing calendar icon | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-528](https://jira.axiell.com/browse/FMNH-528) | econservation | FMNH: V9.1 econservation - missing luts for CheRank | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
-| [FMNH-529](https://jira.axiell.com/browse/FMNH-529) | econservation | FMNH: V9.1 econservation - Logic on the CheVenue is not functioning as expected | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED (2502181) |
 | [FMNH-530](https://jira.axiell.com/browse/FMNH-530) | Tools General | FMNH: V9.1 Tools General- View Attachments tool is missing a column | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-531](https://jira.axiell.com/browse/FMNH-531) | econservation | FMNH: V9.1 econservation - Create Child Record tool missing icons and a luts | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-532](https://jira.axiell.com/browse/FMNH-532) | econservation | FMNH: V9.1 econservation - NteTab data did not migrate | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
@@ -59,7 +57,6 @@
 | [FMNH-536](https://jira.axiell.com/browse/FMNH-536) | econservation | FMNH: V9.1 econservation - User Groups  ExhibitsConservation and AnthroConservation are getting weird error messages. | v9.1 | Jira Ticket [ZenDask 76278](https://fieldmuseum.zendesk.com/agent/tickets/76278) | JJ | 27-Jan-2025 | SUBMITTED |
 | [FMNH-537](https://jira.axiell.com/browse/FMNH-537) | eevents | FMNH: v9.1 eevents - VenVenueCompletionDate0 -resizing issue. | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
 | [FMNH-538](https://jira.axiell.com/browse/FMNH-538) | erights | FMNH: v9.1 erights - reverse attachment search | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
-| [FMNH-539](https://jira.axiell.com/browse/FMNH-539) | erights | FMNH: v9.1 erights - AllRig1Tab - Rig1WebLink missing link button | v9.1 | Jira Ticket | KW | 28-Jan-2025 | RESOLVED (2502181) |
 | [FMNH-540](https://jira.axiell.com/browse/FMNH-540) | Tools | FMNH: v9.1 Tools - clarification and consistancy on Hierarchy Tabs "Add Records" button | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
 
 ***
@@ -92,6 +89,7 @@
 | [FMNH-541](https://jira.axiell.com/browse/FMNH-541) | eexhibitobjects | FMNH: v9.1 eexhibitobjects - AllOveTab - StaCurrentLocationRef rnot reading through  | v9.1 | StaCurrentLocationRef field | SG | 13-Feb-2025 | RESOLVED in v9.1 |
 | [FMNH-533](https://jira.axiell.com/browse/FMNH-533) | enarratives | FMNH: v9.1 enarratives - AllColTab - field not displaying summarydata | v9.1 | ColCollectionEventsRef_tab field | SG | 13-Feb-2025 | RESOLVED in v9.1|
 | [FMNH-509](https://jira.axiell.com/browse/FMNH-509) | esites | FMNH: v9.1 esites LatLonTab - UTM fields and autocalculation | v9.1 | UTM Autocalc broken again | SG | 13-Feb-2025 | RESOLVED in v9.1|
+| [FMNH-457](https://jira.axiell.com/browse/FMNH-457) | ecatalogue | FMNH: v9 ecatalogue - Date fields missing calendar icons | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED V9.1 (2502181) | 
 | [FMNH-458](https://jira.axiell.com/browse/FMNH-458) | ecatalogue | FMNH: v9 ecatalogue -Tabs with fields that have misaligned field labels. | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED (2502181) | 
 | [FMNH-464](https://jira.axiell.com/browse/FMNH-464) | ecatalogue | FMNH: v9 ecatalogue - Tabs missing from Display completely | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED 9.1 (2502181) [github #1225](https://github.com/fieldmuseum/EMu-Documentation/issues/1225) and [#1227](https://github.com/fieldmuseum/EMu-Documentation/issues/1227) | 
 | [FMNH-469](https://jira.axiell.com/browse/FMNH-469) | ecatalogue | FMNH: v9 ecatalogue - PriLoanStatus | v9 | Jira Ticket | JJ | 06-Jun-2024 | RESOLVED | 
@@ -107,6 +105,8 @@
 | [FMNH-508](https://jira.axiell.com/browse/FMNH-508) | ebibliography | FMNH: V9.1 ebibliography - QryRef1FTab - RefManuscript are hidden behind the Publication Details (cont) group box | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | INFORMATIONAL |
 | [FMNH-510](https://jira.axiell.com/browse/FMNH-510) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Tabs with field alignment issues associated with resizing the window. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED 9.1 (2502181) |
 | [FMNH-512](https://jira.axiell.com/browse/FMNH-512) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Unable to search the TraInvoiceNo field on the InvTab. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED 9.1 (2502181) |
+| [FMNH-529](https://jira.axiell.com/browse/FMNH-529) | econservation | FMNH: V9.1 econservation - Logic on the CheVenue is not functioning as expected | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED (2502181) |
+| [FMNH-539](https://jira.axiell.com/browse/FMNH-539) | erights | FMNH: v9.1 erights - AllRig1Tab - Rig1WebLink missing link button | v9.1 | Jira Ticket | KW | 28-Jan-2025 | RESOLVED (2502181) |
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
