@@ -13,10 +13,7 @@
 # IN PROGRESS - [Version 9.x]
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [FMNH-541](https://jira.axiell.com/browse/FMNH-541) | eexhibitobjects | FMNH: v9.1 eexhibitobjects - AllOveTab - StaCurrentLocationRef rnot reading through  | v9.1 | StaCurrentLocationRef field | SG | 13-Feb-2025 | RESOLVED in v9.1 |
-| [FMNH-533](https://jira.axiell.com/browse/FMNH-533) | enarratives | FMNH: v9.1 enarratives - AllColTab - field not displaying summarydata | v9.1 | ColCollectionEventsRef_tab field | SG | 13-Feb-2025 | RESOLVED in v9.1|
 | [FMNH-517](https://jira.axiell.com/browse/FMNH-517) | systemwide | FMNH: v9.1 Cannot remove gazeteer from favourites | v9.1 | missing remove option | SG | 22-Jan-2025 | SUBMITTED |
-| [FMNH-509](https://jira.axiell.com/browse/FMNH-509) | esites | FMNH: v9.1 esites LatLonTab - UTM fields and autocalculation | v9.1 | UTM Autocalc broken again | SG | 13-Feb-2025 | RESOLVED in v9.1|
 | IN00200888 | esites | FMNH: esites Update summarydata | v9 | Zendesk ticket | SG | 11-Dec-2023 | SUBMITTED |
 | [FMNH-450](https://jira.axiell.com/browse/FMNH-450) | estandards | FMNH: v9 estandards - problems inserting new 'Standard'-type record | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
 | [FMNH-452](https://jira.axiell.com/browse/FMNH-452) | estandards | FMNH: v9 estandards AllNteTab - attachment fields broken | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
@@ -25,34 +22,19 @@
 | [FMNH-455](https://jira.axiell.com/browse/FMNH-455) | estandards | FMNH: v9 estandards - Defining column order for exported Standards | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
 | [FMNH-456](https://jira.axiell.com/browse/FMNH-456) | etaxonomy | FMNH: v9 etaxonomy - Traits table Import problem - TraitID | v9 | Jira ticket | KW | 28-May-2024 | SUBMITTED |
 | [FMNH-457](https://jira.axiell.com/browse/FMNH-457) | ecatalogue | FMNH: v9 ecatalogue - Date fields missing calendar icons | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED V9.1 (2502181) | 
-| [FMNH-458](https://jira.axiell.com/browse/FMNH-458) | ecatalogue | FMNH: v9 ecatalogue -Tabs with fields that have misaligned field labels. | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED (2502181) | 
 | [FMNH-459](https://jira.axiell.com/browse/FMNH-459) | ecatalogue | FMNH-459	FMNH: v9 ecatalogue - Tabs with resizing issues | v9 | Jira Ticket | JJ | 04-Jun-2024 | PARTIAL V 9.1 (2411271)| 
 | [FMNH-463](https://jira.axiell.com/browse/FMNH-463) | ecatalogue | FMNH: v9 ecatalogue - ElecTab indicators with logic that are inappropriately allowing manual checking in New and Edit modes | v9 | Jira Ticket | JJ | 04-Jun-2024 | PARTIAL V 9.1 | 
-| [FMNH-464](https://jira.axiell.com/browse/FMNH-464) | ecatalogue | FMNH: v9 ecatalogue - Tabs missing from Display completely | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED 9.1 (2502181) [github #1225](https://github.com/fieldmuseum/EMu-Documentation/issues/1225) and [#1227](https://github.com/fieldmuseum/EMu-Documentation/issues/1227) | 
 | [FMNH-468](https://jira.axiell.com/browse/FMNH-468) | ecatalogue | FMNH: v9 ecatalogue - alookup list icon with no lookup list | v9 | Jira Ticket | JJ | 05-Jun-2024 | UNRESOLVED V 9.1 (2411271) | 
-| [FMNH-469](https://jira.axiell.com/browse/FMNH-469) | ecatalogue | FMNH: v9 ecatalogue - PriLoanStatus | v9 | Jira Ticket | JJ | 06-Jun-2024 | RESOLVED | 
-| [FMNH-475](https://jira.axiell.com/browse/FMNH-475) | ecollectionevents | FMNH: ecollectionevents: v9 - AllCol1Tab Field labels overrun eachother | V9 | Jira Ticket | JJ | 9-Jul-2024 | RESOLVED V 9.1 (2502181)|
-| [FMNH-476](https://jira.axiell.com/browse/FMNH-476) | ecollectionevents | FMNH: v9 ecollectionevents - QryAquTab Field labels overrun eachother | V9| Jira Ticket | JJ | 9-Jul-2024 | RESOLVED V 9.1 (2502181) |
 | [FMNH-478](https://jira.axiell.com/browse/FMNH-478) | Reports | FMNH: v9 Reports - We've tested 32 bit versus 64 bit computers and Microsoft reports | V9 | Jira Ticket | JJ | 25-Jul-2024 | UNRESOLVED V 9.1 (2411271) |
 | [FMNH-488](https://jira.axiell.com/browse/FMNH-488) | ecatalogue | FMNH: V9 ecatalogue - column missing from Global Replace tool | v9 | Jira Ticket | JJ | 6-Sep-2024 | RESOLVED V9.1 (2411271) added Global replace question |
 | [FMNH-489](https://jira.axiell.com/browse/FMNH-489) | Tasks notification | FMNH: V9 General - Task tab notification functionality | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
-| [FMNH-491](https://jira.axiell.com/browse/FMNH-491)| efmnhrepatriation | FMNH: V9 efmnhrepatriation - Field label spacing issues | V9 | Jira Ticket | JJ | 23-Sep-2024 | RESOLVED V 9.1 (2502181) |
-| [FMNH-495](https://jira.axiell.com/browse/FMNH-495) | ecatalogue | FMNH: v9 ecatalogue - Last Modified field updating for the entire table | V9 | Jira Ticket | JJ | 5-Nov-2024 | RESOLVED 9.1 (2502181)  |
-|[FMNH-496](https://jira.axiell.com/browse/FMNH-496) | ecatalogue | FMNH: v9 ecatalogue - SliHStain_tab incorrect field and discrepancy between query and display  | V9.1 | Jira Ticket | JJ | 10-Dec-2024 | RESOVLED 9.1 (2502181) |
-|[FMNH-498](https://jira.axiell.com/browse/FMNH-498) | esites | QrySitTab has wrong fields labels associated with columns | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | RESOLVED 9.1 (2502181) |
-| [FMNH-499](https://jira.axiell.com/browse/FMNH-499) | ecatalogue | FMNH: V9.1 ecatalogue - Wrong label of Movement history table | V9.1 | Jira Ticket [Zen Desk 76284](https://fieldmuseum.zendesk.com/agent/tickets/76284)| JJ | 19-Dec-2024 | RESOLVED 9.1 (2502181) |
-| [FMNH-500](https://jira.axiell.com/browse/FMNH-500) | esites | FMNH: V9.1 esites - Reports aren't running correctly | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | RESOLVED 9.1 (2502181) |
 | [FMNH-501](https://jira.axiell.com/browse/FMNH-501) | esites | FMNH: V9.1 esites - Error message when trying to save an edited record | V9.1 | Jira Ticket | JJ | 10-Jan-2025 | SUBMITTED |
-| [FMNH-502](https://jira.axiell.com/browse/FMNH-502) | esites | MNH: V9.1 esites - In Query Tab LatPreferredRadiusProbability is hidden behind Preferred Lat/Long Details group box. | V9.1 | Jira Ticket | JJ | 10-Jan-2025 | RESOLVED 9.1 (2502181) |
 | [FMNH-503](https://jira.axiell.com/browse/FMNH-503) | ebibliography | FMNH: V9.1 ebibliography - summary line begins with a - | v9.1 | Jira Ticket | JJ | 14-Jan-2025 | SUBMITTED |
 | [FMNH-504](https://jira.axiell.com/browse/FMNH-504) | ebibliography | FMNH: V9.1 ebibliography - AdmModifiedBy is missing data for all records | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
 | [FMNH-505](https://jira.axiell.com/browse/FMNH-505) | ebibliography | FMNH: V9.1 ebibliography - NteTab - the rows were not migrated correctly | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
 | [FMNH-506](https://jira.axiell.com/browse/FMNH-506) | ebibliography | FMNH: V9.1 ebibliography - RefOtherIdentifierSource lookup list not showing migrated values even after resave | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED W/REBUILD |
 | [FMNH-507](https://jira.axiell.com/browse/FMNH-507) | ebibliography | FMNH: V9.1 ebibliography - Not all fields were migrated  | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
-| [FMNH-508](https://jira.axiell.com/browse/FMNH-508) | ebibliography | FMNH: V9.1 ebibliography - QryRef1FTab - RefManuscript are hidden behind the Publication Details (cont) group box | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | INFORMATIONAL |
-| [FMNH-510](https://jira.axiell.com/browse/FMNH-510) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Tabs with field alignment issues associated with resizing the window. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED 9.1 (2502181) |
 | [FMNH-511](https://jira.axiell.com/browse/FMNH-511) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Tabs with truncated field labels | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
-| [FMNH-512](https://jira.axiell.com/browse/FMNH-512) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Unable to search the TraInvoiceNo field on the InvTab. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED 9.1 (2502181) |
 | [FMNH-513](https://jira.axiell.com/browse/FMNH-513) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The following fields on the noted Tabs are missing calendar icons in query, display, edit and new modes. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
 | [FMNH-514](https://jira.axiell.com/browse/FMNH-514) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Crystal Reports aren't responding like they should | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
 | [FMNH-515](https://jira.axiell.com/browse/FMNH-515) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The logic between the Object tabs and the Loan Return tabs isn't working as expected | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
@@ -81,7 +63,7 @@
 | [FMNH-540](https://jira.axiell.com/browse/FMNH-540) | Tools | FMNH: v9.1 Tools - clarification and consistancy on Hierarchy Tabs "Add Records" button | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
 
 ***
-## FIXED IN version 9.1 (2411271)
+## FIXED IN version 9.X (2411271 or 2502181 )
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [FMNH-460](https://jira.axiell.com/browse/FMNH-460) | ecatalogue | FMNH: v9 ecatalogue - Admin Tab Legacy data not readonly | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED | 
@@ -107,6 +89,24 @@
 | [FMNH-493](https://jira.axiell.com/browse/FMNH-493) | efmnhrepatriation| FMNH: V9 efmnhrepatriation - Can not check box on QryInf3Tab | V9 | Jira Ticket | JJ | 23-Sep-2024 | RESOLVED |
 | [FMNH-494](https://jira.axiell.com/browse/FMNH-494) | efmnhrepatriation | FMNH: V9 efmnhrepatriation - make the IntDetails field larger. | V9 | Jira Ticket | JJ | 25-Sep-2024 | RESOLVED |
 |[FMNH-497](https://jira.axiell.com/browse/FMNH-497) | ecatalogue / eevents | FMNH: v9.1 ecatalogue/eevents - relocate tool not working/missing. This is also an issue for [Deanna at MSI](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00242410) | V9.1 | Jira Ticket | SG | 12-Dec-2024 | RESOLVED |
+| [FMNH-541](https://jira.axiell.com/browse/FMNH-541) | eexhibitobjects | FMNH: v9.1 eexhibitobjects - AllOveTab - StaCurrentLocationRef rnot reading through  | v9.1 | StaCurrentLocationRef field | SG | 13-Feb-2025 | RESOLVED in v9.1 |
+| [FMNH-533](https://jira.axiell.com/browse/FMNH-533) | enarratives | FMNH: v9.1 enarratives - AllColTab - field not displaying summarydata | v9.1 | ColCollectionEventsRef_tab field | SG | 13-Feb-2025 | RESOLVED in v9.1|
+| [FMNH-509](https://jira.axiell.com/browse/FMNH-509) | esites | FMNH: v9.1 esites LatLonTab - UTM fields and autocalculation | v9.1 | UTM Autocalc broken again | SG | 13-Feb-2025 | RESOLVED in v9.1|
+| [FMNH-458](https://jira.axiell.com/browse/FMNH-458) | ecatalogue | FMNH: v9 ecatalogue -Tabs with fields that have misaligned field labels. | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED (2502181) | 
+| [FMNH-464](https://jira.axiell.com/browse/FMNH-464) | ecatalogue | FMNH: v9 ecatalogue - Tabs missing from Display completely | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED 9.1 (2502181) [github #1225](https://github.com/fieldmuseum/EMu-Documentation/issues/1225) and [#1227](https://github.com/fieldmuseum/EMu-Documentation/issues/1227) | 
+| [FMNH-469](https://jira.axiell.com/browse/FMNH-469) | ecatalogue | FMNH: v9 ecatalogue - PriLoanStatus | v9 | Jira Ticket | JJ | 06-Jun-2024 | RESOLVED | 
+| [FMNH-475](https://jira.axiell.com/browse/FMNH-475) | ecollectionevents | FMNH: ecollectionevents: v9 - AllCol1Tab Field labels overrun eachother | V9 | Jira Ticket | JJ | 9-Jul-2024 | RESOLVED V 9.1 (2502181)|
+| [FMNH-476](https://jira.axiell.com/browse/FMNH-476) | ecollectionevents | FMNH: v9 ecollectionevents - QryAquTab Field labels overrun eachother | V9| Jira Ticket | JJ | 9-Jul-2024 | RESOLVED V 9.1 (2502181) |
+| [FMNH-491](https://jira.axiell.com/browse/FMNH-491)| efmnhrepatriation | FMNH: V9 efmnhrepatriation - Field label spacing issues | V9 | Jira Ticket | JJ | 23-Sep-2024 | RESOLVED V 9.1 (2502181) |
+| [FMNH-495](https://jira.axiell.com/browse/FMNH-495) | ecatalogue | FMNH: v9 ecatalogue - Last Modified field updating for the entire table | V9 | Jira Ticket | JJ | 5-Nov-2024 | RESOLVED 9.1 (2502181)  |
+|[FMNH-496](https://jira.axiell.com/browse/FMNH-496) | ecatalogue | FMNH: v9 ecatalogue - SliHStain_tab incorrect field and discrepancy between query and display  | V9.1 | Jira Ticket | JJ | 10-Dec-2024 | RESOVLED 9.1 (2502181) |
+|[FMNH-498](https://jira.axiell.com/browse/FMNH-498) | esites | QrySitTab has wrong fields labels associated with columns | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | RESOLVED 9.1 (2502181) |
+| [FMNH-499](https://jira.axiell.com/browse/FMNH-499) | ecatalogue | FMNH: V9.1 ecatalogue - Wrong label of Movement history table | V9.1 | Jira Ticket [Zen Desk 76284](https://fieldmuseum.zendesk.com/agent/tickets/76284)| JJ | 19-Dec-2024 | RESOLVED 9.1 (2502181) |
+| [FMNH-500](https://jira.axiell.com/browse/FMNH-500) | esites | FMNH: V9.1 esites - Reports aren't running correctly | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | RESOLVED 9.1 (2502181) |
+| [FMNH-502](https://jira.axiell.com/browse/FMNH-502) | esites | MNH: V9.1 esites - In Query Tab LatPreferredRadiusProbability is hidden behind Preferred Lat/Long Details group box. | V9.1 | Jira Ticket | JJ | 10-Jan-2025 | RESOLVED 9.1 (2502181) |
+| [FMNH-508](https://jira.axiell.com/browse/FMNH-508) | ebibliography | FMNH: V9.1 ebibliography - QryRef1FTab - RefManuscript are hidden behind the Publication Details (cont) group box | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | INFORMATIONAL |
+| [FMNH-510](https://jira.axiell.com/browse/FMNH-510) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Tabs with field alignment issues associated with resizing the window. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED 9.1 (2502181) |
+| [FMNH-512](https://jira.axiell.com/browse/FMNH-512) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Unable to search the TraInvoiceNo field on the InvTab. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED 9.1 (2502181) |
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
