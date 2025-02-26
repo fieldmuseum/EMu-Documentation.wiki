@@ -42,7 +42,7 @@ Network Relationships can also reflect natural history relationships between sep
 
 ### Status
 * Version 9
-* Fund Pending - FMCollections Security 1st quarter 2025
+* Fund Pending - FMCollections Security 1st quarter 2025 ON HOLD
 * FMNH Specific customisation
 
 ## Details
@@ -58,7 +58,7 @@ Network Relationships can also reflect natural history relationships between sep
 
 ### Status
 * Version 9
-* Funded - FMIT 
+* Funded - FMIT In Progress
 * FMNH Specific customisation
 
 ## Details
