@@ -37,7 +37,7 @@
 | [FMNH-488](https://jira.axiell.com/browse/FMNH-488) | ecatalogue | FMNH: V9 ecatalogue - column missing from Global Replace tool | v9 | Jira Ticket | JJ | 6-Sep-2024 | RESOLVED V9.1 (2411271) added Global replace question |
 | [FMNH-489](https://jira.axiell.com/browse/FMNH-489) | Tasks notification | FMNH: V9 General - Task tab notification functionality | v9 | Jira Ticket | JJ | 6-Sep-2024 | SUBMITTED |
 | [FMNH-491](https://jira.axiell.com/browse/FMNH-491)| efmnhrepatriation | FMNH: V9 efmnhrepatriation - Field label spacing issues | V9 | Jira Ticket | JJ | 23-Sep-2024 | RESOLVED V 9.1 (2502181) |
-| [FMNH-495](https://jira.axiell.com/browse/FMNH-495) | ecatalogue | FMNH: v9 ecatalogue - Last Modified field updating for the entire table | V9 | Jira Ticket | JJ | 5-Nov-2024 | SUBMITTED |
+| [FMNH-495](https://jira.axiell.com/browse/FMNH-495) | ecatalogue | FMNH: v9 ecatalogue - Last Modified field updating for the entire table | V9 | Jira Ticket | JJ | 5-Nov-2024 | RESOLVED 9.1 (2502181)  |
 |[FMNH-496](https://jira.axiell.com/browse/FMNH-496) | ecatalogue | FMNH: v9 ecatalogue - SliHStain_tab incorrect field and discrepancy between query and display  | V9.1 | Jira Ticket | JJ | 10-Dec-2024 | SUBMITTED |
 |[FMNH-498](https://jira.axiell.com/browse/FMNH-498) | esites | QrySitTab has wrong fields labels associated with columns | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | SUBMITTED |
 | [FMNH-499](https://jira.axiell.com/browse/FMNH-499) | ecatalogue | FMNH: V9.1 ecatalogue - Wrong label of Movement history table | V9.1 | Jira Ticket [Zen Desk 76284](https://fieldmuseum.zendesk.com/agent/tickets/76284)| JJ | 19-Dec-2024 | SUBMITTED |
