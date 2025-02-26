@@ -43,7 +43,7 @@
 | [FMNH-499](https://jira.axiell.com/browse/FMNH-499) | ecatalogue | FMNH: V9.1 ecatalogue - Wrong label of Movement history table | V9.1 | Jira Ticket [Zen Desk 76284](https://fieldmuseum.zendesk.com/agent/tickets/76284)| JJ | 19-Dec-2024 | RESOLVED 9.1 (2502181) |
 | [FMNH-500](https://jira.axiell.com/browse/FMNH-500) | esites | FMNH: V9.1 esites - Reports aren't running correctly | V9.1 | Jira Ticket | JJ | 19-Dec-2024 | RESOLVED 9.1 (2502181) |
 | [FMNH-501](https://jira.axiell.com/browse/FMNH-501) | esites | FMNH: V9.1 esites - Error message when trying to save an edited record | V9.1 | Jira Ticket | JJ | 10-Jan-2025 | SUBMITTED |
-| [FMNH-502](https://jira.axiell.com/browse/FMNH-502) | esites | MNH: V9.1 esites - In Query Tab LatPreferredRadiusProbability is hidden behind Preferred Lat/Long Details group box. | V9.1 | Jira Ticket | JJ | 10-Jan-2025 | SUBMITTED |
+| [FMNH-502](https://jira.axiell.com/browse/FMNH-502) | esites | MNH: V9.1 esites - In Query Tab LatPreferredRadiusProbability is hidden behind Preferred Lat/Long Details group box. | V9.1 | Jira Ticket | JJ | 10-Jan-2025 | RESOLVED 9.1 (2502181) |
 | [FMNH-503](https://jira.axiell.com/browse/FMNH-503) | ebibliography | FMNH: V9.1 ebibliography - summary line begins with a - | v9.1 | Jira Ticket | JJ | 14-Jan-2025 | SUBMITTED |
 | [FMNH-504](https://jira.axiell.com/browse/FMNH-504) | ebibliography | FMNH: V9.1 ebibliography - AdmModifiedBy is missing data for all records | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
 | [FMNH-505](https://jira.axiell.com/browse/FMNH-505) | ebibliography | FMNH: V9.1 ebibliography - NteTab - the rows were not migrated correctly | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
