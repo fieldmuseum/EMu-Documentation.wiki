@@ -62,8 +62,8 @@ Network Relationships can also reflect natural history relationships between sep
 * FMNH Specific customisation
 
 ## Details
-Two new tabs that will replace all the others includes connections to the new counts and preps/parts fields.
-[Update logic for Object count](https://github.com/fieldmuseum/EMu-Documentation/issues/1274)
+* Two new tabs that will replace all the others includes connections to the new counts and preps/parts fields.
+* Feb 2025: [Updated logic for Object count](https://github.com/fieldmuseum/EMu-Documentation/issues/1274)
 
 
 ***
