@@ -24,6 +24,10 @@ pdf
 
 ***
 
+## [How to Catalogue Social Media Series and Posts](https://github.com/fieldmuseum/EMu-Documentation/discussions/1272)
+pdf
+***
+
 ## [Events Prefix assignment rules](https://github.com/fieldmuseum/EMu-Documentation/discussions/641)
 
 ***
