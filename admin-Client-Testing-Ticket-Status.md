@@ -33,7 +33,7 @@
 | [FMNH-505](https://jira.axiell.com/browse/FMNH-505) | ebibliography | FMNH: V9.1 ebibliography - NteTab - the rows were not migrated correctly | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
 | [FMNH-506](https://jira.axiell.com/browse/FMNH-506) | ebibliography | FMNH: V9.1 ebibliography - RefOtherIdentifierSource lookup list not showing migrated values even after resave | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED W/REBUILD |
 | [FMNH-507](https://jira.axiell.com/browse/FMNH-507) | ebibliography | FMNH: V9.1 ebibliography - Not all fields were migrated  | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
-| [FMNH-511](https://jira.axiell.com/browse/FMNH-511) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Tabs with truncated field labels | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
+| [FMNH-511](https://jira.axiell.com/browse/FMNH-511) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Tabs with truncated field labels | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED (2502181) |
 | [FMNH-513](https://jira.axiell.com/browse/FMNH-513) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The following fields on the noted Tabs are missing calendar icons in query, display, edit and new modes. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
 | [FMNH-514](https://jira.axiell.com/browse/FMNH-514) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Crystal Reports aren't responding like they should | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
 | [FMNH-515](https://jira.axiell.com/browse/FMNH-515) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The logic between the Object tabs and the Loan Return tabs isn't working as expected | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
