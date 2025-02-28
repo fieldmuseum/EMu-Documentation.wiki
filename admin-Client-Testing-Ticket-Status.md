@@ -55,7 +55,7 @@
 | [FMNH-534](https://jira.axiell.com/browse/FMNH-534) | eparties | FMNH: v9.1 eparties - NteTab resizing issue | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | RESOLVED (2520181) |
 | [FMNH-535](https://jira.axiell.com/browse/FMNH-535) | eparties | FMNH: v9.1 eparties - TasTab multiple issues | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | RESOLVED (2520181) |
 | [FMNH-536](https://jira.axiell.com/browse/FMNH-536) | econservation | FMNH: V9.1 econservation - User Groups  ExhibitsConservation and AnthroConservation are getting weird error messages. | v9.1 | Jira Ticket [ZenDask 76278](https://fieldmuseum.zendesk.com/agent/tickets/76278) | JJ | 27-Jan-2025 | UNRESOLVED (2502181) |
-| [FMNH-537](https://jira.axiell.com/browse/FMNH-537) | eevents | FMNH: v9.1 eevents - VenVenueCompletionDate0 -resizing issue. | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
+| [FMNH-537](https://jira.axiell.com/browse/FMNH-537) | eevents | FMNH: v9.1 eevents - VenVenueCompletionDate0 -resizing issue. | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | RESOLVED (2520181) |
 | [FMNH-538](https://jira.axiell.com/browse/FMNH-538) | erights | FMNH: v9.1 erights - reverse attachment search | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
 | [FMNH-540](https://jira.axiell.com/browse/FMNH-540) | Tools | FMNH: v9.1 Tools - clarification and consistancy on Hierarchy Tabs "Add Records" button | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
 
