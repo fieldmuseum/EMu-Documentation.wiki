@@ -45,7 +45,7 @@
 | [FMNH-521](https://jira.axiell.com/browse/FMNH-521) | emultimedia | FMNH: v9.1 emultimedia - AllChaTab - audio & video fields | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-523](https://jira.axiell.com/browse/FMNH-523) | emultimedia | FMNH: v9.1 emultimedia - QryNteTab - resizing issue | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-524](https://jira.axiell.com/browse/FMNH-524) | emultimedia | FMNH: v9.1 emultimedia - Supplementary Exports tool - permission error | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
-| [FMNH-525](https://jira.axiell.com/browse/FMNH-525) | econservation | FMNH: V9.1 econservation - Tabs with resizing issues | v9.1 | Jira Ticket | JJ | 22-Jan-2025 | SUBMITTED |
+| [FMNH-525](https://jira.axiell.com/browse/FMNH-525) | econservation | FMNH: V9.1 econservation - Tabs with resizing issues | v9.1 | Jira Ticket | JJ | 22-Jan-2025 | RESOLVED (2520181) |
 | [FMNH-526](https://jira.axiell.com/browse/FMNH-526) | econservation | FMNH: V9.1 econservation - we need more room for field. | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-527](https://jira.axiell.com/browse/FMNH-527) | econservation | FMNH: V9.1 econservation - missing calendar icon | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-528](https://jira.axiell.com/browse/FMNH-528) | econservation | FMNH: V9.1 econservation - missing luts for CheRank | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
