@@ -47,7 +47,7 @@
 | [FMNH-524](https://jira.axiell.com/browse/FMNH-524) | emultimedia | FMNH: v9.1 emultimedia - Supplementary Exports tool - permission error | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-525](https://jira.axiell.com/browse/FMNH-525) | econservation | FMNH: V9.1 econservation - Tabs with resizing issues | v9.1 | Jira Ticket | JJ | 22-Jan-2025 | RESOLVED (2520181) |
 | [FMNH-526](https://jira.axiell.com/browse/FMNH-526) | econservation | FMNH: V9.1 econservation - we need more room for field. | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
-| [FMNH-527](https://jira.axiell.com/browse/FMNH-527) | econservation | FMNH: V9.1 econservation - missing calendar icon | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
+| [FMNH-527](https://jira.axiell.com/browse/FMNH-527) | econservation | FMNH: V9.1 econservation - missing calendar icon | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED |
 | [FMNH-528](https://jira.axiell.com/browse/FMNH-528) | econservation | FMNH: V9.1 econservation - missing luts for CheRank | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-530](https://jira.axiell.com/browse/FMNH-530) | Tools General | FMNH: V9.1 Tools General- View Attachments tool is missing a column | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-531](https://jira.axiell.com/browse/FMNH-531) | econservation | FMNH: V9.1 econservation - Create Child Record tool missing icons and a luts | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
