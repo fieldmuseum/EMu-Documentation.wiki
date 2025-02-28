@@ -50,7 +50,7 @@
 | [FMNH-527](https://jira.axiell.com/browse/FMNH-527) | econservation | FMNH: V9.1 econservation - missing calendar icon | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED |
 | [FMNH-528](https://jira.axiell.com/browse/FMNH-528) | econservation | FMNH: V9.1 econservation - missing luts for CheRank | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED (2520181) |
 | [FMNH-530](https://jira.axiell.com/browse/FMNH-530) | Tools General | FMNH: V9.1 Tools General- View Attachments tool is missing a column | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
-| [FMNH-531](https://jira.axiell.com/browse/FMNH-531) | econservation | FMNH: V9.1 econservation - Create Child Record tool missing icons and a luts | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
+| [FMNH-531](https://jira.axiell.com/browse/FMNH-531) | econservation | FMNH: V9.1 econservation - Create Child Record tool missing icons and a luts | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED (2520181) |
 | [FMNH-532](https://jira.axiell.com/browse/FMNH-532) | econservation | FMNH: V9.1 econservation - NteTab data did not migrate | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-534](https://jira.axiell.com/browse/FMNH-534) | eparties | FMNH: v9.1 eparties - NteTab resizing issue | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | SUBMITTED |
 | [FMNH-535](https://jira.axiell.com/browse/FMNH-535) | eparties | FMNH: v9.1 eparties - TasTab multiple issues | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | SUBMITTED |
