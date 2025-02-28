@@ -33,29 +33,19 @@
 | [FMNH-505](https://jira.axiell.com/browse/FMNH-505) | ebibliography | FMNH: V9.1 ebibliography - NteTab - the rows were not migrated correctly | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
 | [FMNH-506](https://jira.axiell.com/browse/FMNH-506) | ebibliography | FMNH: V9.1 ebibliography - RefOtherIdentifierSource lookup list not showing migrated values even after resave | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED W/REBUILD |
 | [FMNH-507](https://jira.axiell.com/browse/FMNH-507) | ebibliography | FMNH: V9.1 ebibliography - Not all fields were migrated  | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | SUBMITTED |
-| [FMNH-511](https://jira.axiell.com/browse/FMNH-511) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Tabs with truncated field labels | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED (2502181) |
 | [FMNH-513](https://jira.axiell.com/browse/FMNH-513) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The following fields on the noted Tabs are missing calendar icons in query, display, edit and new modes. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
-| [FMNH-514](https://jira.axiell.com/browse/FMNH-514) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Crystal Reports aren't responding like they should | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED |
 | [FMNH-515](https://jira.axiell.com/browse/FMNH-515) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The logic between the Object tabs and the Loan Return tabs isn't working as expected | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
 | [FMNH-516](https://jira.axiell.com/browse/FMNH-516) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - No rows after the first on the Notes Tab [NteText0] field did not migrate. | v9.1 | Jira Ticket | JJ | 21-Jan-2025 | SUBMITTED |
-| [FMNH-522](https://jira.axiell.com/browse/FMNH-522) | general | FMNH: v9.1 general The Ribbon, pin button | v9.1 | Jira Ticket | JJ | 22-Jan-2025 | MYSTERY |
 | [FMNH-518](https://jira.axiell.com/browse/FMNH-518) | emultimedia | FMNH: v9.1 emultimedia - imports generate a mangled record | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-519](https://jira.axiell.com/browse/FMNH-519) | emultimedia | FMNH: v9.1 emultimedia - MulDamsUrl & MulDamsUniqueIdentifier info? | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-520](https://jira.axiell.com/browse/FMNH-520) | emultimedia | FMNH: v9.1 emultimedia - List View error - ProPropagation | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-521](https://jira.axiell.com/browse/FMNH-521) | emultimedia | FMNH: v9.1 emultimedia - AllChaTab - audio & video fields | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-523](https://jira.axiell.com/browse/FMNH-523) | emultimedia | FMNH: v9.1 emultimedia - QryNteTab - resizing issue | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-524](https://jira.axiell.com/browse/FMNH-524) | emultimedia | FMNH: v9.1 emultimedia - Supplementary Exports tool - permission error | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
-| [FMNH-525](https://jira.axiell.com/browse/FMNH-525) | econservation | FMNH: V9.1 econservation - Tabs with resizing issues | v9.1 | Jira Ticket | JJ | 22-Jan-2025 | RESOLVED (2520181) |
 | [FMNH-526](https://jira.axiell.com/browse/FMNH-526) | econservation | FMNH: V9.1 econservation - we need more room for field. | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
-| [FMNH-527](https://jira.axiell.com/browse/FMNH-527) | econservation | FMNH: V9.1 econservation - missing calendar icon | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED |
-| [FMNH-528](https://jira.axiell.com/browse/FMNH-528) | econservation | FMNH: V9.1 econservation - missing luts for CheRank | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED (2520181) |
 | [FMNH-530](https://jira.axiell.com/browse/FMNH-530) | Tools General | FMNH: V9.1 Tools General- View Attachments tool is missing a column | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
-| [FMNH-531](https://jira.axiell.com/browse/FMNH-531) | econservation | FMNH: V9.1 econservation - Create Child Record tool missing icons and a luts | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED (2520181) |
 | [FMNH-532](https://jira.axiell.com/browse/FMNH-532) | econservation | FMNH: V9.1 econservation - NteTab data did not migrate | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
-| [FMNH-534](https://jira.axiell.com/browse/FMNH-534) | eparties | FMNH: v9.1 eparties - NteTab resizing issue | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | RESOLVED (2520181) |
-| [FMNH-535](https://jira.axiell.com/browse/FMNH-535) | eparties | FMNH: v9.1 eparties - TasTab multiple issues | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | RESOLVED (2520181) |
 | [FMNH-536](https://jira.axiell.com/browse/FMNH-536) | econservation | FMNH: V9.1 econservation - User Groups  ExhibitsConservation and AnthroConservation are getting weird error messages. | v9.1 | Jira Ticket [ZenDask 76278](https://fieldmuseum.zendesk.com/agent/tickets/76278) | JJ | 27-Jan-2025 | UNRESOLVED (2502181) |
-| [FMNH-537](https://jira.axiell.com/browse/FMNH-537) | eevents | FMNH: v9.1 eevents - VenVenueCompletionDate0 -resizing issue. | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | RESOLVED (2520181) |
 | [FMNH-538](https://jira.axiell.com/browse/FMNH-538) | erights | FMNH: v9.1 erights - reverse attachment search | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
 | [FMNH-540](https://jira.axiell.com/browse/FMNH-540) | Tools | FMNH: v9.1 Tools - clarification and consistancy on Hierarchy Tabs "Add Records" button | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
 
@@ -107,7 +97,16 @@
 | [FMNH-512](https://jira.axiell.com/browse/FMNH-512) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Unable to search the TraInvoiceNo field on the InvTab. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED 9.1 (2502181) |
 | [FMNH-529](https://jira.axiell.com/browse/FMNH-529) | econservation | FMNH: V9.1 econservation - Logic on the CheVenue is not functioning as expected | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED (2502181) |
 | [FMNH-539](https://jira.axiell.com/browse/FMNH-539) | erights | FMNH: v9.1 erights - AllRig1Tab - Rig1WebLink missing link button | v9.1 | Jira Ticket | KW | 28-Jan-2025 | RESOLVED (2502181) |
-
+| [FMNH-511](https://jira.axiell.com/browse/FMNH-511) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Tabs with truncated field labels | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED (2502181) |
+| [FMNH-514](https://jira.axiell.com/browse/FMNH-514) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - Crystal Reports aren't responding like they should | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED |
+| [FMNH-522](https://jira.axiell.com/browse/FMNH-522) | general | FMNH: v9.1 general The Ribbon, pin button | v9.1 | Jira Ticket | JJ | 22-Jan-2025 | MYSTERY |
+| [FMNH-525](https://jira.axiell.com/browse/FMNH-525) | econservation | FMNH: V9.1 econservation - Tabs with resizing issues | v9.1 | Jira Ticket | JJ | 22-Jan-2025 | RESOLVED (2520181) |
+| [FMNH-527](https://jira.axiell.com/browse/FMNH-527) | econservation | FMNH: V9.1 econservation - missing calendar icon | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED |
+| [FMNH-528](https://jira.axiell.com/browse/FMNH-528) | econservation | FMNH: V9.1 econservation - missing luts for CheRank | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED (2520181) |
+| [FMNH-531](https://jira.axiell.com/browse/FMNH-531) | econservation | FMNH: V9.1 econservation - Create Child Record tool missing icons and a luts | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | RESOLVED (2520181) |
+| [FMNH-534](https://jira.axiell.com/browse/FMNH-534) | eparties | FMNH: v9.1 eparties - NteTab resizing issue | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | RESOLVED (2520181) |
+| [FMNH-535](https://jira.axiell.com/browse/FMNH-535) | eparties | FMNH: v9.1 eparties - TasTab multiple issues | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | RESOLVED (2520181) |
+| [FMNH-537](https://jira.axiell.com/browse/FMNH-537) | eevents | FMNH: v9.1 eevents - VenVenueCompletionDate0 -resizing issue. | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | RESOLVED (2520181) |
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
