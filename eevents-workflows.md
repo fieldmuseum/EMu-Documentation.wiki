@@ -34,7 +34,9 @@ pdf
 
 ## Expeditions: 
 [pdf](http://intranet.fieldmuseum.org/sites/default/files/ExpeditionDAMu.pdf)
-
+* Standardization Discussion:
+https://docs.google.com/document/d/1F8tBQLRZXOtGnmeNwWFYXUVHM61lRvg6-uKuT_yOWyY
+ 
 ### Action Center:
 * [Rapid Inventory data in EMu](https://docs.google.com/document/d/1zkR_q9U_z4UzH91hKHiM_L3VzaskEKNoVUHs_Y4aQec)
 
