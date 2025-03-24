@@ -123,8 +123,8 @@ Over time the data structures used in this module have become increasingly out o
 In order to represent the data required to respond to better understanding and changing needs, most institutions have found it necessary to sub-class the eparties module–in many cases solving similar problems multiple times. 
 
 ### Status
-* Version 8
-* Axiell - In Discussion
+* Version 10
+* Axiell - In Development
 * Axiell Clientwide customisation
 
 * 11 Jan 2023: draft v0.1 submitted to Axiell for review.
