@@ -127,8 +127,10 @@ In order to represent the data required to respond to better understanding and c
 * Axiell - In Development
 * Axiell Clientwide customisation
 
+* 5 March 2025: draft 1.2 approved by working group and submitted to Axiell for development
 * 11 Jan 2023: draft v0.1 submitted to Axiell for review.
 * 11 Oct 2021: [Original FMNH Rethinking the Parties Module document](https://docs.google.com/document/d/12huOIMxHPQfVga-RybxvNtqckWbqdGJxx1owUV_XAE4)
+
 
 
 ## Reason(s) for Change Request [version 3.1](https://drive.google.com/file/d/1JP9RictLKSq1rh3MZDFMQrSXHgETeImx/view?usp=sharing)
