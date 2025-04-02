@@ -368,7 +368,7 @@ Yes, you should include the word for River (in which ever language you re using)
 ### A region that represents more than one country
 Use this workflow when you need to create a site record that represents multiple countries. Create a "Precise Locality" record and attach the appropriate "Multi-national" record as a parent. Note that there are multiple multinational records with different 
 
-### Countries the need to be grouped together
+### Countries that need to be grouped together
 When the political boundaries of a country validly cross one or more continents it is acceptable to have multiple country level records. Examples include:
 
 - United States of America 1) Oceania/Pacific 2) North America
@@ -377,7 +377,7 @@ When the political boundaries of a country validly cross one or more continents 
 
 ### A region that represents more than one country
 Use this workflow when you need to create a site record that represents multiple countries. Create a "Precise Locality" record and attach the appropriate "Multi-national" record as a parent. Note that there are multiple multinational records with different continent parents.
-See also [issue #209](https://github.com/fieldmuseum/science/issues/209#issuecomment-2759091400)
+- See discussion in [issue #209](https://github.com/fieldmuseum/science/issues/209#issuecomment-2759091400)
 
 ### Standard Country Names
 -[DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/32)
