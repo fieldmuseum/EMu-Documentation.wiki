@@ -363,6 +363,10 @@ Yes, you should include the word for River (in which ever language you re using)
 
 - If the park crosses political divisions then the parent should follow the rules for documenting [uncertainty](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#uncertainty)
 
+## Planets and Satellites
+Documentation of sites/locality information at the planetary body level is handled based on the ARMS Controlled Keywords and the [Gazetteer of Planetary Nomenclature](https://planetarynames.wr.usgs.gov/Nomenclature). 
+
+
 ## Country level records
 
 ### A region that represents more than one country
@@ -397,9 +401,6 @@ Unless it helps to disambiguate two country names then we will NOT include “Th
 Specific discussions where the rule may be reversed are documented here: https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA  
 
 [DECSION](https://github.com/fieldmuseum/EMu-Documentation/issues/51) for discussion
-
-
-
 
 ## [Established Political and Island Hierarchies](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3Aesites+label%3ASTANDARD)
 
