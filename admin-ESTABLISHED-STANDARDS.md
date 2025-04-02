@@ -364,7 +364,7 @@ Yes, you should include the word for River (in which ever language you re using)
 - If the park crosses political divisions then the parent should follow the rules for documenting [uncertainty](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-ESTABLISHED-STANDARDS#uncertainty)
 
 ## Planets and Satellites
-Documentation of sites/locality information at the planetary body level is handled based on the ARMS Controlled Keywords and the [Gazetteer of Planetary Nomenclature](https://planetarynames.wr.usgs.gov/Nomenclature). 
+Documentation of sites/locality information at the planetary body level is handled based on the [ARMS](https://ahed.nasa.gov/help/help-arms) Controlled Keywords and the [Gazetteer of Planetary Nomenclature](https://planetarynames.wr.usgs.gov/Nomenclature) names. 
 
 
 ## Country level records
