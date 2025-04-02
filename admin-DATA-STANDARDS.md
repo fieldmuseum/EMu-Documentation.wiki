@@ -10,6 +10,10 @@ HHI (pronouced H-2-i) was/is a very draft proposal for an anthropological extens
 # What is Latimer Core (ltc)?
 The Latimer Core (lc) collection descriptions standard will be a successor to the unratified draft Natural Collections Description (ncd) data standard, whose development has been discontinued. Information about the task group developing the standard can be found in their [github repo](https://github.com/tdwg/cd).
 
+# What is ARMS?
+The AHED project, has been developing the [Astrobiology Resource Metadata Standard (ARMS)[(https://ahed.nasa.gov/help/help-arms) to describe any astrobiology ‘resource’. An astrobiology resource is a type of electronic or physical artifact that is generated as a product of astrobiology research. 
+
+
 ***
 # Structural Changes
 ## Reason(s) for Change Request [Tab rename]
