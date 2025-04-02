@@ -49,6 +49,27 @@
 | [FMNH-538](https://jira.axiell.com/browse/FMNH-538) | erights | FMNH: v9.1 erights - reverse attachment search | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
 | [FMNH-540](https://jira.axiell.com/browse/FMNH-540) | Tools | FMNH: v9.1 Tools - clarification and consistency on Hierarchy Tabs "Add Records" button | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
 | [FMNH-574](https://jira.axiell.com/browse/FMNH-574) | eevents | FMNH: v9.1 eevents - AllMedTab - buttons grayed out | v9.1 | Jira Ticket | KW | 21-Mar-2025 | SUBMITTED |
+| [FMNH-575](https://jira.axiell.com/browse/FMNH-575) | ebibliography/eregistry | FMNH: V9.1 ebibliography - The Default Tab setting is not working for all user Groups | V9.1 | Jira Ticket | JJ |  1-Apr-2025 | SUBMITTED | 
+| [FMNH-576](https://jira.axiell.com/browse/FMNH-576) | ecatalogue | FMNH: V9.1 ecatalogue - In the AllElecTab, Culturl Sens: label should be on one line. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-577](https://jira.axiell.com/browse/FMNH-577) | ecatalogue | FMNH: V9.1 ecatalogue - Column name missing _tab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-578](https://jira.axiell.com/browse/FMNH-578) | ecatalogue | FMNH: V9.1 ecatalogue - Mea2Tab field spacing issue | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-579](https://jira.axiell.com/browse/FMNH-579) | ecatalogue | FMNH: V9.1 ecatalogue - missing calendar icon | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-580](https://jira.axiell.com/browse/FMNH-580) | General | FMNH V9.1 all modules - Undesirable behavior when attempting to edit a readonly field. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-581](https://jira.axiell.com/browse/FMNH-581) | ecatalogue | FMNH V9.1 ecatalogue - Cat3Tab ,increase size of Project field | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-582](https://jira.axiell.com/browse/FMNH-582) | ecatalogue | FMNH V9.1 ecatalogue - Tab list on the left loses order for the Lot2Tab, Lot3Tab and Lot4Tabs. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-583](https://jira.axiell.com/browse/FMNH-583) | ecatalogue | FMNH V9.1 ecatalogue - Imports not trigering Indicators. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-584](https://jira.axiell.com/browse/FMNH-584) | Import tool | FMNH V9.1 ecatalogue - More import issues with additional mangled and blank records | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-585](https://jira.axiell.com/browse/FMNH-585) | ecatalogue | FMNH V9.1 ecatalogue - ObjAcquiredFrom_Tab inappropriately associated with IdeQualifiedName_tab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-587](https://jira.axiell.com/browse/FMNH-587) | ecatalogue | FMNH V9.1 ecatalogue - NewNegativeNumber is readonly and adversely affecting the other fields in the group box. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-588](https://jira.axiell.com/browse/FMNH-588) | ecatalogue | FMNH V9.1 ecatalogue - Resizing issue with AllDeaTab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-589](https://jira.axiell.com/browse/FMNH-589) | ecatalogue | FMNH V9.1 ecatalogue - Update label and error message on TisTab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-590](https://jira.axiell.com/browse/FMNH-590) | ecatalogue | FMNH V9.1 ecatalogue - ElecTab allows logic driven indicators to be ditto'd.  | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-591](https://jira.axiell.com/browse/FMNH-591) | ecatalogue | FMNH V9.1 ecatalogue - RelNHTab icons covering labels | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-592](https://jira.axiell.com/browse/FMNH-592) | ecatalogue | FMNH V9.1 ecatalogue - Searching movement history never finishes | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-593](https://jira.axiell.com/browse/FMNH-593) | ecatalogue | FMNH V9.1 ecatalogue - Creating and new record and saving it creates a second record with corrupt data | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-586](https://jira.axiell.com/browse/FMNH-586) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-594](https://jira.axiell.com/browse/FMNH-594) | ecatalogue | FMNH V9.1 ecatalogue - Relocate tool not saving the Date Moved value in the tool | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-595](https://jira.axiell.com/browse/FMNH-595) | ecatalogue | FMNH V9.1 ecatalogue  -  PriMammalsIndicatorExhibit indicator is not auto-checking | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 )
