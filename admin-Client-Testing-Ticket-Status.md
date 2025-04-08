@@ -70,6 +70,15 @@
 | [FMNH-586](https://jira.axiell.com/browse/FMNH-586) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-594](https://jira.axiell.com/browse/FMNH-594) | ecatalogue | FMNH V9.1 ecatalogue - Relocate tool not saving the Date Moved value in the tool | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-595](https://jira.axiell.com/browse/FMNH-595) | ecatalogue | FMNH V9.1 ecatalogue  -  PriMammalsIndicatorExhibit indicator is not auto-checking | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-596](https://jira.axiell.com/browse/FMNH-596) | etaxonomy | FMNH V9.1  etaxonomy - Geographic Status lookup table hasn't populated with data. | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
+| [FMNH-597](https://jira.axiell.com/browse/FMNH-597) | efmnhrepatriation | FMNH V9.1 efmnhrepatriation - AllResTab visual layout needs tweaking | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
+| [FMNH-598](https://jira.axiell.com/browse/FMNH-598) | efmnhrepatriation | FMNH V9.1 efmnhrepatriation - QryTasTab missing calendar icons | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
+| [FMNH-599](https://jira.axiell.com/browse/FMNH-599) | enarratives | FMNH V9.1 enarratives - QryDesTab linking module icon truncated | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
+| [FMNH-600](https://jira.axiell.com/browse/FMNH-600) | esites | FMNH V9.1 esites - Record Classification field label in Search mode needs to be lowered  | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
+| [FMNH-601](https://jira.axiell.com/browse/FMNH-601) | esites | FMNH V9.1 esites - TRS table overlaps Heading | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
+| [FMNH-602](https://jira.axiell.com/browse/FMNH-602) | esites | FMNH V9.1 esites - expand the lat/long table | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
+| [FMNH-603](https://jira.axiell.com/browse/FMNH-603) | esites | FMNH V9.1 esites - Task Tab multiple issues | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
+| [FMNH-604](https://jira.axiell.com/browse/FMNH-604) | eexhibitsobject | FMNH V9.1 eexhiitsobject - missing fields from MeaTab | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 )
