@@ -79,6 +79,11 @@
 | [FMNH-602](https://jira.axiell.com/browse/FMNH-602) | esites | FMNH V9.1 esites - expand the lat/long table | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
 | [FMNH-603](https://jira.axiell.com/browse/FMNH-603) | esites | FMNH V9.1 esites - Task Tab multiple issues | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
 | [FMNH-604](https://jira.axiell.com/browse/FMNH-604) | eexhibitsobject | FMNH V9.1 eexhiitsobject - missing fields from MeaTab | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
+| [FMNH-608](https://jira.axiell.com/browse/FMNH-608) | efmnhtransactions | FMNH V9.1 efmnhtransactions - Expand all Objects, Objects(U), Loan Return and Loan Return(U) Objects tables to bottom of tab | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
+| [FMNH-609](https://jira.axiell.com/browse/FMNH-609) | efmnhtransactions | FMNH V9.1 efmnhtransactions - List index out of bounds error message | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
+| [FMNH-610](https://jira.axiell.com/browse/FMNH-610) | efmnhtransactions | FMNH V9.1 efmnhtransactions - TraInvoiceNo is allowing non-unique values | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
+| [FMNH-611](https://jira.axiell.com/browse/FMNH-611) | eparties | FMNH V9.1 eparties - Error message on pressing previous search button | V9.2 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
+| [FMNH-612](https://jira.axiell.com/browse/FMNH-612) | eparties | FMNH V9.1 eparties - The hyperlink button missing | V9.3 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 )
