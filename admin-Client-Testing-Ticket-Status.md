@@ -84,6 +84,7 @@
 | [FMNH-610](https://jira.axiell.com/browse/FMNH-610) | efmnhtransactions | FMNH V9.1 efmnhtransactions - TraInvoiceNo is allowing non-unique values | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
 | [FMNH-611](https://jira.axiell.com/browse/FMNH-611) | eparties | FMNH V9.1 eparties - Error message on pressing previous search button | V9.2 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
 | [FMNH-612](https://jira.axiell.com/browse/FMNH-612) | eparties | FMNH V9.1 eparties - The hyperlink button missing | V9.3 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
+| [FMNH-613](https://jira.axiell.com/browse/FMNH-613) | etaxonomy | FMNH V9.1 etaxonomy - taxonomy records not updating as expected | V9.4 | Jira Ticket | JJ | 14-Apr-2025 | SUBMITTED | 
 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 )
