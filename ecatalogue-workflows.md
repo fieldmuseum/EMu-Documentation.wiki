@@ -5,6 +5,9 @@
 - [googledoc workflow](https://docs.google.com/document/d/1ypP3dsyGx65XQ4YjxGamLwoKfxaCStbz3ZDOCNGKl8g)
 ## [Vitality Workflow for FMNH EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/1030A)
 - [googledoc workflow](https://docs.google.com/document/d/1xAcj7mwH03km68B5e71ow2vTWv00s40X3qin1lhNRBA)
+## Environmental Inventories
+- [Rapid Inventories Workflow and Data Structure](https://docs.google.com/document/d/1J29pYAzsm7TkdRpIZV7uLLMzCOBJ4AfD_YJsT2d58uI/edit?usp=drive_link)
+- [Tissue and Genetics Workflow](https://docs.google.com/document/d/172cZNoRyarusg9ABbk9i9HX0Gxv-tymIdsoN43HtvDk/edit?usp=drive_link)
 
 *** 
 
