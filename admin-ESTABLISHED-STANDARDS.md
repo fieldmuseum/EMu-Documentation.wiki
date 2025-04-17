@@ -369,9 +369,6 @@ Documentation of sites/locality information at the planetary body level is handl
 
 ## Country level records
 
-### A region that represents more than one country
-Use this workflow when you need to create a site record that represents multiple countries. Create a "Precise Locality" record and attach the appropriate "Multi-national" record as a parent. Note that there are multiple multinational records for different groupings.
-
 ### Countries that need to be grouped together
 When the political boundaries of a country validly cross one or more continents it is acceptable to have multiple country level records. Examples include:
 
@@ -379,7 +376,7 @@ When the political boundaries of a country validly cross one or more continents 
 - Turkey 1) Asia 2) Europe
 - Russia 1) Asia 2) Europe
 
-### A region that represents more than one country
+### A broad region that represents more than one country
 Use this workflow when you need to create a site record that represents multiple countries. Create a "Precise Locality" record and attach the appropriate "Multi-national" record as a parent. Note that there are multiple multinational records with different continent parents.
 - See discussion in [issue #209](https://github.com/fieldmuseum/science/issues/209#issuecomment-2759091400)
 
