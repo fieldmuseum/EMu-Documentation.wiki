@@ -78,7 +78,6 @@
 | [FMNH-601](https://jira.axiell.com/browse/FMNH-601) | esites | FMNH V9.1 esites - TRS table overlaps Heading | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
 | [FMNH-602](https://jira.axiell.com/browse/FMNH-602) | esites | FMNH V9.1 esites - expand the lat/long table | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
 | [FMNH-603](https://jira.axiell.com/browse/FMNH-603) | esites | FMNH V9.1 esites - Task Tab multiple issues | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
-| [FMNH-604](https://jira.axiell.com/browse/FMNH-604) | eexhibitsobject | FMNH V9.1 eexhiitsobject - missing fields from MeaTab | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
 | [FMNH-608](https://jira.axiell.com/browse/FMNH-608) | efmnhtransactions | FMNH V9.1 efmnhtransactions - Expand all Objects, Objects(U), Loan Return and Loan Return(U) Objects tables to bottom of tab | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
 | [FMNH-609](https://jira.axiell.com/browse/FMNH-609) | efmnhtransactions | FMNH V9.1 efmnhtransactions - List index out of bounds error message | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
 | [FMNH-610](https://jira.axiell.com/browse/FMNH-610) | efmnhtransactions | FMNH V9.1 efmnhtransactions - TraInvoiceNo is allowing non-unique values | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
@@ -144,6 +143,7 @@
 | [FMNH-534](https://jira.axiell.com/browse/FMNH-534) | eparties | FMNH: v9.1 eparties - NteTab resizing issue | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | RESOLVED (2520181) |
 | [FMNH-535](https://jira.axiell.com/browse/FMNH-535) | eparties | FMNH: v9.1 eparties - TasTab multiple issues | v9.1 | Jira Ticket | JJ | 24-Jan-2025 | RESOLVED (2520181) |
 | [FMNH-537](https://jira.axiell.com/browse/FMNH-537) | eevents | FMNH: v9.1 eevents - VenVenueCompletionDate0 -resizing issue. | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | RESOLVED (2520181) |
+| [FMNH-604](https://jira.axiell.com/browse/FMNH-604) | eexhibitsobject | FMNH V9.1 eexhiitsobject - missing fields from MeaTab | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | FMNH Registry Issue | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
