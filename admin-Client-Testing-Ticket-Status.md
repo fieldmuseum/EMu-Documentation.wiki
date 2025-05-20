@@ -86,7 +86,7 @@
 | [FMNH-613](https://jira.axiell.com/browse/FMNH-613) | etaxonomy | FMNH V9.1 etaxonomy - taxonomy records not updating as expected | V9.4 | Jira Ticket | JJ | 14-Apr-2025 | SUBMITTED | 
 | [FMNH-614](https://jira.axiell.com/browse/FMNH-614) | emultimedia | FMNH: v9.1 emultimedia - AllMulTab - resizing issue | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED | 
 | [FMNH-615](https://jira.axiell.com/browse/FMNH-615) | emultimedia | FMNH: v9.1 emultimedia - AllTasTab - missing buttons | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED |
-| [FMNH-616](https://jira.axiell.com/browse/FMNH-616) | ecatalogue | FMNH: v9.1 ecatalogue - Tools not accessible | V9.1 | Jira Ticket | JJ | 20-May2025 | SUBMITTED |
+| [FMNH-616](https://jira.axiell.com/browse/FMNH-616) | ecatalogue | FMNH: v9.1 new to us tools greyed out | V9.1 | Jira Ticket | JJ | 20-May2025 | SUBMITTED |
 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 )
