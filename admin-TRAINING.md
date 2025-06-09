@@ -8,6 +8,7 @@
   - Importing Multimedia - [slides](https://docs.google.com/presentation/d/1ZK9Y6UhEac4jsyBgN98PXOIkbtzfWtmYDHJg604nEAE)
 * Reporting - [slides](https://docs.google.com/presentation/d/1PCS_m5WvZPDI_HPoue7bXiGhI_gfyC7ktGPA367Jekw)
 * Versions 5 to 9 differences - [slides](https://docs.google.com/presentation/d/1MG3XWCv30_SIWZ2qXV7Lgy0SMvq83JBExq0_9bwL4Yc/edit?usp=sharing)
+* Tools - [slides](https://docs.google.com/presentation/d/1wSz7oGAYLL_OfAHW0f7vRUv9Weh6qwclO6v5arzdPUU/edit?usp=sharing)
 
 ***
 # By Department
