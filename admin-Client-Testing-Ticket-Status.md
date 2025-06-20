@@ -87,6 +87,7 @@
 | [FMNH-614](https://jira.axiell.com/browse/FMNH-614) | emultimedia | FMNH: v9.1 emultimedia - AllMulTab - resizing issue | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED | 
 | [FMNH-615](https://jira.axiell.com/browse/FMNH-615) | emultimedia | FMNH: v9.1 emultimedia - AllTasTab - missing buttons | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED |
 | [FMNH-616](https://jira.axiell.com/browse/FMNH-616) | ecatalogue | FMNH: v9.1 new to us tools greyed out | V9.1 | Jira Ticket | JJ | 20-May2025 | SUBMITTED |
+| [FMNH-617](https://jira.axiell.com/browse/FMNH-617) | ecatalogue | FMNH: v9.1 ecatalogue - Wrong field associated in Query tab vs Display tab | V9.1 | Jira Ticket | JJ | 20-Jun-2025 | SUBMITTED |
 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 )
