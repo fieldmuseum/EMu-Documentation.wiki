@@ -3,6 +3,7 @@
 - [Te Papa folder](https://drive.google.com/drive/folders/1d1P4kfwhEqalwyL13Sqz2giWVKWAGIzf?usp=drive_link)
 - [Yale Peabody](https://docs.google.com/spreadsheets/d/1YGj0dtrMhApuQMnq6_Oe6J8vua8IPQuk)
 - [CMH](https://docs.google.com/spreadsheets/d/1TtdlufM_lVyDOzj5jKhRTdAbrgadtzpG)
+- [cc icons](https://localcontexts.org/notices/cc-notices/)
 
 ## FMNH Icons displayed for various modules:
 
