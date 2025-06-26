@@ -103,6 +103,21 @@ Subclassed?: **Yes**
 ***
 
 # STRUCTURAL CHANGES: Rationale
+## Reason(s) for Change Request [[Community-wide consolidation]](https://docs.google.com/document/d/1PTdwGcr4alhMRLLMRaTcpQnEd1-JF6xR)]
+### Status
+* Version v10+
+* Funded - [Axiell]
+* Axiell Community Engagement Working Group
+
+## Details
+Collaborative proposal for changes to the Rights module to document community instructions for collections care
+
+Multiple institutions have expanded how we can use the Rights module to detail instructions from community members for appropriate care for collections. Functionality in the Rights module lends itself well to being attached to one or many records, and for triggering icons that can alert users to potential issues. 
+
+We are requesting that the following changes be made available to all EMu clients. Our intention is for these changes to be generally additive and provided easily “out-of-the-box” for most users who have not majorly customized the module already. 
+
+
+
 ## Reason(s) for Change Request [[version 2]](https://docs.google.com/document/d/1A9lYT0FQH7PJCzlzhwJbvjOK9Vu1RHx1NNd7Yx64sMY)]
 ### Status
 * Version 5.1
@@ -110,4 +125,4 @@ Subclassed?: **Yes**
 * FMNH Specific customisation
 
 ## Details
-* xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+* Minor tweaks and tidy up of tabs to streamline the module
