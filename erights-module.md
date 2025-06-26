@@ -103,7 +103,7 @@ Subclassed?: **Yes**
 ***
 
 # STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request [[Community-wide consolidation]](https://docs.google.com/document/d/1PTdwGcr4alhMRLLMRaTcpQnEd1-JF6xR)]
+## Reason(s) for Change Request [Community-wide consolidation](https://docs.google.com/document/d/1PTdwGcr4alhMRLLMRaTcpQnEd1-JF6xR)
 ### Status
 * Version v10+
 * Funded - [Axiell]
