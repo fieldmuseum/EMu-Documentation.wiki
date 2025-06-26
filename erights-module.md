@@ -5,6 +5,7 @@
 A Rights record represents the legal or ethical documentation related to a given set of museum work or collections. For help with legal terms, consider [this help doc](https://drive.google.com/file/d/186GzaDgJ0OWbfVdB5qc45WeMgRPUg578/view?usp=sharing). 
 A rights record can represent one of the following:
 
+* **Duty of Care** - Information, possibly based on traditional or community knowledge, submitted to the Museum by makers, lineal descendants, or communities of origin regarding the Museum’s care of human remains and collection items. Care includes, but is not limited to, appropriate storage, treatment, handling, exhibition, access, and research (acquisition or preservation of information). For NAGPRA-eligible human remains and cultural items, the Museum must make a reasonable and good faith effort to incorporate and accommodate information regarding storage, treatment, and handling; and must obtain free, prior, and informed consent for exhibition, access, and research. [notes](https://docs.google.com/document/d/1CmncKBlAFkKT9uZXCGf5PdQUSQnYPGx3oPfYAs1Vpbw/edit?tab=t.0#heading=h.2mzfjbjwzhcl)
 * **An Agreement** - an MOU or non-copyright agreement
 * **That something is copyrighted by someone**, and accompanied by a usage-license including non-exclusive licenses.
    (e.g. irn 46 for “(c) Field Museum - CC BY-NC”)
