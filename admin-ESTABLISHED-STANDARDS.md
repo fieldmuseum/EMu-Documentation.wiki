@@ -311,7 +311,6 @@ https://vocab.org/aiiso/
 ## [ALL esites STANDARD ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3ASTANDARD+label%3Aesites+)
 
 ## Working Group data decisions
-
 ### Canary Islands & Saint Pierre & Miquelon
 - [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/34)
 ### Samoa
@@ -331,6 +330,8 @@ https://vocab.org/aiiso/
 ### New Zealand 
 - [DECISIONS](https://github.com/fieldmuseum/EMu-Documentation/issues/571)
 ### Caribbean Islands 
+- [DECISION - Puerto Rico](https://github.com/fieldmuseum/EMu-Documentation/discussions/1319#discussioncomment-13414411)
+- [DECISION - Virgin Islands]()
 - [DECISION - Where to put Caribbean](https://github.com/fieldmuseum/EMu-Documentation/issues/28)
 - [DECISION - Full Hierarchy](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
 - [DECISION - Barbados](https://github.com/fieldmuseum/EMu-Documentation/issues/46)
