@@ -104,11 +104,12 @@ If the following does not cover your situation then this is a [useful reference 
 > e.g., "UT130994219_1_PR.jpg"
 
 ##### Photo Archives
-- Deptcode (A/B/GEO/Z/GN) + Neg# + _ + negsub# + c or d; 
+- Prefix "CS" (common series) indicates images from prior to ~1934
+- Department Code (A/B/GEO/Z/GN) + Neg# + _ + negsub# + c or d; 
 
 - from [Photo Archives Digital Identifier documentation](https://github.com/fieldmuseum/EMu-Documentation/files/10502683/foremu_photoarchives_assign_numbers_0.pdf)
 
-> e.g., "GN92442d.jpg"
+> e.g., "GN92442d.jpg" or "CSGEO3934.jpg"
 
 ##### Repatriation
 - For correspondence and agreements (e.g., MOUs):
