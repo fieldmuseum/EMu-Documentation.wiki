@@ -109,7 +109,7 @@ If the following does not cover your situation then this is a [useful reference 
 
 - from [Photo Archives Digital Identifier documentation](https://github.com/fieldmuseum/EMu-Documentation/files/10502683/foremu_photoarchives_assign_numbers_0.pdf)
 
-> e.g., "GN92442d.jpg" or "CSGEO3934.jpg"
+> e.g., "GN92640_034d.jpg" or "CSGEO3934.jpg"
 
 ##### Repatriation
 - For correspondence and agreements (e.g., MOUs):
