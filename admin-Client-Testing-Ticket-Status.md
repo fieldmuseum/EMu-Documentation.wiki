@@ -59,7 +59,6 @@
 | [FMNH-584](https://jira.axiell.com/browse/FMNH-584) | Import tool | FMNH V9.1 ecatalogue - More import issues with additional mangled and blank records | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-585](https://jira.axiell.com/browse/FMNH-585) | ecatalogue | FMNH V9.1 ecatalogue - ObjAcquiredFrom_Tab inappropriately associated with IdeQualifiedName_tab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-587](https://jira.axiell.com/browse/FMNH-587) | ecatalogue | FMNH V9.1 ecatalogue - NewNegativeNumber is readonly and adversely affecting the other fields in the group box. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-588](https://jira.axiell.com/browse/FMNH-588) | ecatalogue | FMNH V9.1 ecatalogue - Resizing issue with AllDeaTab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-589](https://jira.axiell.com/browse/FMNH-589) | ecatalogue | FMNH V9.1 ecatalogue - Update label and error message on TisTab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-590](https://jira.axiell.com/browse/FMNH-590) | ecatalogue | FMNH V9.1 ecatalogue - ElecTab allows logic driven indicators to be ditto'd.  | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-591](https://jira.axiell.com/browse/FMNH-591) | ecatalogue | FMNH V9.1 ecatalogue - RelNHTab icons covering labels | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
@@ -148,6 +147,7 @@
 | [FMNH-604](https://jira.axiell.com/browse/FMNH-604) | eexhibitsobject | FMNH V9.1 eexhiitsobject - missing fields from MeaTab | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | FMNH Registry Issue | 
 | [FMNH-532](https://jira.axiell.com/browse/FMNH-532) | econservation | FMNH: V9.1 econservation - NteTab data did not migrate | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | Fixed Version (2502181, service 20002) |
 | [FMNH-579](https://jira.axiell.com/browse/FMNH-579) | ecatalogue | FMNH: V9.1 ecatalogue - missing calendar icon | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2507211) | 
+| [FMNH-588](https://jira.axiell.com/browse/FMNH-588) | ecatalogue | FMNH V9.1 ecatalogue - Resizing issue with AllDeaTab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2507211) | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
