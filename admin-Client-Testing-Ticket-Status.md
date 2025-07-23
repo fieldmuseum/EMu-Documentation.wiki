@@ -82,7 +82,6 @@
 | [FMNH-613](https://jira.axiell.com/browse/FMNH-613) | etaxonomy | FMNH V9.1 etaxonomy - taxonomy records not updating as expected | V9.4 | Jira Ticket | JJ | 14-Apr-2025 | SUBMITTED | 
 | [FMNH-614](https://jira.axiell.com/browse/FMNH-614) | emultimedia | FMNH: v9.1 emultimedia - AllMulTab - resizing issue | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED | 
 | [FMNH-615](https://jira.axiell.com/browse/FMNH-615) | emultimedia | FMNH: v9.1 emultimedia - AllTasTab - missing buttons | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED |
-| [FMNH-616](https://jira.axiell.com/browse/FMNH-616) | ecatalogue | FMNH: v9.1 new to us tools greyed out | V9.1 | Jira Ticket | JJ | 20-May2025 | SUBMITTED |
 | [FMNH-617](https://jira.axiell.com/browse/FMNH-617) | ecatalogue | FMNH: v9.1 ecatalogue - Wrong field associated in Query tab vs Display tab | V9.1 | Jira Ticket | JJ | 20-Jun-2025 | SUBMITTED |
 
 ***
@@ -148,6 +147,7 @@
 | [FMNH-579](https://jira.axiell.com/browse/FMNH-579) | ecatalogue | FMNH: V9.1 ecatalogue - missing calendar icon | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2507211) | 
 | [FMNH-588](https://jira.axiell.com/browse/FMNH-588) | ecatalogue | FMNH V9.1 ecatalogue - Resizing issue with AllDeaTab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2507211) | 
 | [FMNH-601](https://jira.axiell.com/browse/FMNH-601) | esites | FMNH V9.1 esites - TRS table overlaps Heading | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | RESOLVED (2507211) | 
+| [FMNH-616](https://jira.axiell.com/browse/FMNH-616) | ecatalogue | FMNH: v9.1 new to us tools greyed out | V9.1 | Jira Ticket | JJ | 20-May2025 | RESOLVED (2507211) |
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
