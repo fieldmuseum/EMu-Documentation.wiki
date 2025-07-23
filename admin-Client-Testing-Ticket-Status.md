@@ -52,7 +52,6 @@
 | [FMNH-576](https://jira.axiell.com/browse/FMNH-576) | ecatalogue | FMNH: V9.1 ecatalogue - In the AllElecTab, Culturl Sens: label should be on one line. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-577](https://jira.axiell.com/browse/FMNH-577) | ecatalogue | FMNH: V9.1 ecatalogue - Column name missing _tab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-578](https://jira.axiell.com/browse/FMNH-578) | ecatalogue | FMNH: V9.1 ecatalogue - Mea2Tab field spacing issue | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-579](https://jira.axiell.com/browse/FMNH-579) | ecatalogue | FMNH: V9.1 ecatalogue - missing calendar icon | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-580](https://jira.axiell.com/browse/FMNH-580) | General | FMNH V9.1 all modules - Undesirable behavior when attempting to edit a readonly field. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-581](https://jira.axiell.com/browse/FMNH-581) | ecatalogue | FMNH V9.1 ecatalogue - Cat3Tab ,increase size of Project field | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-582](https://jira.axiell.com/browse/FMNH-582) | ecatalogue | FMNH V9.1 ecatalogue - Tab list on the left loses order for the Lot2Tab, Lot3Tab and Lot4Tabs. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
@@ -148,6 +147,7 @@
 | [FMNH-537](https://jira.axiell.com/browse/FMNH-537) | eevents | FMNH: v9.1 eevents - VenVenueCompletionDate0 -resizing issue. | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | RESOLVED (2520181) |
 | [FMNH-604](https://jira.axiell.com/browse/FMNH-604) | eexhibitsobject | FMNH V9.1 eexhiitsobject - missing fields from MeaTab | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | FMNH Registry Issue | 
 | [FMNH-532](https://jira.axiell.com/browse/FMNH-532) | econservation | FMNH: V9.1 econservation - NteTab data did not migrate | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | Fixed Version (2502181, service 20002) |
+| [FMNH-579](https://jira.axiell.com/browse/FMNH-579) | ecatalogue | FMNH: V9.1 ecatalogue - missing calendar icon | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2507211) | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
