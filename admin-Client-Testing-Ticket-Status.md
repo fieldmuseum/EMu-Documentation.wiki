@@ -72,7 +72,6 @@
 | [FMNH-598](https://jira.axiell.com/browse/FMNH-598) | efmnhrepatriation | FMNH V9.1 efmnhrepatriation - QryTasTab missing calendar icons | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
 | [FMNH-599](https://jira.axiell.com/browse/FMNH-599) | enarratives | FMNH V9.1 enarratives - QryDesTab linking module icon truncated | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
 | [FMNH-600](https://jira.axiell.com/browse/FMNH-600) | esites | FMNH V9.1 esites - Record Classification field label in Search mode needs to be lowered  | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
-| [FMNH-601](https://jira.axiell.com/browse/FMNH-601) | esites | FMNH V9.1 esites - TRS table overlaps Heading | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
 | [FMNH-602](https://jira.axiell.com/browse/FMNH-602) | esites | FMNH V9.1 esites - expand the lat/long table | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
 | [FMNH-603](https://jira.axiell.com/browse/FMNH-603) | esites | FMNH V9.1 esites - Task Tab multiple issues | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
 | [FMNH-608](https://jira.axiell.com/browse/FMNH-608) | efmnhtransactions | FMNH V9.1 efmnhtransactions - Expand all Objects, Objects(U), Loan Return and Loan Return(U) Objects tables to bottom of tab | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
@@ -148,6 +147,7 @@
 | [FMNH-532](https://jira.axiell.com/browse/FMNH-532) | econservation | FMNH: V9.1 econservation - NteTab data did not migrate | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | Fixed Version (2502181, service 20002) |
 | [FMNH-579](https://jira.axiell.com/browse/FMNH-579) | ecatalogue | FMNH: V9.1 ecatalogue - missing calendar icon | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2507211) | 
 | [FMNH-588](https://jira.axiell.com/browse/FMNH-588) | ecatalogue | FMNH V9.1 ecatalogue - Resizing issue with AllDeaTab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2507211) | 
+| [FMNH-601](https://jira.axiell.com/browse/FMNH-601) | esites | FMNH V9.1 esites - TRS table overlaps Heading | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | RESOLVED (2507211) | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
