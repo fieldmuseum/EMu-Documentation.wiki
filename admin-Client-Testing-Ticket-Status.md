@@ -85,7 +85,7 @@
 | [FMNH-617](https://jira.axiell.com/browse/FMNH-617) | ecatalogue | FMNH: v9.1 ecatalogue - Wrong field associated in Query tab vs Display tab | V9.1 | Jira Ticket | JJ | 20-Jun-2025 | SUBMITTED |
 
 ***
-## FIXED IN version 9.X (2411271 or 2502181 )
+## FIXED IN version 9.X (2411271 or 2502181 or 2507211)
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [FMNH-460](https://jira.axiell.com/browse/FMNH-460) | ecatalogue | FMNH: v9 ecatalogue - Admin Tab Legacy data not readonly | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED | 
