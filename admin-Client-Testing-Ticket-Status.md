@@ -50,7 +50,6 @@
 | [FMNH-574](https://jira.axiell.com/browse/FMNH-574) | eevents | FMNH: v9.1 eevents - AllMedTab - buttons grayed out | v9.1 | Jira Ticket | KW | 21-Mar-2025 | SUBMITTED |
 | [FMNH-575](https://jira.axiell.com/browse/FMNH-575) | ebibliography/eregistry | FMNH: V9.1 ebibliography - The Default Tab setting is not working for all user Groups | V9.1 | Jira Ticket | JJ |  1-Apr-2025 | SUBMITTED | 
 | [FMNH-576](https://jira.axiell.com/browse/FMNH-576) | ecatalogue | FMNH: V9.1 ecatalogue - In the AllElecTab, Culturl Sens: label should be on one line. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-578](https://jira.axiell.com/browse/FMNH-578) | ecatalogue | FMNH: V9.1 ecatalogue - Mea2Tab field spacing issue | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-580](https://jira.axiell.com/browse/FMNH-580) | General | FMNH V9.1 all modules - Undesirable behavior when attempting to edit a readonly field. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-581](https://jira.axiell.com/browse/FMNH-581) | ecatalogue | FMNH V9.1 ecatalogue - Cat3Tab ,increase size of Project field | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-582](https://jira.axiell.com/browse/FMNH-582) | ecatalogue | FMNH V9.1 ecatalogue - Tab list on the left loses order for the Lot2Tab, Lot3Tab and Lot4Tabs. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
@@ -148,6 +147,7 @@
 | [FMNH-601](https://jira.axiell.com/browse/FMNH-601) | esites | FMNH V9.1 esites - TRS table overlaps Heading | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | RESOLVED (2507211) | 
 | [FMNH-616](https://jira.axiell.com/browse/FMNH-616) | ecatalogue | FMNH: v9.1 new to us tools greyed out | V9.1 | Jira Ticket | JJ | 20-May2025 | RESOLVED (2507211) |
 | [FMNH-577](https://jira.axiell.com/browse/FMNH-577) | ecatalogue | FMNH: V9.1 ecatalogue - Column name missing _tab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261) | 
+| [FMNH-578](https://jira.axiell.com/browse/FMNH-578) | ecatalogue | FMNH: V9.1 ecatalogue - Mea2Tab field spacing issue | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261) | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
