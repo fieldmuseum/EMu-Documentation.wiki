@@ -50,7 +50,6 @@
 | [FMNH-574](https://jira.axiell.com/browse/FMNH-574) | eevents | FMNH: v9.1 eevents - AllMedTab - buttons grayed out | v9.1 | Jira Ticket | KW | 21-Mar-2025 | SUBMITTED |
 | [FMNH-575](https://jira.axiell.com/browse/FMNH-575) | ebibliography/eregistry | FMNH: V9.1 ebibliography - The Default Tab setting is not working for all user Groups | V9.1 | Jira Ticket | JJ |  1-Apr-2025 | SUBMITTED | 
 | [FMNH-576](https://jira.axiell.com/browse/FMNH-576) | ecatalogue | FMNH: V9.1 ecatalogue - In the AllElecTab, Culturl Sens: label should be on one line. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-577](https://jira.axiell.com/browse/FMNH-577) | ecatalogue | FMNH: V9.1 ecatalogue - Column name missing _tab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-578](https://jira.axiell.com/browse/FMNH-578) | ecatalogue | FMNH: V9.1 ecatalogue - Mea2Tab field spacing issue | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-580](https://jira.axiell.com/browse/FMNH-580) | General | FMNH V9.1 all modules - Undesirable behavior when attempting to edit a readonly field. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-581](https://jira.axiell.com/browse/FMNH-581) | ecatalogue | FMNH V9.1 ecatalogue - Cat3Tab ,increase size of Project field | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
@@ -85,7 +84,7 @@
 | [FMNH-617](https://jira.axiell.com/browse/FMNH-617) | ecatalogue | FMNH: v9.1 ecatalogue - Wrong field associated in Query tab vs Display tab | V9.1 | Jira Ticket | JJ | 20-Jun-2025 | SUBMITTED |
 
 ***
-## FIXED IN version 9.X (2411271 or 2502181 or 2507211)
+## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261))
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [FMNH-460](https://jira.axiell.com/browse/FMNH-460) | ecatalogue | FMNH: v9 ecatalogue - Admin Tab Legacy data not readonly | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED | 
@@ -148,6 +147,7 @@
 | [FMNH-588](https://jira.axiell.com/browse/FMNH-588) | ecatalogue | FMNH V9.1 ecatalogue - Resizing issue with AllDeaTab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2507211) | 
 | [FMNH-601](https://jira.axiell.com/browse/FMNH-601) | esites | FMNH V9.1 esites - TRS table overlaps Heading | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | RESOLVED (2507211) | 
 | [FMNH-616](https://jira.axiell.com/browse/FMNH-616) | ecatalogue | FMNH: v9.1 new to us tools greyed out | V9.1 | Jira Ticket | JJ | 20-May2025 | RESOLVED (2507211) |
+| [FMNH-577](https://jira.axiell.com/browse/FMNH-577) | ecatalogue | FMNH: V9.1 ecatalogue - Column name missing _tab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261) | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
