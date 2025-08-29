@@ -55,29 +55,29 @@
 | [FMNH-583](https://jira.axiell.com/browse/FMNH-583) | ecatalogue | FMNH V9.1 ecatalogue - Imports not trigering Indicators. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-584](https://jira.axiell.com/browse/FMNH-584) | Import tool | FMNH V9.1 ecatalogue - More import issues with additional mangled and blank records | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-587](https://jira.axiell.com/browse/FMNH-587) | ecatalogue | FMNH V9.1 ecatalogue - NewNegativeNumber is readonly and adversely affecting the other fields in the group box. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-590](https://jira.axiell.com/browse/FMNH-590) | ecatalogue | FMNH V9.1 ecatalogue - ElecTab allows logic driven indicators to be ditto'd.  | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-591](https://jira.axiell.com/browse/FMNH-591) | ecatalogue | FMNH V9.1 ecatalogue - RelNHTab icons covering labels | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-590](https://jira.axiell.com/browse/FMNH-590) | ecatalogue | FMNH V9.1 ecatalogue - ElecTab allows logic driven indicators to be ditto'd.  | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED -RTD | 
+| [FMNH-591](https://jira.axiell.com/browse/FMNH-591) | ecatalogue | FMNH V9.1 ecatalogue - RelNHTab icons covering labels | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED -RTD| 
 | [FMNH-592](https://jira.axiell.com/browse/FMNH-592) | ecatalogue | FMNH V9.1 ecatalogue - Searching movement history never finishes | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-593](https://jira.axiell.com/browse/FMNH-593) | ecatalogue | FMNH V9.1 ecatalogue - Creating and new record and saving it creates a second record with corrupt data | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-586](https://jira.axiell.com/browse/FMNH-586) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-594](https://jira.axiell.com/browse/FMNH-594) | ecatalogue | FMNH V9.1 ecatalogue - Relocate tool not saving the Date Moved value in the tool | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
+| [FMNH-594](https://jira.axiell.com/browse/FMNH-594) | ecatalogue | FMNH V9.1 ecatalogue - Relocate tool not saving the Date Moved value in the tool | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED -RTD| 
 | [FMNH-595](https://jira.axiell.com/browse/FMNH-595) | ecatalogue | FMNH V9.1 ecatalogue  -  PriMammalsIndicatorExhibit indicator is not auto-checking | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-596](https://jira.axiell.com/browse/FMNH-596) | etaxonomy | FMNH V9.1  etaxonomy - Geographic Status lookup table hasn't populated with data. | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
-| [FMNH-597](https://jira.axiell.com/browse/FMNH-597) | efmnhrepatriation | FMNH V9.1 efmnhrepatriation - AllResTab visual layout needs tweaking | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
-| [FMNH-598](https://jira.axiell.com/browse/FMNH-598) | efmnhrepatriation | FMNH V9.1 efmnhrepatriation - QryTasTab missing calendar icons | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
-| [FMNH-599](https://jira.axiell.com/browse/FMNH-599) | enarratives | FMNH V9.1 enarratives - QryDesTab linking module icon truncated | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
-| [FMNH-600](https://jira.axiell.com/browse/FMNH-600) | esites | FMNH V9.1 esites - Record Classification field label in Search mode needs to be lowered  | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
-| [FMNH-602](https://jira.axiell.com/browse/FMNH-602) | esites | FMNH V9.1 esites - expand the lat/long table | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
-| [FMNH-603](https://jira.axiell.com/browse/FMNH-603) | esites | FMNH V9.1 esites - Task Tab multiple issues | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
-| [FMNH-608](https://jira.axiell.com/browse/FMNH-608) | efmnhtransactions | FMNH V9.1 efmnhtransactions - Expand all Objects, Objects(U), Loan Return and Loan Return(U) Objects tables to bottom of tab | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
+| [FMNH-597](https://jira.axiell.com/browse/FMNH-597) | efmnhrepatriation | FMNH V9.1 efmnhrepatriation - AllResTab visual layout needs tweaking | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED -RTD | 
+| [FMNH-598](https://jira.axiell.com/browse/FMNH-598) | efmnhrepatriation | FMNH V9.1 efmnhrepatriation - QryTasTab missing calendar icons | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED - RTD | 
+| [FMNH-599](https://jira.axiell.com/browse/FMNH-599) | enarratives | FMNH V9.1 enarratives - QryDesTab linking module icon truncated | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED -RTD| 
+| [FMNH-600](https://jira.axiell.com/browse/FMNH-600) | esites | FMNH V9.1 esites - Record Classification field label in Search mode needs to be lowered  | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED -RTD | 
+| [FMNH-602](https://jira.axiell.com/browse/FMNH-602) | esites | FMNH V9.1 esites - expand the lat/long table | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED -RTD | 
+| [FMNH-603](https://jira.axiell.com/browse/FMNH-603) | esites | FMNH V9.1 esites - Task Tab multiple issues | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED -RTD | 
+| [FMNH-608](https://jira.axiell.com/browse/FMNH-608) | efmnhtransactions | FMNH V9.1 efmnhtransactions - Expand all Objects, Objects(U), Loan Return and Loan Return(U) Objects tables to bottom of tab | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED -RTD | 
 | [FMNH-609](https://jira.axiell.com/browse/FMNH-609) | efmnhtransactions | FMNH V9.1 efmnhtransactions - List index out of bounds error message | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
 | [FMNH-610](https://jira.axiell.com/browse/FMNH-610) | efmnhtransactions | FMNH V9.1 efmnhtransactions - TraInvoiceNo is allowing non-unique values | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
 | [FMNH-611](https://jira.axiell.com/browse/FMNH-611) | eparties | FMNH V9.1 eparties - Error message on pressing previous search button | V9.2 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
-| [FMNH-612](https://jira.axiell.com/browse/FMNH-612) | eparties | FMNH V9.1 eparties - The hyperlink button missing | V9.3 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
+| [FMNH-612](https://jira.axiell.com/browse/FMNH-612) | eparties | FMNH V9.1 eparties - The hyperlink button missing | V9.3 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED RTD| 
 | [FMNH-613](https://jira.axiell.com/browse/FMNH-613) | etaxonomy | FMNH V9.1 etaxonomy - taxonomy records not updating as expected | V9.4 | Jira Ticket | JJ | 14-Apr-2025 | SUBMITTED | 
 | [FMNH-614](https://jira.axiell.com/browse/FMNH-614) | emultimedia | FMNH: v9.1 emultimedia - AllMulTab - resizing issue | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED | 
 | [FMNH-615](https://jira.axiell.com/browse/FMNH-615) | emultimedia | FMNH: v9.1 emultimedia - AllTasTab - missing buttons | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED |
-| [FMNH-617](https://jira.axiell.com/browse/FMNH-617) | ecatalogue | FMNH: v9.1 ecatalogue - Wrong field associated in Query tab vs Display tab | V9.1 | Jira Ticket | JJ | 20-Jun-2025 | SUBMITTED |
+| [FMNH-617](https://jira.axiell.com/browse/FMNH-617) | ecatalogue | FMNH: v9.1 ecatalogue - Wrong field associated in Query tab vs Display tab | V9.1 | Jira Ticket | JJ | 20-Jun-2025 | SUBMITTED -RTD |
 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261))
