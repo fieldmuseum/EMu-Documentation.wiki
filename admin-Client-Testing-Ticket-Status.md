@@ -21,7 +21,6 @@
 | [FMNH-454](https://jira.axiell.com/browse/FMNH-454) | estandards | FMNH: v9 estandards - Defining keys for Standards exports | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
 | [FMNH-455](https://jira.axiell.com/browse/FMNH-455) | estandards | FMNH: v9 estandards - Defining column order for exported Standards | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
 | [FMNH-456](https://jira.axiell.com/browse/FMNH-456) | etaxonomy | FMNH: v9 etaxonomy - Traits table Import problem - TraitID | v9 | Jira ticket | KW | 28-May-2024 | SUBMITTED |
-| [FMNH-459](https://jira.axiell.com/browse/FMNH-459) | ecatalogue | FMNH-459	FMNH: v9 ecatalogue - Tabs with resizing issues | v9 | Jira Ticket | JJ | 04-Jun-2024 | PARTIAL V 9.1 (2411271)| 
 | [FMNH-463](https://jira.axiell.com/browse/FMNH-463) | ecatalogue | FMNH: v9 ecatalogue - ElecTab indicators with logic that are inappropriately allowing manual checking in New and Edit modes | v9 | Jira Ticket | JJ | 04-Jun-2024 | CHECK AFTER REBUILD | 
 | [FMNH-468](https://jira.axiell.com/browse/FMNH-468) | ecatalogue | FMNH: v9 ecatalogue - alookup list icon with no lookup list | v9 | Jira Ticket | JJ | 05-Jun-2024 | UNRESOLVED V 9.1 (2411271) | 
 | [FMNH-478](https://jira.axiell.com/browse/FMNH-478) | Reports | FMNH: v9 Reports - We've tested 32 bit versus 64 bit computers and Microsoft reports | V9 | Jira Ticket | JJ | 25-Jul-2024 | UNRESOLVED V 9.1 (2411271) |
@@ -148,6 +147,7 @@
 | [FMNH-581](https://jira.axiell.com/browse/FMNH-581) | ecatalogue | FMNH V9.1 ecatalogue - Cat3Tab ,increase size of Project field | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261) | 
 | [FMNH-585](https://jira.axiell.com/browse/FMNH-585) | ecatalogue | FMNH V9.1 ecatalogue - ObjAcquiredFrom_Tab inappropriately associated with IdeQualifiedName_tab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261) | 
 | [FMNH-589](https://jira.axiell.com/browse/FMNH-589) | ecatalogue | FMNH V9.1 ecatalogue - Update label and error message on TisTab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261)| 
+| [FMNH-459](https://jira.axiell.com/browse/FMNH-459) | ecatalogue | FMNH-459	FMNH: v9 ecatalogue - Tabs with resizing issues | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED (2508261)| 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
