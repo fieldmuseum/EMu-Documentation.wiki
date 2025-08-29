@@ -5,12 +5,14 @@
 ## Servers
 
 ### shackleton - Purchased 2020
-* HPE ProLiant DL380 Gen10
-* 2 processors - Intel(R) Xeon(R) Gold 5220 CPU @ 2.20GHz - 18 cores; 36 threads
-* 512 GB DDR4 2666MHz ram
+* **Base Unit**: HPE ProLiant DL380 Gen10
+* **Processor**:  2 processors - Intel(R) Xeon(R) Gold 5220 CPU @ 2.20GHz - 18 cores; 36 threads
+* **Memory**:  512 GB DDR4 2666MHz RAM
+* **Hard Drive**: Two 240GB SSD SATA drives in RAID 1 for OS6 - 2TB SSD SATA drives in RAID 6 for scratch space3.2TB HPE NVMe storage device for EMu
 * Adapter 1 - HPE Eth 10/25Gb 2p 640FLR-SFP28 Adapter
 * Adapter 2 - HPE Ethernet 10Gb 2-port 562SFP+ Adapter
 * Bonded connection to switch providing 40Gb throughput
+
 
 ### ross - Purchased 2014
 * CTO UCS C240 M3 SFF W/O CPU MEM HD PCIE: Cisco Systems - Part#: UCSC-C240-M3S
