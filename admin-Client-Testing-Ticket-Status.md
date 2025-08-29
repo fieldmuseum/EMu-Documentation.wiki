@@ -54,7 +54,6 @@
 | [FMNH-582](https://jira.axiell.com/browse/FMNH-582) | ecatalogue | FMNH V9.1 ecatalogue - Tab list on the left loses order for the Lot2Tab, Lot3Tab and Lot4Tabs. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-583](https://jira.axiell.com/browse/FMNH-583) | ecatalogue | FMNH V9.1 ecatalogue - Imports not trigering Indicators. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-584](https://jira.axiell.com/browse/FMNH-584) | Import tool | FMNH V9.1 ecatalogue - More import issues with additional mangled and blank records | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-585](https://jira.axiell.com/browse/FMNH-585) | ecatalogue | FMNH V9.1 ecatalogue - ObjAcquiredFrom_Tab inappropriately associated with IdeQualifiedName_tab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-587](https://jira.axiell.com/browse/FMNH-587) | ecatalogue | FMNH V9.1 ecatalogue - NewNegativeNumber is readonly and adversely affecting the other fields in the group box. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-589](https://jira.axiell.com/browse/FMNH-589) | ecatalogue | FMNH V9.1 ecatalogue - Update label and error message on TisTab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-590](https://jira.axiell.com/browse/FMNH-590) | ecatalogue | FMNH V9.1 ecatalogue - ElecTab allows logic driven indicators to be ditto'd.  | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
@@ -148,6 +147,7 @@
 | [FMNH-577](https://jira.axiell.com/browse/FMNH-577) | ecatalogue | FMNH: V9.1 ecatalogue - Column name missing _tab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261) | 
 | [FMNH-578](https://jira.axiell.com/browse/FMNH-578) | ecatalogue | FMNH: V9.1 ecatalogue - Mea2Tab field spacing issue | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261) | 
 | [FMNH-581](https://jira.axiell.com/browse/FMNH-581) | ecatalogue | FMNH V9.1 ecatalogue - Cat3Tab ,increase size of Project field | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261) | 
+| [FMNH-585](https://jira.axiell.com/browse/FMNH-585) | ecatalogue | FMNH V9.1 ecatalogue - ObjAcquiredFrom_Tab inappropriately associated with IdeQualifiedName_tab | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261) | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
