@@ -58,7 +58,6 @@
 | [FMNH-586](https://jira.axiell.com/browse/FMNH-586) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-594](https://jira.axiell.com/browse/FMNH-594) | ecatalogue | FMNH V9.1 ecatalogue - Relocate tool not saving the Date Moved value in the tool | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED -RTD| 
 | [FMNH-595](https://jira.axiell.com/browse/FMNH-595) | ecatalogue | FMNH V9.1 ecatalogue  -  PriMammalsIndicatorExhibit indicator is not auto-checking | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-596](https://jira.axiell.com/browse/FMNH-596) | etaxonomy | FMNH V9.1  etaxonomy - Geographic Status lookup table hasn't populated with data. | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED | 
 | [FMNH-597](https://jira.axiell.com/browse/FMNH-597) | efmnhrepatriation | FMNH V9.1 efmnhrepatriation - AllResTab visual layout needs tweaking | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED -RTD | 
 | [FMNH-598](https://jira.axiell.com/browse/FMNH-598) | efmnhrepatriation | FMNH V9.1 efmnhrepatriation - QryTasTab missing calendar icons | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED - RTD | 
 | [FMNH-599](https://jira.axiell.com/browse/FMNH-599) | enarratives | FMNH V9.1 enarratives - QryDesTab linking module icon truncated | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED -RTD| 
@@ -148,6 +147,7 @@
 | [FMNH-463](https://jira.axiell.com/browse/FMNH-463) | ecatalogue | FMNH: v9 ecatalogue - ElecTab indicators with logic that are inappropriately allowing manual checking in New and Edit modes | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED | 
 | [FMNH-520](https://jira.axiell.com/browse/FMNH-520) | emultimedia | FMNH: v9.1 emultimedia - List View error - ProPropagation | v9.1 | Jira Ticket | KW | 22-Jan-2025 | RESOLVED (2502181) |
 | [FMNH-523](https://jira.axiell.com/browse/FMNH-523) | emultimedia | FMNH: v9.1 emultimedia - QryNteTab - resizing issue | v9.1 | Jira Ticket | KW | 22-Jan-2025 | RESOLVED (2502181) |
+| [FMNH-596](https://jira.axiell.com/browse/FMNH-596) | etaxonomy | FMNH V9.1  etaxonomy - Geographic Status lookup table hasn't populated with data. | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | RESOLVED (2508261) |
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
