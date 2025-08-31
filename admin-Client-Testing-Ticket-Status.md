@@ -66,7 +66,6 @@
 | [FMNH-603](https://jira.axiell.com/browse/FMNH-603) | esites | FMNH V9.1 esites - Task Tab multiple issues | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED -RTD | 
 | [FMNH-608](https://jira.axiell.com/browse/FMNH-608) | efmnhtransactions | FMNH V9.1 efmnhtransactions - Expand all Objects, Objects(U), Loan Return and Loan Return(U) Objects tables to bottom of tab | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED -RTD | 
 | [FMNH-610](https://jira.axiell.com/browse/FMNH-610) | efmnhtransactions | FMNH V9.1 efmnhtransactions - TraInvoiceNo is allowing non-unique values | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
-| [FMNH-611](https://jira.axiell.com/browse/FMNH-611) | eparties | FMNH V9.1 eparties - Error message on pressing previous search button | V9.2 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
 | [FMNH-612](https://jira.axiell.com/browse/FMNH-612) | eparties | FMNH V9.1 eparties - The hyperlink button missing | V9.3 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED RTD| 
 | [FMNH-613](https://jira.axiell.com/browse/FMNH-613) | etaxonomy | FMNH V9.1 etaxonomy - taxonomy records not updating as expected | V9.4 | Jira Ticket | JJ | 14-Apr-2025 | SUBMITTED | 
 | [FMNH-614](https://jira.axiell.com/browse/FMNH-614) | emultimedia | FMNH: v9.1 emultimedia - AllMulTab - resizing issue | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED | 
@@ -148,6 +147,7 @@
 | [FMNH-523](https://jira.axiell.com/browse/FMNH-523) | emultimedia | FMNH: v9.1 emultimedia - QryNteTab - resizing issue | v9.1 | Jira Ticket | KW | 22-Jan-2025 | RESOLVED (2502181) |
 | [FMNH-596](https://jira.axiell.com/browse/FMNH-596) | etaxonomy | FMNH V9.1  etaxonomy - Geographic Status lookup table hasn't populated with data. | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | RESOLVED (2508261) |
 | [FMNH-609](https://jira.axiell.com/browse/FMNH-609) | efmnhtransactions | FMNH V9.1 efmnhtransactions - List index out of bounds error message | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | RESOLVED  (2508261) | 
+| [FMNH-611](https://jira.axiell.com/browse/FMNH-611) | eparties | FMNH V9.1 eparties - Error message on pressing previous search button | V9.2 | Jira Ticket | JJ | 10 Apr 2025 | RESOLVED  (2508261) | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
