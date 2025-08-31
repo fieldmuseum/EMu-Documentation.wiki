@@ -37,7 +37,6 @@
 | [FMNH-518](https://jira.axiell.com/browse/FMNH-518) | emultimedia | FMNH: v9.1 emultimedia - imports generate a mangled record | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-519](https://jira.axiell.com/browse/FMNH-519) | emultimedia | FMNH: v9.1 emultimedia - MulDamsUrl & MulDamsUniqueIdentifier info? | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-521](https://jira.axiell.com/browse/FMNH-521) | emultimedia | FMNH: v9.1 emultimedia - AllChaTab - audio & video fields | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
-| [FMNH-523](https://jira.axiell.com/browse/FMNH-523) | emultimedia | FMNH: v9.1 emultimedia - QryNteTab - resizing issue | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-524](https://jira.axiell.com/browse/FMNH-524) | emultimedia | FMNH: v9.1 emultimedia - Supplementary Exports tool - permission error | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-526](https://jira.axiell.com/browse/FMNH-526) | econservation | FMNH: V9.1 econservation - we need more room for field. | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | AFTER USER TESTING |
 | [FMNH-530](https://jira.axiell.com/browse/FMNH-530) | Tools General | FMNH: V9.1 Tools General- View Attachments tool is missing a column | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
@@ -148,6 +147,7 @@
 | [FMNH-459](https://jira.axiell.com/browse/FMNH-459) | ecatalogue | FMNH-459	FMNH: v9 ecatalogue - Tabs with resizing issues | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED (2508261)| 
 | [FMNH-463](https://jira.axiell.com/browse/FMNH-463) | ecatalogue | FMNH: v9 ecatalogue - ElecTab indicators with logic that are inappropriately allowing manual checking in New and Edit modes | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED | 
 | [FMNH-520](https://jira.axiell.com/browse/FMNH-520) | emultimedia | FMNH: v9.1 emultimedia - List View error - ProPropagation | v9.1 | Jira Ticket | KW | 22-Jan-2025 | RESOLVED (2502181) |
+| [FMNH-523](https://jira.axiell.com/browse/FMNH-523) | emultimedia | FMNH: v9.1 emultimedia - QryNteTab - resizing issue | v9.1 | Jira Ticket | KW | 22-Jan-2025 | RESOLVED (2502181) |
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
