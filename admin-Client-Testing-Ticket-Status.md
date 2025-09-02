@@ -25,11 +25,6 @@
 | [FMNH-478](https://jira.axiell.com/browse/FMNH-478) | Reports | FMNH: v9 Reports - We've tested 32 bit versus 64 bit computers and Microsoft reports | V9 priority 2 | Jira Ticket | JJ | 25-Jul-2024 | UNRESOLVED V 9.1 (2411271) |
 | [FMNH-488](https://jira.axiell.com/browse/FMNH-488) | ecatalogue | FMNH: V9 ecatalogue - column missing from Global Replace tool | v9 | Jira Ticket | JJ | 6-Sep-2024 | RESOLVED V9.1 (2411271) added Global replace question |
 | [FMNH-489](https://jira.axiell.com/browse/FMNH-489) | Tasks notification | FMNH: V9 General - Task tab notification functionality | v9 | Jira Ticket | JJ | 6-Sep-2024 | RECHECK AFTER LIVE |
-| [FMNH-501](https://jira.axiell.com/browse/FMNH-501) | esites | FMNH: V9.1 esites - Error message when trying to save an edited record | V9.1 | Jira Ticket | JJ | 10-Jan-2025 | SUBMITTED |
-| [FMNH-503](https://jira.axiell.com/browse/FMNH-503) | ebibliography | FMNH: V9.1 ebibliography - summary line begins with a - | v9.1 | Jira Ticket | JJ | 14-Jan-2025 | CHECK AFTER REBUILD |
-| [FMNH-504](https://jira.axiell.com/browse/FMNH-504) | ebibliography | FMNH: V9.1 ebibliography - AdmModifiedBy is missing data for all records | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | CHECK AFTER REBUILD |
-| [FMNH-505](https://jira.axiell.com/browse/FMNH-505) | ebibliography | FMNH: V9.1 ebibliography - NteTab - the rows were not migrated correctly | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | CHECK AFTER NEXT DATA IMPORT |
-| [FMNH-506](https://jira.axiell.com/browse/FMNH-506) | ebibliography | FMNH: V9.1 ebibliography - RefOtherIdentifierSource lookup list not showing migrated values even after resave | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED W/REBUILD |
 | [FMNH-507](https://jira.axiell.com/browse/FMNH-507) | ebibliography | FMNH: V9.1 ebibliography - Not all fields were migrated  | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | AFTER DATA IMPORT |
 | [FMNH-513](https://jira.axiell.com/browse/FMNH-513) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The following fields on the noted Tabs are missing calendar icons in query, display, edit and new modes. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
 | [FMNH-515](https://jira.axiell.com/browse/FMNH-515) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The logic between the Object tabs and the Loan Return tabs isn't working as expected | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
@@ -43,7 +38,6 @@
 | [FMNH-536](https://jira.axiell.com/browse/FMNH-536) | econservation | FMNH: V9.1 econservation - User Groups  ExhibitsConservation and AnthroConservation are getting weird error messages. | v9.1 | Jira Ticket [ZenDask 76278](https://fieldmuseum.zendesk.com/agent/tickets/76278) | JJ | 27-Jan-2025 | UNRESOLVED (2502181) |
 | [FMNH-538](https://jira.axiell.com/browse/FMNH-538) | erights | FMNH: v9.1 erights - reverse attachment search | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
 | [FMNH-540](https://jira.axiell.com/browse/FMNH-540) | Tools | FMNH: v9.1 Tools - clarification and consistency on Hierarchy Tabs "Add Records" button | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
-| [FMNH-574](https://jira.axiell.com/browse/FMNH-574) | eevents | FMNH: v9.1 eevents - AllMedTab - buttons grayed out | v9.1 | Jira Ticket | KW | 21-Mar-2025 | SUBMITTED |
 | [FMNH-575](https://jira.axiell.com/browse/FMNH-575) | ebibliography/eregistry | FMNH: V9.1 ebibliography - The Default Tab setting is not working for all user Groups | V9.1-P1 | Jira Ticket | JJ |  1-Apr-2025 | SUBMITTED | 
 | [FMNH-576](https://jira.axiell.com/browse/FMNH-576) | ecatalogue | FMNH: V9.1 ecatalogue - In the AllElecTab, Culturl Sens: label should be on one line. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-580](https://jira.axiell.com/browse/FMNH-580) | General | FMNH V9.1 all modules - Undesirable behavior when attempting to edit a readonly field. | V9.1-P1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
@@ -148,6 +142,12 @@
 | [FMNH-609](https://jira.axiell.com/browse/FMNH-609) | efmnhtransactions | FMNH V9.1 efmnhtransactions - List index out of bounds error message | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | RESOLVED  (2508261) | 
 | [FMNH-611](https://jira.axiell.com/browse/FMNH-611) | eparties | FMNH V9.1 eparties - Error message on pressing previous search button | V9.2 | Jira Ticket | JJ | 10 Apr 2025 | RESOLVED  (2508261) | 
 | [FMNH-612](https://jira.axiell.com/browse/FMNH-612) | eparties | FMNH V9.1 eparties - The hyperlink button missing | V9.3 | Jira Ticket | JJ | 10 Apr 2025 |  RESOLVED  (2508261) | 
+| [FMNH-501](https://jira.axiell.com/browse/FMNH-501) | esites | FMNH: V9.1 esites - Error message when trying to save an edited record | V9.1 | Jira Ticket | JJ | 10-Jan-2025 | RESOLVED (2508261)|
+| [FMNH-503](https://jira.axiell.com/browse/FMNH-503) | ebibliography | FMNH: V9.1 ebibliography - summary line begins with a - | v9.1 | Jira Ticket | JJ | 14-Jan-2025 | RESOLVED (2508261) |
+| [FMNH-504](https://jira.axiell.com/browse/FMNH-504) | ebibliography | FMNH: V9.1 ebibliography - AdmModifiedBy is missing data for all records | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED (2508261) |
+| [FMNH-505](https://jira.axiell.com/browse/FMNH-505) | ebibliography | FMNH: V9.1 ebibliography - NteTab - the rows were not migrated correctly | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED (2508261) |
+| [FMNH-506](https://jira.axiell.com/browse/FMNH-506) | ebibliography | FMNH: V9.1 ebibliography - RefOtherIdentifierSource lookup list not showing migrated values even after resave | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED W/REBUILD |
+| [FMNH-574](https://jira.axiell.com/browse/FMNH-574) | eevents | FMNH: v9.1 eevents - AllMedTab - buttons grayed out | v9.1 | Jira Ticket | KW | 21-Mar-2025 | RESOLVED (2508261) |
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
