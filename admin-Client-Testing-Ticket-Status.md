@@ -55,7 +55,6 @@
 | [FMNH-613](https://jira.axiell.com/browse/FMNH-613) | etaxonomy | FMNH V9.1 etaxonomy - taxonomy records not updating as expected | V9.4 | Jira Ticket | JJ | 14-Apr-2025 | SUBMITTED | 
 | [FMNH-614](https://jira.axiell.com/browse/FMNH-614) | emultimedia | FMNH: v9.1 emultimedia - AllMulTab - resizing issue | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED | 
 | [FMNH-615](https://jira.axiell.com/browse/FMNH-615) | emultimedia | FMNH: v9.1 emultimedia - AllTasTab - missing buttons | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED |
-| [FMNH-617](https://jira.axiell.com/browse/FMNH-617) | ecatalogue | FMNH: v9.1 ecatalogue - Wrong field associated in Query tab vs Display tab | V9.1 | Jira Ticket | JJ | 20-Jun-2025 | SUBMITTED -RTD |
 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261))
@@ -148,6 +147,8 @@
 | [FMNH-600](https://jira.axiell.com/browse/FMNH-600) | esites | FMNH V9.1 esites - Record Classification field label in Search mode needs to be lowered  | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | RESOLVED (2508261) | 
 | [FMNH-602](https://jira.axiell.com/browse/FMNH-602) | esites | FMNH V9.1 esites - expand the lat/long table | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | RESOLVED (2508261) | 
 | [FMNH-608](https://jira.axiell.com/browse/FMNH-608) | efmnhtransactions | FMNH V9.1 efmnhtransactions - Expand all Objects, Objects(U), Loan Return and Loan Return(U) Objects tables to bottom of tab | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | RESOLVED (2508261) |
+| [FMNH-617](https://jira.axiell.com/browse/FMNH-617) | ecatalogue | FMNH: v9.1 ecatalogue - Wrong field associated in Query tab vs Display tab | V9.1 | Jira Ticket | JJ | 20-Jun-2025 | RESOLVED (2508261) |
+
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
