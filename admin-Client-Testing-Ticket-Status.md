@@ -46,7 +46,6 @@
 | [FMNH-584](https://jira.axiell.com/browse/FMNH-584) | Import tool | FMNH V9.1 ecatalogue - More import issues with additional mangled and blank records | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-587](https://jira.axiell.com/browse/FMNH-587) | ecatalogue | FMNH V9.1 ecatalogue - NewNegativeNumber is readonly and adversely affecting the other fields in the group box. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-590](https://jira.axiell.com/browse/FMNH-590) | ecatalogue | FMNH V9.1 ecatalogue - ElecTab allows logic driven indicators to be ditto'd.  | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED -RTD | 
-| [FMNH-591](https://jira.axiell.com/browse/FMNH-591) | ecatalogue | FMNH V9.1 ecatalogue - RelNHTab icons covering labels | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED -RTD| 
 | [FMNH-592](https://jira.axiell.com/browse/FMNH-592) | ecatalogue | FMNH V9.1 ecatalogue - Searching movement history never finishes | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-593](https://jira.axiell.com/browse/FMNH-593) | ecatalogue | FMNH V9.1 ecatalogue - Creating and new record and saving it creates a second record with corrupt data | V9.1-P1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-586](https://jira.axiell.com/browse/FMNH-586) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
@@ -148,6 +147,7 @@
 | [FMNH-505](https://jira.axiell.com/browse/FMNH-505) | ebibliography | FMNH: V9.1 ebibliography - NteTab - the rows were not migrated correctly | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED (2508261) |
 | [FMNH-506](https://jira.axiell.com/browse/FMNH-506) | ebibliography | FMNH: V9.1 ebibliography - RefOtherIdentifierSource lookup list not showing migrated values even after resave | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED W/REBUILD |
 | [FMNH-574](https://jira.axiell.com/browse/FMNH-574) | eevents | FMNH: v9.1 eevents - AllMedTab - buttons grayed out | v9.1 | Jira Ticket | KW | 21-Mar-2025 | RESOLVED (2508261) |
+| [FMNH-591](https://jira.axiell.com/browse/FMNH-591) | ecatalogue | FMNH V9.1 ecatalogue - RelNHTab icons covering labels | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261)| 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
