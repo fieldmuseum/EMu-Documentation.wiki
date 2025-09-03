@@ -20,7 +20,6 @@
 | [FMNH-453](https://jira.axiell.com/browse/FMNH-453) | estandards | FMNH: v9 estandards QryNteTab - NteType_tab missing lookup-button | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
 | [FMNH-454](https://jira.axiell.com/browse/FMNH-454) | estandards | FMNH: v9 estandards - Defining keys for Standards exports | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
 | [FMNH-455](https://jira.axiell.com/browse/FMNH-455) | estandards | FMNH: v9 estandards - Defining column order for exported Standards | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
-| [FMNH-456](https://jira.axiell.com/browse/FMNH-456) | etaxonomy | FMNH: v9 etaxonomy - Traits table Import problem - TraitID | v9-P1 | Jira ticket | KW | 28-May-2024 | SUBMITTED |
 | [FMNH-468](https://jira.axiell.com/browse/FMNH-468) | ecatalogue | FMNH: v9 ecatalogue - alookup list icon with no lookup list | v9 Priority 2| Jira Ticket | JJ | 05-Jun-2024 | UNRESOLVED V 9.1 (2411271) | 
 | [FMNH-478](https://jira.axiell.com/browse/FMNH-478) | Reports | FMNH: v9 Reports - We've tested 32 bit versus 64 bit computers and Microsoft reports | V9 priority 2 | Jira Ticket | JJ | 25-Jul-2024 | UNRESOLVED V 9.1 (2411271) |
 | [FMNH-488](https://jira.axiell.com/browse/FMNH-488) | ecatalogue | FMNH: V9 ecatalogue - column missing from Global Replace tool | v9 | Jira Ticket | JJ | 6-Sep-2024 | RESOLVED V9.1 (2411271) added Global replace question |
@@ -147,7 +146,8 @@
 | [FMNH-602](https://jira.axiell.com/browse/FMNH-602) | esites | FMNH V9.1 esites - expand the lat/long table | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | RESOLVED (2508261) | 
 | [FMNH-608](https://jira.axiell.com/browse/FMNH-608) | efmnhtransactions | FMNH V9.1 efmnhtransactions - Expand all Objects, Objects(U), Loan Return and Loan Return(U) Objects tables to bottom of tab | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | RESOLVED (2508261) |
 | [FMNH-617](https://jira.axiell.com/browse/FMNH-617) | ecatalogue | FMNH: v9.1 ecatalogue - Wrong field associated in Query tab vs Display tab | V9.1 | Jira Ticket | JJ | 20-Jun-2025 | RESOLVED (2508261) |
-| [FMNH-590](https://jira.axiell.com/browse/FMNH-590) | ecatalogue | FMNH V9.1 ecatalogue - ElecTab allows logic driven indicators to be ditto'd.  | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED-with registry update | 
+| [FMNH-590](https://jira.axiell.com/browse/FMNH-590) | ecatalogue | FMNH V9.1 ecatalogue - ElecTab allows logic driven indicators to be ditto'd.  | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED-with registry update |
+| [FMNH-456](https://jira.axiell.com/browse/FMNH-456) | etaxonomy | FMNH: v9 etaxonomy - Traits table Import problem - TraitID | v9-P1 | Jira ticket | KW | 28-May-2024 | RESOLVED (2508261) |
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
