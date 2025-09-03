@@ -45,7 +45,6 @@
 | [FMNH-583](https://jira.axiell.com/browse/FMNH-583) | ecatalogue | FMNH V9.1 ecatalogue - Imports not trigering Indicators. | V9.1-P1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-584](https://jira.axiell.com/browse/FMNH-584) | Import tool | FMNH V9.1 ecatalogue - More import issues with additional mangled and blank records | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-587](https://jira.axiell.com/browse/FMNH-587) | ecatalogue | FMNH V9.1 ecatalogue - NewNegativeNumber is readonly and adversely affecting the other fields in the group box. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-590](https://jira.axiell.com/browse/FMNH-590) | ecatalogue | FMNH V9.1 ecatalogue - ElecTab allows logic driven indicators to be ditto'd.  | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED -RTD | 
 | [FMNH-592](https://jira.axiell.com/browse/FMNH-592) | ecatalogue | FMNH V9.1 ecatalogue - Searching movement history never finishes | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-593](https://jira.axiell.com/browse/FMNH-593) | ecatalogue | FMNH V9.1 ecatalogue - Creating and new record and saving it creates a second record with corrupt data | V9.1-P1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-586](https://jira.axiell.com/browse/FMNH-586) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
@@ -148,6 +147,7 @@
 | [FMNH-602](https://jira.axiell.com/browse/FMNH-602) | esites | FMNH V9.1 esites - expand the lat/long table | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | RESOLVED (2508261) | 
 | [FMNH-608](https://jira.axiell.com/browse/FMNH-608) | efmnhtransactions | FMNH V9.1 efmnhtransactions - Expand all Objects, Objects(U), Loan Return and Loan Return(U) Objects tables to bottom of tab | V9.1 | Jira Ticket | JJ | 10 Apr 2025 | RESOLVED (2508261) |
 | [FMNH-617](https://jira.axiell.com/browse/FMNH-617) | ecatalogue | FMNH: v9.1 ecatalogue - Wrong field associated in Query tab vs Display tab | V9.1 | Jira Ticket | JJ | 20-Jun-2025 | RESOLVED (2508261) |
+| [FMNH-590](https://jira.axiell.com/browse/FMNH-590) | ecatalogue | FMNH V9.1 ecatalogue - ElecTab allows logic driven indicators to be ditto'd.  | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED-with registry update | 
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
