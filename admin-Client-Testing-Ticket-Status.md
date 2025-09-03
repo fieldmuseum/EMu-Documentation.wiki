@@ -49,7 +49,6 @@
 | [FMNH-592](https://jira.axiell.com/browse/FMNH-592) | ecatalogue | FMNH V9.1 ecatalogue - Searching movement history never finishes | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-593](https://jira.axiell.com/browse/FMNH-593) | ecatalogue | FMNH V9.1 ecatalogue - Creating and new record and saving it creates a second record with corrupt data | V9.1-P1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-586](https://jira.axiell.com/browse/FMNH-586) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-594](https://jira.axiell.com/browse/FMNH-594) | ecatalogue | FMNH V9.1 ecatalogue - Relocate tool not saving the Date Moved value in the tool | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED -RTD| 
 | [FMNH-595](https://jira.axiell.com/browse/FMNH-595) | ecatalogue | FMNH V9.1 ecatalogue  -  PriMammalsIndicatorExhibit indicator is not auto-checking | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-597](https://jira.axiell.com/browse/FMNH-597) | efmnhrepatriation | FMNH V9.1 efmnhrepatriation - AllResTab visual layout needs tweaking | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED -RTD | 
 | [FMNH-598](https://jira.axiell.com/browse/FMNH-598) | efmnhrepatriation | FMNH V9.1 efmnhrepatriation - QryTasTab missing calendar icons | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED - RTD | 
@@ -148,6 +147,7 @@
 | [FMNH-506](https://jira.axiell.com/browse/FMNH-506) | ebibliography | FMNH: V9.1 ebibliography - RefOtherIdentifierSource lookup list not showing migrated values even after resave | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED W/REBUILD |
 | [FMNH-574](https://jira.axiell.com/browse/FMNH-574) | eevents | FMNH: v9.1 eevents - AllMedTab - buttons grayed out | v9.1 | Jira Ticket | KW | 21-Mar-2025 | RESOLVED (2508261) |
 | [FMNH-591](https://jira.axiell.com/browse/FMNH-591) | ecatalogue | FMNH V9.1 ecatalogue - RelNHTab icons covering labels | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261)| 
+| [FMNH-594](https://jira.axiell.com/browse/FMNH-594) | ecatalogue | FMNH V9.1 ecatalogue - Relocate tool not saving the Date Moved value in the tool | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2508261) | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
