@@ -59,6 +59,14 @@
 | [FMNH-621](https://jira.axiell.com/browse/FMNH-621) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - Unable to search on Attachment fields | V9.1 | Jira Ticket | SG | 24-Jul-2025 | SUBMITTED |
 | [FMNH-622](https://jira.axiell.com/browse/FMNH-622) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - Primary Collector and Expedition not showing displaying values | V9.1 | Jira Ticket | SG | 31-Jul-2025 | SUBMITTED |
 | [FMNH-625](https://jira.axiell.com/browse/FMNH-625) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Custody tab - GeoSpecimenNo (Object ID) field logic clarifications | V9.1 | Jira Ticket | SG | 31-Jul-2025 | SUBMITTED |
+| [FMNH-626](https://jira.axiell.com/browse/FMNH-626) | ecatalogued | FMNH: v9.1 ecatalogue - Can't import data to GeoCatalogNo and GeoSeries. | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
+| [FMNH-627](https://jira.axiell.com/browse/FMNH-627) | ecatalogued | FMNH: v9.1 ecatalogue - Geoseries not autopopulating for Zoology | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
+| [FMNH-628](https://jira.axiell.com/browse/FMNH-628) | ecatalogued | FMNH: v9.1 ecatalogue - Autoincrement of GeoCatalogNo overwrites on edit  | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
+| [FMNH-629](https://jira.axiell.com/browse/FMNH-629) | ecatalogued | FMNH: v9.1 ecatalogue - GeoSpecimenNo should be formed based on concatenation of GeoSeries & " " & GeoCatalogNo (If CatSubNumbers <>"") & " " &CatSubNumbers. | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
+| [FMNH-630](https://jira.axiell.com/browse/FMNH-630) | ecatalogued | FMNH: v9.1 ecatalogue - error message when canceling changes | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
+| [FMNH-631](https://jira.axiell.com/browse/FMNH-631) | ecatalogued | FMNH: v9.1 ecatalogue - Can't save CatDepartment/CatCatalogue = Botany Records | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
+
+
  
 
 ***
