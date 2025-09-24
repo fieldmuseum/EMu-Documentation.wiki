@@ -60,47 +60,33 @@ A brief intro to ["What is DAMu?" and How to Document Media in EMu](https://docs
 
 A brief intro to ["What is DNG?"](http://www.dpbestflow.org/DNG)
 
-I. How to prepare images before they're cataloged:
 
-  1. TIFF archival color settings (8-bit color depth with embedded sRGB or AdobeRGB color profile)
-      - [How to set archival color depth & profile in Adobe Photoshop](http://intranet.fieldmuseum.org/sites/default/files/DNGprepColorDepthSpace.pdf)
+## I. How to prepare images before they're cataloged:
 
-  2. How to convert TIFFs to DNGs:
-      - First install the latest [Camera Raw](https://helpx.adobe.com/camera-raw/kb/camera-raw-plug-in-installer.html) and [DNG Converter](https://helpx.adobe.com/photoshop/digital-negative.html#downloads)
-      - Then convert TIFF to DNG:
-        - [with Adobe Lightroom](https://drive.google.com/file/d/1DqDi2uI2vTQvD-l8cb8Dq5RvOEPhoFP3/view)
-        - [with Adobe Photoshop](https://docs.google.com/document/d/14GxwaCet7Gen3Tn20UG_y83j8hwpQbx0BDBGbLTNVPo/)
-        - with Adobe Bridge
+Follow the recommendations in this How-to: 
+- https://github.com/fieldmuseum/EMu-Documentation/discussions/318#discussioncomment-10055033
 
-        ...Alternatives to Adobe:
-        - [toDNG](https://sites.google.com/site/todngsite/)
 
-  3. RECOMMENDED: How to validate your DNGs after conversion
-      - [with Adobe Lightroom](http://thedambook.com/dng-verification-in-lightroom-5/) (5.0, CC, & later)
-      - [dng_validate, included in the DNG SDK](http://www.adobe.com/support/downloads/product.jsp?product=120&platform=Windows), if comfortable with command-line tools
-
-      If you'd like to set up your department's/lab's/project's workstations with Lightroom & Photoshop presets that follow the two steps above, please contact IT. 
-
-II. How to Catalog Multimedia in EMu:
+## II. How to Catalog Multimedia in EMu:
 
   - [In General (for most images)](https://docs.google.com/document/d/1wQlmbCk-Q4vDzvZOU-dl7VyNWwQVfiDyrsu00_ySW3I/edit#heading=h.45pfur75mwyi)
   - [Other specific media types](https://github.com/fieldmuseum/EMu-Documentation/wiki/emultimedia-workflows)
   - Help with [Rights records](https://github.com/fieldmuseum/EMu-Documentation/wiki/erights-module) (for the required "DetMediaRightsRef" attachment in Multimedia)
   - Help [finding duplicate files using their MD5 checksum](https://github.com/fieldmuseum/EMu-Documentation/discussions/384)
 
-III. How to retrieve media from the DAMS:
+## III. How to retrieve media from the DAMS:
 
   - How to open DNGs (and convert to TIF):
-      - [with Adobe Lightroom](https://drive.google.com/file/d/1_KJ3DktnpUDh67E6dX-caCPtPmB9LbZd/view)
-      - [with Adobe Photoshop](https://drive.google.com/file/d/16E9eDjjWLQP_XMOg1KEC-i7dGfXWSTLK/view)
-      - with Adobe Bridge
-      - For a super-simple option, try this [DNG converter](http://www.dngconverter.com/) 
+    - [with Adobe Lightroom](https://drive.google.com/file/d/1_KJ3DktnpUDh67E6dX-caCPtPmB9LbZd/view)
+    - [with Adobe Photoshop](https://drive.google.com/file/d/16E9eDjjWLQP_XMOg1KEC-i7dGfXWSTLK/view)
+    - with Adobe Bridge
+    - For a super-simple option, try this [DNG converter](http://www.dngconverter.com/) 
         (Note: Adobe Photoshop--and ImageMagick/Gimp/dcraw--can convert DNGs to TIFs, but not as easily as Lightroom. If you can't use Lightroom for the conversion, contact IT for help.)
 
-IV. Other help with DAMS:
+## IV. Other help with DAMS:
 
-  - [How to Choose Event Numbers](https://github.com/fieldmuseum/EMu-Documentation/discussions/641)
-  - [How to Customize Page Views in EMu](https://drive.google.com/file/d/1se7MYJJRRnU4xqIeBSLIcLiin8gKrcEa/view)
+- [How to Choose Event Numbers](https://github.com/fieldmuseum/EMu-Documentation/discussions/641)
+- [How to Customize Page Views in EMu](https://drive.google.com/file/d/1se7MYJJRRnU4xqIeBSLIcLiin8gKrcEa/view)
 
 [Information about "Audiovisual Core"](https://tdwg.github.io/ac/introduction/) (ratified metadata standard for biodiversity multimedia), and [EMu Multimedia fields related to it.](https://docs.google.com/document/d/1YA9iHumM-TB2hGohKT481Kr7KR8zuiQypgWNjZVNM1s/edit#heading=h.u2iiiyqgx2z7)
 
