@@ -55,7 +55,6 @@
 | [FMNH-618](https://jira.axiell.com/browse/FMNH-618) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - redesign the handling of Participant Role | V9.1 | Jira Ticket | SG | 22-Jul-2025 | SUBMITTED | 
 | [FMNH-619](https://jira.axiell.com/browse/FMNH-619) | ecatalogue | FMNH: v9.1: ecatalogue - ColDateCollected - Has a calendar icon and should be text | V9.1 | Jira Ticket | SG | 24-Jul-2025 | SUBMITTED |
 | [FMNH-620](https://jira.axiell.com/browse/FMNH-620) | ecatalogue | FMNH: v9.1: ecatalogue - ColSharedQualifier - Use the same lookup list as ColSiteQualifier in the collectionevent | V9.1 | Jira Ticket | SG | 24-Jul-2025 | SUBMITTED |
-| [FMNH-622](https://jira.axiell.com/browse/FMNH-622) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - Primary Collector and Expedition not showing displaying values | V9.1 | Jira Ticket | SG | 31-Jul-2025 | SUBMITTED |
 | [FMNH-625](https://jira.axiell.com/browse/FMNH-625) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Custody tab - GeoSpecimenNo (Object ID) field logic clarifications | V9.1 | Jira Ticket | SG | 31-Jul-2025 | SUBMITTED |
 | [FMNH-626](https://jira.axiell.com/browse/FMNH-626) | ecatalogued | FMNH: v9.1 ecatalogue - Can't import data to GeoCatalogNo and GeoSeries. | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
 | [FMNH-627](https://jira.axiell.com/browse/FMNH-627) | ecatalogued | FMNH: v9.1 ecatalogue - Geoseries not autopopulating for Zoology | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
@@ -164,6 +163,7 @@
 | [FMNH-456](https://jira.axiell.com/browse/FMNH-456) | etaxonomy | FMNH: v9 etaxonomy - Traits table Import problem - TraitID | v9-P1 | Jira ticket | KW | 28-May-2024 | RESOLVED (2508261) |
 | [FMNH-621](https://jira.axiell.com/browse/FMNH-621) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - Unable to search on Attachment fields | V9.1 | Jira Ticket | SG | 24-Jul-2025 | RESOLVED (2509031, 20002) |
 | [FMNH-575](https://jira.axiell.com/browse/FMNH-575) | ebibliography/eregistry | FMNH: V9.1 ebibliography - The Default Tab setting is not working for all user Groups | V9.1-P1 | Jira Ticket | JJ |  1-Apr-2025 | RESOLVED (2509281) | 
+| [FMNH-622](https://jira.axiell.com/browse/FMNH-622) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - Primary Collector and Expedition not showing displaying values | V9.1 | Jira Ticket | SG | 31-Jul-2025 | RESOLVED (2509281) |
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
