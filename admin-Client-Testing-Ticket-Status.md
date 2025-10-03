@@ -63,6 +63,7 @@
 | [FMNH-629](https://jira.axiell.com/browse/FMNH-629) | ecatalogued | FMNH: v9.1 ecatalogue - GeoSpecimenNo should be formed based on concatenation of GeoSeries & " " & GeoCatalogNo (If CatSubNumbers <>"") & " " &CatSubNumbers. | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
 | [FMNH-630](https://jira.axiell.com/browse/FMNH-630) | ecatalogued | FMNH: v9.1 ecatalogue - error message when canceling changes | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
 | [FMNH-631](https://jira.axiell.com/browse/FMNH-631) | ecatalogued | FMNH: v9.1 ecatalogue - Can't save CatDepartment/CatCatalogue = Botany Records | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
+| [FMNH-632](https://jira.axiell.com/browse/FMNH-632) | ebibliography | FMNH: v9.1 ebibliography - can't add text to the Author field in the BHL Tool | v9.1 (20002) | Jira Ticket | JJ | 3-Oct-2025 | SUBMITTED |
 
 
  
