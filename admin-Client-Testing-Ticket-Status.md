@@ -43,7 +43,6 @@
 | [FMNH-584](https://jira.axiell.com/browse/FMNH-584) | Import tool | FMNH V9.1 ecatalogue - More import issues with additional mangled and blank records | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-587](https://jira.axiell.com/browse/FMNH-587) | ecatalogue | FMNH V9.1 ecatalogue - NewNegativeNumber is readonly and adversely affecting the other fields in the group box. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-592](https://jira.axiell.com/browse/FMNH-592) | ecatalogue | FMNH V9.1 ecatalogue - Searching movement history never finishes | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-593](https://jira.axiell.com/browse/FMNH-593) | ecatalogue | FMNH V9.1 ecatalogue - Creating and new record and saving it creates a second record with corrupt data | V9.1-P1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-586](https://jira.axiell.com/browse/FMNH-586) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-595](https://jira.axiell.com/browse/FMNH-595) | ecatalogue | FMNH V9.1 ecatalogue  -  PriMammalsIndicatorExhibit indicator is not auto-checking | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-603](https://jira.axiell.com/browse/FMNH-603) | esites | FMNH V9.1 esites - Task Tab multiple issues | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED -RTD | 
@@ -164,6 +163,7 @@
 | [FMNH-630](https://jira.axiell.com/browse/FMNH-630) | ecatalogued | FMNH: v9.1 ecatalogue - error message when canceling changes | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | RESOLVED (2509281) | 
 | [FMNH-631](https://jira.axiell.com/browse/FMNH-631) | ecatalogued | FMNH: v9.1 ecatalogue - Can't save CatDepartment/CatCatalogue = Botany Records | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | RESOLVED (2509281) | 
 | [FMNH-518](https://jira.axiell.com/browse/FMNH-518) | emultimedia | FMNH: v9.1 emultimedia - imports generate a mangled record | v9.1 - P1| Jira Ticket | KW | 22-Jan-2025 | RESOLVED (2509281) |
+| [FMNH-593](https://jira.axiell.com/browse/FMNH-593) | ecatalogue | FMNH V9.1 ecatalogue - Creating and new record and saving it creates a second record with corrupt data | V9.1-P1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2509281) | 
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
