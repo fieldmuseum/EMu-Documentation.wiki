@@ -46,7 +46,6 @@
 | [FMNH-586](https://jira.axiell.com/browse/FMNH-586) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-595](https://jira.axiell.com/browse/FMNH-595) | ecatalogue | FMNH V9.1 ecatalogue  -  PriMammalsIndicatorExhibit indicator is not auto-checking | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-603](https://jira.axiell.com/browse/FMNH-603) | esites | FMNH V9.1 esites - Task Tab multiple issues | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | SUBMITTED -RTD | 
-| [FMNH-610](https://jira.axiell.com/browse/FMNH-610) | efmnhtransactions | FMNH V9.1 efmnhtransactions - TraInvoiceNo is allowing non-unique values | V9.1 P1 | Jira Ticket | JJ | 10 Apr 2025 | SUBMITTED | 
 | [FMNH-613](https://jira.axiell.com/browse/FMNH-613) | etaxonomy | FMNH V9.1 etaxonomy - taxonomy records not updating as expected | V9.4 | Jira Ticket | JJ | 14-Apr-2025 | SUBMITTED | 
 | [FMNH-614](https://jira.axiell.com/browse/FMNH-614) | emultimedia | FMNH: v9.1 emultimedia - AllMulTab - resizing issue | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED | 
 | [FMNH-615](https://jira.axiell.com/browse/FMNH-615) | emultimedia | FMNH: v9.1 emultimedia - AllTasTab - missing buttons | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED |
@@ -164,6 +163,7 @@
 | [FMNH-631](https://jira.axiell.com/browse/FMNH-631) | ecatalogued | FMNH: v9.1 ecatalogue - Can't save CatDepartment/CatCatalogue = Botany Records | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | RESOLVED (2509281) | 
 | [FMNH-518](https://jira.axiell.com/browse/FMNH-518) | emultimedia | FMNH: v9.1 emultimedia - imports generate a mangled record | v9.1 - P1| Jira Ticket | KW | 22-Jan-2025 | RESOLVED (2509281) |
 | [FMNH-593](https://jira.axiell.com/browse/FMNH-593) | ecatalogue | FMNH V9.1 ecatalogue - Creating and new record and saving it creates a second record with corrupt data | V9.1-P1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2509281) | 
+| [FMNH-610](https://jira.axiell.com/browse/FMNH-610) | efmnhtransactions | FMNH V9.1 efmnhtransactions - TraInvoiceNo is allowing non-unique values | V9.1 P1 | Jira Ticket | JJ | 10 Apr 2025 | RESOLVED (2509281) | 
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
