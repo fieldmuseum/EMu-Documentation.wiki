@@ -70,7 +70,7 @@ IT recommends not using any special characters (including periods except before 
 
 #### Department Specifics
 
-If the following does not cover your situation then this is a [useful reference on naming conventions](https://support.apple.com/en-us/HT202808).
+If the following does not cover your situation then this is a [useful reference on naming conventions](https://web.archive.org/web/20190408214343/https://support.apple.com/en-us/HT202808).
 
 ##### Action
 - For event photos: [Event irn or short name]\_[Photographer last name]\_[sequence number]
