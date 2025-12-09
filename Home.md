@@ -21,7 +21,7 @@ To learn more about data management at at the Field Museum refer to the [Technol
 ## [Historical Structural changes: 2010-2023](https://github.com/fieldmuseum/EMu-Documentation/discussions/1186)
 
 ## IPT at the Field Museum
-- [Frequently Asked Questions about the IPT](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aipt+)
+- [Frequently Asked Questions about the IPT](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/faqs?discussions_q=category%3AFAQs+label%3Aipt+)
 
 ## Other IT & Data-handling Resources
 
