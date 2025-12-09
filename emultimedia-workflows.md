@@ -28,7 +28,6 @@
 # Importing and Exporting
 
 ## [How to Export Multimedia](https://github.com/fieldmuseum/EMu-Documentation/discussions/315)
-## [FMNH Image Import into KE EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/339)
 ## [Importing and Attaching Multimedia to the Catalogue](https://github.com/fieldmuseum/EMu-Documentation/discussions/364)
 
 ***
@@ -108,4 +107,4 @@
 # EMu Admin access
 
 ## [Footage Log - Terminal Cheat Sheet](https://github.com/fieldmuseum/EMu-Documentation/discussions/340)
-
+## [FMNH Image Import into KE EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/339)
