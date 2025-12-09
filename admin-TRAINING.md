@@ -50,6 +50,10 @@
 * [EMu Basic Report Writing Slide Show](https://dams.fieldmuseum.tech/app/#document/200760)
 
 ***
+## IPT
+* [GBIF ipt demostration](https://docs.gbif.org/course-data-mobilization/en/ipt-demonstration.html)
+
+***
 
 ## Archived and Deprecated Training Resources
 [googledoc](https://docs.google.com/document/d/10drMwUnEQBQa6SYoKLH7mg482EEQuNLDwsCorEuz57w)
