@@ -1,22 +1,36 @@
 # Current Systems Specifications
 * Axiell Admins Anonymous [server documentation](https://docs.google.com/document/d/1RTKmSpab9_yG1Y6Rw0qJPSh2CciYeYYhuHxQfQFPMic)
 
-## Operating System
-* Ubuntu 18.04.5 LTS (GNU/Linux 4.15.0-144-generic x86_64)
-
 ## Servers
 
+### new-shackleton - Purchased 2023 (NOT IN PRODUCTION)
+* **Operating System**: Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0-163-generic x86_64)
+* **Base Unit**: HPE ProLiant DL380 Gen10 Plus
+* **Processor**:  2 processors - Intel(R) Xeon(R) Gold 5320 CPU @ 2.20GHz - 26 cores; 52 threads
+* **Memory**:  512 GB DDR4 3200MHz RAM
+* **Hard Drive**: 
+    * 2 - 240GB NVME SSD drives in RAID 1 for OS
+    * 5 - 2.4TB SAS HDD drives in RAID 5 for scratch space
+    * 1 - 6TB HPE NVMe storage device for home folder
+* Adapter 1 - Broadcom NetXtreme-E Quad 25Gb SFP28 PCIe Ethernet
+* Adapter 2 - Intel Eth Adptr I350T4 OCPv3
+* Bonded connection to switch providing 40Gb throughput
+
 ### shackleton - Purchased 2020
+* **Operating System**: Ubuntu 18.04.6 LTS (GNU/Linux 4.15.0-225-generic x86_64)
 * **Base Unit**: HPE ProLiant DL380 Gen10
 * **Processor**:  2 processors - Intel(R) Xeon(R) Gold 5220 CPU @ 2.20GHz - 18 cores; 36 threads
 * **Memory**:  512 GB DDR4 2666MHz RAM
-* **Hard Drive**: Two 240GB SSD SATA drives in RAID 1 for OS6 - 2TB SSD SATA drives in RAID 6 for scratch space3.2TB HPE NVMe storage device for EMu
+* **Hard Drive**: 
+    * 2 - 240GB SSD SATA drives in RAID 1 for OS
+    * 6 - 2TB SSD SATA drives in RAID 6 for scratch space
+    * 1 - 3.2TB HPE NVMe storage device for EMu
 * Adapter 1 - HPE Eth 10/25Gb 2p 640FLR-SFP28 Adapter
 * Adapter 2 - HPE Ethernet 10Gb 2-port 562SFP+ Adapter
 * Bonded connection to switch providing 40Gb throughput
 
-
 ### ross - Purchased 2014
+* **Operating System**: CentOS Linux release 7.5.1804 (Core) 
 * CTO UCS C240 M3 SFF W/O CPU MEM HD PCIE: Cisco Systems - Part#: UCSC-C240-M3S
 * 3.50 GHZ E5-2643 V2/130W 6C/25MB CACHE: Cisco Systems - Part#: UCS-CPU-E52643B
 * 32GB DDR3-1866-MHZ LR DIMM/PC3-14900: Cisco Systems - Part#: UCS-ML-1X324RZ-A
@@ -28,9 +42,9 @@
 
 ## SAN/Network Storage:
 
-* Filer02/Nasuni NF-440-11 Gen2 - Purchased 2015
-* Hybrid Cloud storage device used for EMu Multimedia (currently 24TB)
-* 1 Local server with 10TB of local cache and cloud snapshots taken every 4 hrs after 6PM to 6AM
+* Filer03 - N4050-27fex Hardware Filer - Purchased 2024
+* Hybrid Cloud storage device used for EMu Multimedia (currently 112.1 TB)
+* 1 Local server with 10TB of local cache and cloud snapshots taken every hour
 
 
 
