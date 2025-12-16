@@ -1,4 +1,6 @@
 # Current Systems Specifications
+* Axiell Admins Anonymous [server documentation](https://docs.google.com/document/d/1RTKmSpab9_yG1Y6Rw0qJPSh2CciYeYYhuHxQfQFPMic)
+
 ## Operating System
 * Ubuntu 18.04.5 LTS (GNU/Linux 4.15.0-144-generic x86_64)
 
