@@ -4,18 +4,24 @@ Create the appropriate elocations records and attach them to the Venue field on 
 
 ***
 
+## [How to Document Imports in EMu](https://github.com/fieldmuseum/EMu-Documentation/discussions/1382)
+
+google doc
+
+***
+
 ## Where to attach rights records to an event
 When you need to attach one or more rights records to an event create a group and attach the group to the Associted Records field on the Event2 Tab
 
 ***
 
 ## [EMu and ArcGIS at the Field Museum](https://github.com/fieldmuseum/EMu-Documentation/discussions/634)
-googledoc
+google doc
 
 ***
 
 ## [How to Document a Research Project](https://github.com/fieldmuseum/EMu-Documentation/discussions/365)
-googledoc
+google doc
 
 ***
 
@@ -54,13 +60,13 @@ Featured Projects on collections sites
 ***
 
 ## [How to document annual special events at the Museum](https://github.com/fieldmuseum/EMu-Documentation/discussions/635)
-googledoc
+google doc
 
 ***
 
 # Department Specific
 ## [A Guide to the Wonderful World of EMu - Exhibitions](https://github.com/fieldmuseum/EMu-Documentation/discussions/636)
-googlesite
+google site
 
 ***
 
