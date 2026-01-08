@@ -50,7 +50,6 @@
 | [FMNH-614](https://jira.axiell.com/browse/FMNH-614) | emultimedia | FMNH: v9.1 emultimedia - AllMulTab - resizing issue | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED | 
 | [FMNH-615](https://jira.axiell.com/browse/FMNH-615) | emultimedia | FMNH: v9.1 emultimedia - AllTasTab - missing buttons | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED |
 | [FMNH-618](https://jira.axiell.com/browse/FMNH-618) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - redesign the handling of Participant Role | V9.1 | Jira Ticket | SG | 22-Jul-2025 | SUBMITTED | 
-| [FMNH-619](https://jira.axiell.com/browse/FMNH-619) | ecatalogue | FMNH: v9.1: ecatalogue - ColDateCollected - Has a calendar icon and should be text | V9.1 | Jira Ticket | SG | 24-Jul-2025 | SUBMITTED |
 | [FMNH-620](https://jira.axiell.com/browse/FMNH-620) | ecatalogue | FMNH: v9.1: ecatalogue - ColSharedQualifier - Use the same lookup list as ColSiteQualifier in the collectionevent | V9.1 | Jira Ticket | SG | 24-Jul-2025 | SUBMITTED |
 | [FMNH-625](https://jira.axiell.com/browse/FMNH-625) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Custody tab - GeoSpecimenNo (Object ID) field logic clarifications | V9.1 | Jira Ticket | SG | 31-Jul-2025 | SUBMITTED |
 | [FMNH-626](https://jira.axiell.com/browse/FMNH-626) | ecatalogued | FMNH: v9.1 ecatalogue - Can't import data to GeoCatalogNo and GeoSeries. | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
@@ -60,7 +59,7 @@
  
 
 ***
-## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261))
+## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261 or 2510231))
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [FMNH-460](https://jira.axiell.com/browse/FMNH-460) | ecatalogue | FMNH: v9 ecatalogue - Admin Tab Legacy data not readonly | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED | 
@@ -164,6 +163,7 @@
 | [FMNH-518](https://jira.axiell.com/browse/FMNH-518) | emultimedia | FMNH: v9.1 emultimedia - imports generate a mangled record | v9.1 - P1| Jira Ticket | KW | 22-Jan-2025 | RESOLVED (2509281) |
 | [FMNH-593](https://jira.axiell.com/browse/FMNH-593) | ecatalogue | FMNH V9.1 ecatalogue - Creating and new record and saving it creates a second record with corrupt data | V9.1-P1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2509281) | 
 | [FMNH-610](https://jira.axiell.com/browse/FMNH-610) | efmnhtransactions | FMNH V9.1 efmnhtransactions - TraInvoiceNo is allowing non-unique values | V9.1 P1 | Jira Ticket | JJ | 10 Apr 2025 | RESOLVED (2509281) | 
+| [FMNH-619](https://jira.axiell.com/browse/FMNH-619) | ecatalogue | FMNH: v9.1: ecatalogue - ColDateCollected - Has a calendar icon and should be text | V9.1 | Jira Ticket | SG | 24-Jul-2025 | RESOLVED(2510231) |
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
