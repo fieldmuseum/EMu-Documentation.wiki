@@ -20,7 +20,7 @@
 
 2. **Four required Audiovisual Core terms**
     * AudIdentifier (_[dcterms:identifier](http://purl.org/dc/terms/identifier)_) [defaults to multimedia GUID]
-    * DetResourceType (_[dc:type](http://purl.org/dc/elements/1.1/type)_) [EMu/Resource Type needs to use the DCMI controlled vocab]
+    * DetResourceType (_[dc:type](http://purl.org/dc/elements/1.1/type)_) [EMu/Resource Type needs to use the ['DCMI Type' controlled vocab](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/#section-7)]
     * DetMediaRightsRef (_[dc:rights](http://purl.org/dc/elements/1.1/rights)_) [we need to check defaults + existing mm records]
     * DetLanguage (_[ac:metadataLanguageLiteral](http://rs.tdwg.org/ac/terms/metadataLanguageLiteral)_) [“English” - default for now]
 
