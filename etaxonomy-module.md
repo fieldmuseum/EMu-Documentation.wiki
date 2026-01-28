@@ -123,4 +123,5 @@ ClaScientificName
 * Updates for identification keys
 * Rare and Endangered, CITES tracking for loans across departments
 * DwC traits
+* Updates for Physical Geology
 
