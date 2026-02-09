@@ -40,7 +40,6 @@
 | [FMNH-582](https://jira.axiell.com/browse/FMNH-582) | ecatalogue | FMNH V9.1 ecatalogue - Tab list on the left loses order for the Lot2Tab, Lot3Tab and Lot4Tabs. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-583](https://jira.axiell.com/browse/FMNH-583) | ecatalogue | FMNH V9.1 ecatalogue - Imports not trigering Indicators. | V9.1-P1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-584](https://jira.axiell.com/browse/FMNH-584) | Import tool | FMNH V9.1 ecatalogue - More import issues with additional mangled and blank records | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-587](https://jira.axiell.com/browse/FMNH-587) | ecatalogue | FMNH V9.1 ecatalogue - NewNegativeNumber is readonly and adversely affecting the other fields in the group box. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-592](https://jira.axiell.com/browse/FMNH-592) | ecatalogue | FMNH V9.1 ecatalogue - Searching movement history never finishes | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-586](https://jira.axiell.com/browse/FMNH-586) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-595](https://jira.axiell.com/browse/FMNH-595) | ecatalogue | FMNH V9.1 ecatalogue  -  PriMammalsIndicatorExhibit indicator is not auto-checking | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
@@ -164,6 +163,7 @@
 | [FMNH-619](https://jira.axiell.com/browse/FMNH-619) | ecatalogue | FMNH: v9.1: ecatalogue - ColDateCollected - Has a calendar icon and should be text | V9.1 | Jira Ticket | SG | 24-Jul-2025 | RESOLVED(2510231) |
 | [FMNH-603](https://jira.axiell.com/browse/FMNH-603) | esites | FMNH V9.1 esites - Task Tab multiple issues | V9.1 | Jira Ticket | JJ | 8-Apr-2025 | RESOLVED | 
 | [FMNH-507](https://jira.axiell.com/browse/FMNH-507) | ebibliography | FMNH: V9.1 ebibliography - Not all fields were migrated  | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED |
+| [FMNH-587](https://jira.axiell.com/browse/FMNH-587) | ecatalogue | FMNH V9.1 ecatalogue - NewNegativeNumber is readonly and adversely affecting the other fields in the group box. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (irn 113554) 20002 test | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
