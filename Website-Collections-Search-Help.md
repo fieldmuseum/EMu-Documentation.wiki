@@ -1,0 +1,1 @@
+This is where you can find help on how to search the collections data on the main FMNH website
