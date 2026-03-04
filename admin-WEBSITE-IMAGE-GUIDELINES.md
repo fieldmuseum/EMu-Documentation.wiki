@@ -11,7 +11,7 @@ Banner images include:
 - Background or CTA banners like [this background](https://www.datocms-assets.com/44232/1689331237-17-069-4416-anderson_webexport_0.jpg) or [this CTA banner](https://www.datocms-assets.com/44232/1695279625-17-069-6235-anderson_webexport.jpg) in the body of pages like www.fieldmuseum.org/educators/learning-resources
 
 Recommendations:
-- **Formats:** PNG or JPG
+- **Formats:** WEBP, PNG or JPG
 - **Aspect ratio:** 3x2 landscape orientation
 - **Dimension:** 4000px or smaller on the longest edge
 - **File size:** 2MB or smaller
