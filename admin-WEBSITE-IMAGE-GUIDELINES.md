@@ -13,8 +13,8 @@ Banner images include:
 Recommendations:
 - **Formats:** WEBP, PNG or JPG
 - **Aspect ratio:** 3x2 landscape orientation
-- **Dimension:** 4000px or smaller on the longest edge
-- **File size:** 2MB or smaller
+- **Dimension:** 2000px or smaller on the longest edge
+- **File size:** 500KB or smaller
 - **Permissions**
   - Verified copyright holder & license
   - Verified credit line
