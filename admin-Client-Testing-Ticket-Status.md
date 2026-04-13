@@ -41,7 +41,6 @@
 | [FMNH-584](https://jira.axiell.com/browse/FMNH-584) | Import tool | FMNH V9.1 ecatalogue - More import issues with additional mangled and blank records | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-592](https://jira.axiell.com/browse/FMNH-592) | ecatalogue | FMNH V9.1 ecatalogue - Searching movement history never finishes | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-586](https://jira.axiell.com/browse/FMNH-586) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-595](https://jira.axiell.com/browse/FMNH-595) | ecatalogue | FMNH V9.1 ecatalogue  -  PriMammalsIndicatorExhibit indicator is not auto-checking | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-613](https://jira.axiell.com/browse/FMNH-613) | etaxonomy | FMNH V9.1 etaxonomy - taxonomy records not updating as expected | V9.4 | Jira Ticket | JJ | 14-Apr-2025 | SUBMITTED | 
 | [FMNH-614](https://jira.axiell.com/browse/FMNH-614) | emultimedia | FMNH: v9.1 emultimedia - AllMulTab - resizing issue | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED | 
 | [FMNH-615](https://jira.axiell.com/browse/FMNH-615) | emultimedia | FMNH: v9.1 emultimedia - AllTasTab - missing buttons | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED |
@@ -163,7 +162,8 @@
 | [FMNH-507](https://jira.axiell.com/browse/FMNH-507) | ebibliography | FMNH: V9.1 ebibliography - Not all fields were migrated  | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED |
 | [FMNH-587](https://jira.axiell.com/browse/FMNH-587) | ecatalogue | FMNH V9.1 ecatalogue - NewNegativeNumber is readonly and adversely affecting the other fields in the group box. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (irn 113554) 20002 test | 
 | [FMNH-515](https://jira.axiell.com/browse/FMNH-515) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The logic between the Object tabs and the Loan Return tabs isn't working as expected | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | FIXED (2603111) |
-| [FMNH-626](https://jira.axiell.com/browse/FMNH-626) | ecatalogued | FMNH: v9.1 ecatalogue - Can't import data to GeoCatalogNo and GeoSeries. | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | FIXED (2603251) | 
+| [FMNH-626](https://jira.axiell.com/browse/FMNH-626) | ecatalogued | FMNH: v9.1 ecatalogue - Can't import data to GeoCatalogNo and GeoSeries. | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | RESOLVED (2603251) | 
+| [FMNH-595](https://jira.axiell.com/browse/FMNH-595) | ecatalogue | FMNH V9.1 ecatalogue  -  PriMammalsIndicatorExhibit indicator is not auto-checking | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2603251) | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
