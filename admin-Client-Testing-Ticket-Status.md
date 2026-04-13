@@ -48,7 +48,6 @@
 | [FMNH-618](https://jira.axiell.com/browse/FMNH-618) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - redesign the handling of Participant Role | V9.1 | Jira Ticket | SG | 22-Jul-2025 | SUBMITTED | 
 | [FMNH-620](https://jira.axiell.com/browse/FMNH-620) | ecatalogue | FMNH: v9.1: ecatalogue - ColSharedQualifier - Use the same lookup list as ColSiteQualifier in the collectionevent | V9.1 | Jira Ticket | SG | 24-Jul-2025 | SUBMITTED |
 | [FMNH-625](https://jira.axiell.com/browse/FMNH-625) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Custody tab - GeoSpecimenNo (Object ID) field logic clarifications | V9.1 | Jira Ticket | SG | 31-Jul-2025 | SUBMITTED |
-| [FMNH-626](https://jira.axiell.com/browse/FMNH-626) | ecatalogued | FMNH: v9.1 ecatalogue - Can't import data to GeoCatalogNo and GeoSeries. | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | SUBMITTED | 
 | [FMNH-632](https://jira.axiell.com/browse/FMNH-632) | ebibliography | FMNH: v9.1 ebibliography - can't add text to the Author field in the BHL Tool | v9.1 (20002) | Jira Ticket | JJ | 3-Oct-2025 | SUBMITTED |
 | [FMNH-633](https://jira.axiell.com/browse/FMNH-633) | tools | FMNH V9.1 tools - key board short cut for ditto tool not working | v9.1 (20002) | Jira Ticket | JJ | 23-Jan-2026 | SUBMITTED |
 
@@ -164,6 +163,7 @@
 | [FMNH-507](https://jira.axiell.com/browse/FMNH-507) | ebibliography | FMNH: V9.1 ebibliography - Not all fields were migrated  | v9.1 | Jira Ticket | JJ | 14-Jan-2025  | RESOLVED |
 | [FMNH-587](https://jira.axiell.com/browse/FMNH-587) | ecatalogue | FMNH V9.1 ecatalogue - NewNegativeNumber is readonly and adversely affecting the other fields in the group box. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (irn 113554) 20002 test | 
 | [FMNH-515](https://jira.axiell.com/browse/FMNH-515) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The logic between the Object tabs and the Loan Return tabs isn't working as expected | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | FIXED (2603111) |
+| [FMNH-626](https://jira.axiell.com/browse/FMNH-626) | ecatalogued | FMNH: v9.1 ecatalogue - Can't import data to GeoCatalogNo and GeoSeries. | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | FIXED (2603251) | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
