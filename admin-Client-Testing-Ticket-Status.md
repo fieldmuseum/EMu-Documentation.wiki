@@ -35,7 +35,6 @@
 | [FMNH-538](https://jira.axiell.com/browse/FMNH-538) | erights | FMNH: v9.1 erights - reverse attachment search | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
 | [FMNH-540](https://jira.axiell.com/browse/FMNH-540) | Tools | FMNH: v9.1 Tools - clarification and consistency on Hierarchy Tabs "Add Records" button | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
 | [FMNH-576](https://jira.axiell.com/browse/FMNH-576) | ecatalogue | FMNH: V9.1 ecatalogue - In the AllElecTab, Culturl Sens: label should be on one line. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
-| [FMNH-580](https://jira.axiell.com/browse/FMNH-580) | General | FMNH V9.1 all modules - Undesirable behavior when attempting to edit a readonly field. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-582](https://jira.axiell.com/browse/FMNH-582) | ecatalogue | FMNH V9.1 ecatalogue - Tab list on the left loses order for the Lot2Tab, Lot3Tab and Lot4Tabs. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-583](https://jira.axiell.com/browse/FMNH-583) | ecatalogue | FMNH V9.1 ecatalogue - Imports not trigering Indicators. | V9.1-P1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-584](https://jira.axiell.com/browse/FMNH-584) | Import tool | FMNH V9.1 ecatalogue - More import issues with additional mangled and blank records | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
@@ -164,6 +163,7 @@
 | [FMNH-515](https://jira.axiell.com/browse/FMNH-515) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The logic between the Object tabs and the Loan Return tabs isn't working as expected | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | FIXED (2603111) |
 | [FMNH-626](https://jira.axiell.com/browse/FMNH-626) | ecatalogued | FMNH: v9.1 ecatalogue - Can't import data to GeoCatalogNo and GeoSeries. | V9.1 (20002) | Jira Ticket | JJ | 10-Sep-2025 | RESOLVED (2603251) | 
 | [FMNH-595](https://jira.axiell.com/browse/FMNH-595) | ecatalogue | FMNH V9.1 ecatalogue  -  PriMammalsIndicatorExhibit indicator is not auto-checking | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2603251) | 
+| [FMNH-580](https://jira.axiell.com/browse/FMNH-580) | General | FMNH V9.1 all modules - Undesirable behavior when attempting to edit a readonly field. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | RESOLVED (2603251) | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
