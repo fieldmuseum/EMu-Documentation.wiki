@@ -87,7 +87,7 @@ Requests and updates to the summary string should be submitted as issues and tag
 ***
 
 # STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request [[version 2](https://drive.google.com/file/d/1maErNTZXzSOOG-GoT0Q73l-0DD0fNWHa/view?usp=sharing)]
+## Reason(s) for Change Request [[version 1](https://docs.google.com/document/d/1ia_yfuGhbXyAzSnT2jb8TCEvVhNelnmhcx0fPcYqLnI)]
 ### Status
 * Version XX
 * Funded - [In test]
