@@ -1,7 +1,7 @@
 # [FAQ](https://github.com/fieldmuseum/EMu-Documentation/discussions/categories/faqs?discussions_q=category%3AFAQs+label%3Aeexhibitobjects) | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3Aeexhibitobjects++) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3Aeexhibitobjects)/[_closed_](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+label%3Aeexhibitobjects+is%3Aclosed) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/eexhibitobjects) | [data cleanup](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3A%22data+cleanup%22+label%3Aeexhibitobjects) | [Workflows](https://github.com/fieldmuseum/EMu-Documentation/wiki/eexhibitobjects-workflows)
 
 # What does an eexhibitobjects record represent? 
-Exhibit objects are a wrapper around a catalogue record (either an artefact/specimen/component that belongs to the Field Museum or one on loan from another institution). Its purpose is to keep track all of the specifics about the use of that artefact/specimen/component relative to an event (e.g. An exhibition). 
+Exhibit objects are a wrapper around a catalogue record (for example a specimen, object or component that belongs to the Field Museum or one on loan from another institution). Its purpose is to keep track all of the specifics about the use of that artefact/specimen/component relative to an event (e.g. An exhibition). 
 
 The catalogue record is used to keep track of: 
 - Long term maintenance, 
