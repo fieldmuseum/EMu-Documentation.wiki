@@ -88,6 +88,8 @@ Requests and updates to the summary string should be submitted as issues and tag
 
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request [[version 1](https://docs.google.com/document/d/1ia_yfuGhbXyAzSnT2jb8TCEvVhNelnmhcx0fPcYqLnI)]
+Updating exhbitions workflows to streamline them across collections, exhibitions (production, registration) and conservation
+
 ### Status
 * Version XX
 * Funded - [In test]
