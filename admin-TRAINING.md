@@ -18,6 +18,10 @@
 * [Tips & Tricks - In Progress](https://docs.google.com/document/d/1bX1jPWzAtdF7lKGXFbetJXx9OZT1Usd2gpuzbZUEe4Q)
 * [Catalogue Module : Tab-by-Tab, Field-by-Field](https://docs.google.com/document/d/14TecN5aKkQ5hhwCMs-RlbQgGCD4pjnknkNZo1rfFXFs)
 
+## Exhibitions
+* [How to Setup Installation Manuals](https://github.com/fieldmuseum/EMu-Documentation/discussions/1016)
+* [Exhibitions Discussions & FAQs](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3ADept%3AExhibitions)
+
 ***
 # By module
 
