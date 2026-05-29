@@ -1,4 +1,4 @@
-Last Updated: July 2022
+Last Updated: May 2026
 
 # Purpose of Document
 NSF requires that projects which develop digital products as part of the outputs fill out a sustainability questionnaire as part of the application process. This document may be used to assist application to any grant awarding body that requires a data management plane. 
@@ -17,7 +17,7 @@ EMu is highly modular and has a hybrid object-relational data model enabling use
 
 Primary collections data are stored on a dedicated server, whilst vetted, non-sensitive data is replicated on a separate, outward facing server for delivery to the FMNH website and separately to its Integrated Publishing Toolkit (IPT) instance (https://fmipt.fieldmuseum.org/) which serves other external sites including GBIF (http://www.gbif.org/), VertNet ([http://vertnet.org/index.php)](http://vertnet.org/index.php).), iDigBIO (https://www.idigbio.org/) and others)
 
-We host our publically available collections on the web and we’ve detailed [the history and decision-making process around our collections’ web presence](https://docs.google.com/document/d/1pZ9yHfuhH3Kr9-5hz-lSpHKG4goFiquNChYGaNJuAzw/edit#).
+We host our publicly available collections on the web and we’ve detailed [the history and decision-making process around our collections’ web presence](https://docs.google.com/document/d/1pZ9yHfuhH3Kr9-5hz-lSpHKG4goFiquNChYGaNJuAzw/edit#).
 
 A formal network of Field Museum collections managers, registrars, exhibition developers and the Technology Department are responsible for the integrity and safety of data held within EMu. See the [service level agreement](https://github.com/fieldmuseum/EMu-Documentation/wiki/admin-SUPPORT) and [data responsibility structure](https://github.com/fieldmuseum/EMu-Documentation/discussions/467).
 
@@ -30,7 +30,7 @@ The Field Museum's implementation of EMu is documented on the [EMu Documentation
 
 # Digital Asset Management System (DAMS)
 
-In 2022 the Field Museum implemented NetX as its Museumwide Digital Asset Management System. This system replaces EMu as the front-end for all Museum staff and authorised users to access the Field Museum's digital assets.
+In 2022 the Field Museum implemented NetX as its Museumwide Digital Asset Management System. This system replaces EMu as the front-end for all Museum staff and authorized users to access the Field Museum's digital assets.
 
 **History:** In 2014 with the assistance of the Grainger Foundation, the Field Museum made the decision to utilize EMu’s multimedia asset handling functionality to function as the institutional digital asset management system (DAMS) - known as DAMu. In August 2014 asset archiving workflows and new EMu functionality were deployed museum-wide. This included the move to DNG as the standard FM archival format for images. See below for hardware implemented to support DAMu.
 
@@ -44,7 +44,7 @@ Transfer of existing collections sites to this platform is on-going and will mak
 The current version of the fieldmuseum.org website launched on March 15, 2023. We moved from the Drupal 7 platform, hosted with Pantheon to Next.js/DatoCMS, hosted on Vercel. A big part of that process was exporting and scraping all of the page data from Drupal 7 and importing it into DatoCMS. Kate Webbink was primarily responsible for this data exfiltration process and the majority of the code used for the ETL (extract-transform-load) process is located in the [parascraper](https://github.com/fieldmuseum/para-scraper) repository. DatoCMS is currently our CMS of choice for housing web-ready, web-related data for use with any of our websites, or apps.
 
 ## IPT
-Data is also served to the GBIF data portal (http://data.gbif.org/datasets/provider/49) from a dedicated IPT (http://fmipt.fieldmuseum.org:8080/ipt/) service which is currently providing over 2 million records to the public and peers. Field Museum data from these publicly available sources are currently in use by VertNet (http://vertnet.org/index.php), EOL ([http://eol.org/)](http://eol.org/);), The Lichen Consortium ([http://lichenportal.org/portal/)](http://lichenportal.org/portal/);), iDigBIO https://www.idigbio.org/ amongst others, SpeciesLink (http://www.splink.org.br/), MorphoSource (https://www.morphosource.org/) (The FM DiGIR portal was de-commissioned in 2015).
+Data is also served to the GBIF data portal (http://data.gbif.org/datasets/provider/49) from a dedicated IPT (http://fmipt.fieldmuseum.org) service which is currently providing over 2 million records to the public and peers. Field Museum data from these publicly available sources are currently in use by VertNet (http://vertnet.org/index.php), EOL ([http://eol.org/)](http://eol.org/);), The Lichen Consortium ([http://lichenportal.org/portal/)](http://lichenportal.org/portal/);), iDigBIO https://www.idigbio.org/ amongst others, SpeciesLink (http://www.splink.org.br/), MorphoSource (https://www.morphosource.org/) (The FM DiGIR portal was de-commissioned in 2015).
 
 The Field Museum is committed to the integration of its primary collections and research systems data. As part of the Museum’s 2011-12 data strategy our collections management software, server and cloud based storage solutions and web technologies are being integrated to provide a holistic approach to protecting and providing access to these important datasets.
 
@@ -73,34 +73,32 @@ In 2018, the Technology Department in close collaboration with Science and Educa
 14,050 = new multimedia records
 ...in which, there are 150GB of new media files
 
-Fun Fact (as an example of why we are working on standardising): 
+Fun Fact (as an example of why we are working on standardizing): 
 There were >105,000 duplicate Multimedia records in EMu. 
 These were consolidated to ~43,000 records.
 
 # Sustainable support of infrastructure
-Storage for collections/museum digital assets is maintained by the Museum’s Technology Department. Currently, it stores around >80TB of data on a hybrid network attached storage (NAS) and archive solution hosted on site.  The NAS also utilizes an encrypted “cloud” backend for infinite scalability while minimizing on-premise hardware costs.  All drives in the storage arrays are configured for high-availability, hot-swap failover and redundancy.  Additionally the solutions are also covered under a 24X7X365, 4 hour response time, maintenance agreement. There are provisions for expansion of the NAS annually.  
+Storage for collections/museum digital assets is maintained by the Museum’s Technology Department. Currently, it stores around >115TB of data on a hybrid network attached storage (NAS) and archive solution hosted on site.  The NAS also utilizes an encrypted “cloud” backend for infinite scalability while minimizing on-premise hardware costs.  All drives in the storage arrays are configured for high-availability, hot-swap failover and redundancy.  Additionally the solutions are also covered under a 24X7X365, 4 hour response time, maintenance agreement. There are provisions for expansion of the NAS annually.  
 
-The Museum has deployed server virtualization technology over the past few years and currently has 90% of all museum servers virtualized on a 5 node hyper-converged virtual machine cluster.  Additionally, the Museum is leveraging solutions allowing our datacenter to (virtually) extend into the cloud for even higher levels of uptime.  In instances where virtualizing a server isn’t the best option, physical servers with built in disk and power redundancy are deployed to insure high-availability and to minimize downtime.  All production servers are covered under a 4hr response time maintenance agreement.
+The Museum has deployed server virtualization technology over the past few years and currently has 90% of all museum servers virtualized on a multi-node hyper-converged virtual machine cluster.  Additionally, the Museum is leveraging solutions allowing our datacenter to (virtually) extend into the cloud for even higher levels of uptime.  In instances where virtualizing a server isn’t the best option, physical servers with built in disk and power redundancy are deployed to insure high-availability and to minimize downtime.  All production servers are covered under a 4hr response time maintenance agreement.
 
-The Museum currently operates using a gigabit fiber connection for internet connectivity with a redundant microwave 1000 Mbps connection as well as a tertiary cellular backup.  These provide service for both the wired LAN and Wi-Fi networks.  With these connections, matched with the Museum’s fully redundant edge network, an extreme level of uptime and reliability can be achieved.   
+The Museum currently operates using a multi-gigabit fiber connection for internet connectivity with a redundant gigabit microwave connection. These provide service for both the wired LAN and Wi-Fi networks. With these connections, matched with the Museum’s fully redundant edge network, an extreme level of uptime and reliability can be achieved.   
 
 ## Long-term archiving / Data storage / Maintenance
 Collections data and associated multimedia created as part of grant funded or capital projects are considered priority core FMNH digital assets and as such are backed up using the following schedule:
  
-Daily snapshots from 6pm to 6am with incremental updates every 4 hrs, with indefinite offsite retention.
-
+Incremental offsite snapshots every hour, with 1 year retention.
 
 ### Grant funded storage
 Archival network storage purchased for the storage of data and media generated by a grant funded project is backup up following the same schedule as outlined above.
 
 # Sustainability of project outcomes and digital content 
-Project specific data - Post the lifetime of any grant, and at such time as no dedicated project personnel are available to maintain a project website that serves FM data, any data and assets created by the project that have been authorised by the responsible CATs will (if not already) be made available via the Museum’s departmental collections search sites. 
+Project specific data - Post the lifetime of any grant, and at such time as no dedicated project personnel are available to maintain a project website that serves FM data, any data and assets created by the project that have been authorized by the responsible CATs will (if not already) be made available via the Museum’s departmental collections search sites. 
 
 Project specific websites - Post the lifetime of any grant and without prior documented arrangements with the IT department, project specific websites will not be supported over and above regular updates to web servers and software for security.
 
 # Strategic Vision
 Collections are at the core of the Museum’s mission and vision. Images and metadata long thought of as surrogates for physical specimens and objects are now considered not only to be vital records for disaster recovery but increasingly have intrinsic value in their own right and are invaluable collections assets. As such the Technology Department sees the long term preservation of these as a critical element of its mission. 
-
 
 # EMu hardware
 
@@ -109,11 +107,3 @@ Ross: Live Web - Purchased 2014
 
 ## Server Specifications
 [Timeline/Sequence](https://docs.google.com/document/d/1mfNyvn09a74rvdKSf0CWrTeQhFbjPAh0Rp74CtpXnuw)
-
-
-
-
-
-
-
-
