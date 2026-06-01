@@ -27,4 +27,12 @@ graph TD;
 ## Elasticsearch
 
 Elasticsearch is the primary source for our data served to the web.
-Especially for our Vercel hosted websites.
+
+### Third-party access
+
+Read-only API token access can be provided by IT for your project. Once you have access, you
+can query Elasticsearch (search and retrieve documents only) using any of the
+[Elasticsearch clients](https://www.elastic.co/docs/reference/elasticsearch-clients).
+
+Keep in mind that the Field Museum pays for the Elasticsearch service, so please do not
+abuse it. Try to be efficient with your coding and requests.
