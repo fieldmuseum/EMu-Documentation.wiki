@@ -23,7 +23,6 @@
 | [FMNH-478](https://jira.axiell.com/browse/FMNH-478) | Reports | FMNH: v9 Reports - We've tested 32 bit versus 64 bit computers and Microsoft reports | V9 priority 2 | Jira Ticket | JJ | 25-Jul-2024 | UNRESOLVED V 9.1 (2411271) |
 | [FMNH-636](https://jira.axiell.com/browse/FMNH-636) | ecatalogue | FMNH: V9 ecatalogue - Global Replace tool remove row function not working | V9 | Jira Ticket | JJ | 5-May-2026 | SUBMITTED from FMNH-488 |
 | [FMNH-489](https://jira.axiell.com/browse/FMNH-489) | Tasks notification | FMNH: V9 General - Task tab notification functionality | v9 | Jira Ticket | JJ | 6-Sep-2024 | RECHECK AFTER LIVE |
-| [FMNH-513](https://jira.axiell.com/browse/FMNH-513) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The following fields on the noted Tabs are missing calendar icons in query, display, edit and new modes. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | SUBMITTED |
 | [FMNH-516](https://jira.axiell.com/browse/FMNH-516) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - No rows after the first on the Notes Tab [NteText0] field did not migrate. | v9.1 | Jira Ticket | JJ | 21-Jan-2025 | AFTER DATA IMPORT |
 | [FMNH-519](https://jira.axiell.com/browse/FMNH-519) | emultimedia | FMNH: v9.1 emultimedia - MulDamsUrl & MulDamsUniqueIdentifier info? | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-521](https://jira.axiell.com/browse/FMNH-521) | emultimedia | FMNH: v9.1 emultimedia - AllChaTab - audio & video fields | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
@@ -165,6 +164,7 @@
 | [FMNH-614](https://jira.axiell.com/browse/FMNH-614) | emultimedia | FMNH: v9.1 emultimedia - AllMulTab - resizing issue | V9.1 | Jira Ticket | KW | 28-Apr-2025 | RESOLVED | 
 | [FMNH-468](https://jira.axiell.com/browse/FMNH-468) | ecatalogue | FMNH: v9 ecatalogue - alookup list icon with no lookup list | v9 Priority 2| Jira Ticket | JJ | 05-Jun-2024 | RESOLVED| 
 | [FMNH-488](https://jira.axiell.com/browse/FMNH-488) | ecatalogue | FMNH: V9 ecatalogue - column missing from Global Replace tool | v9 | Jira Ticket | JJ | 6-Sep-2024 | RESOLVED V9.1 (2411271) see FMNH-636 |
+| [FMNH-513](https://jira.axiell.com/browse/FMNH-513) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The following fields on the noted Tabs are missing calendar icons in query, display, edit and new modes. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED |
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
