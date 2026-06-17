@@ -40,9 +40,7 @@
 | [FMNH-618](https://jira.axiell.com/browse/FMNH-618) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - redesign the handling of Participant Role | V9.1 | Jira Ticket | SG | 22-Jul-2025 | SUBMITTED | 
 | [FMNH-632](https://jira.axiell.com/browse/FMNH-632) | ebibliography | FMNH: v9.1 ebibliography - can't add text to the Author field in the BHL Tool | v9.1 (20002) | Jira Ticket | JJ | 3-Oct-2025 | SUBMITTED |
 | [FMNH-633](https://jira.axiell.com/browse/FMNH-633) | tools | FMNH V9.1 tools - key board short cut for ditto tool not working | v9.1 (20002) | Jira Ticket | JJ | 23-Jan-2026 | SUBMITTED |
-
- 
-
+| [FMNH-637](https://jira.axiell.com/browse/FMNH-637) | ecatalogue | FMNH: v9 ecatalolgue - QryLocTab calendar icon for LocDateMoved is cut off | v9.1 |  Jira Ticket | JJ | 17-Jun-2026 | SUBMITTED |
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261 or 2510231))
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
