@@ -46,7 +46,6 @@
 | [FMNH-640](https://jira.axiell.com/browse/FMNH-640) | ecatalogue | FMNH V9.1: ecatalogue - Not all SecDepartment_tab values transferring to ecollectionevent records. | V9.1 | Jira Ticket | JJ | 26-Jun-2026  | SUBMITTED | 
 | [FMNH-641](https://jira.axiell.com/browse/FMNH-641) | ecatalogue | FMNH V9.1: ecatalogue - Custody Tab. GeoSpecimenNo not generating for some records | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | SUBMITTED | 
 | [FMNH-642](https://jira.axiell.com/browse/FMNH-642) | enarrative | FMNH V9.1 enarrative - Move the Category field on 2 tabs. | V9.1 | Jira Ticket | JJ | 26-Jun-2026| SUBMITTED | 
-| [FMNH-643](https://jira.axiell.com/browse/FMNH-643) | ecatalogue | FMNH V9.1: ecatalogue  - AllCatSharedCollTab not creating collection event record. | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | SUBMITTED | 
 | [FMNH-644](https://jira.axiell.com/browse/FMNH-644) | ecatalogue | FMNH V9.1: ecatalogue - Custody Tab: update GeoSeries values for Invertebrate Zoology | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | SUBMITTED | 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261 or 2510231))
@@ -170,6 +169,7 @@
 | [FMNH-468](https://jira.axiell.com/browse/FMNH-468) | ecatalogue | FMNH: v9 ecatalogue - alookup list icon with no lookup list | v9 Priority 2| Jira Ticket | JJ | 05-Jun-2024 | RESOLVED| 
 | [FMNH-488](https://jira.axiell.com/browse/FMNH-488) | ecatalogue | FMNH: V9 ecatalogue - column missing from Global Replace tool | v9 | Jira Ticket | JJ | 6-Sep-2024 | RESOLVED V9.1 (2411271) see FMNH-636 |
 | [FMNH-513](https://jira.axiell.com/browse/FMNH-513) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The following fields on the noted Tabs are missing calendar icons in query, display, edit and new modes. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED |
+| [FMNH-643](https://jira.axiell.com/browse/FMNH-643) | ecatalogue | FMNH V9.1: ecatalogue  - AllCatSharedCollTab not creating collection event record. | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | RESOLVED | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
