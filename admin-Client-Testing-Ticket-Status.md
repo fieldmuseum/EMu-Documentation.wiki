@@ -40,7 +40,6 @@
 | [FMNH-618](https://jira.axiell.com/browse/FMNH-618) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - redesign the handling of Participant Role | V9.1 | Jira Ticket | SG | 22-Jul-2025 | SUBMITTED | 
 | [FMNH-632](https://jira.axiell.com/browse/FMNH-632) | ebibliography | FMNH: v9.1 ebibliography - can't add text to the Author field in the BHL Tool | v9.1 (20002) | Jira Ticket | JJ | 3-Oct-2025 | SUBMITTED |
 | [FMNH-633](https://jira.axiell.com/browse/FMNH-633) | tools | FMNH V9.1 tools - key board short cut for ditto tool not working | v9.1 (20002) | Jira Ticket | JJ | 23-Jan-2026 | SUBMITTED |
-| [FMNH-637](https://jira.axiell.com/browse/FMNH-637) | ecatalogue | FMNH: v9 ecatalolgue - QryLocTab calendar icon for LocDateMoved is cut off | v9.1 |  Jira Ticket | JJ | 17-Jun-2026 | SUBMITTED |
 | [FMNH-638](https://jira.axiell.com/browse/FMNH-638) | ecatalogue | FMNH: V9.1 ecatalogue - Missing data | V9.1 | Jira Ticket | JJ | 25-Jun-2026 | SUBMITTED | 
 | [FMNH-640](https://jira.axiell.com/browse/FMNH-640) | ecatalogue | FMNH V9.1: ecatalogue - Not all SecDepartment_tab values transferring to ecollectionevent records. | V9.1 | Jira Ticket | JJ | 26-Jun-2026  | SUBMITTED | 
 | [FMNH-641](https://jira.axiell.com/browse/FMNH-641) | ecatalogue | FMNH V9.1: ecatalogue - Custody Tab. GeoSpecimenNo not generating for some records | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | SUBMITTED | 
@@ -170,6 +169,7 @@
 | [FMNH-513](https://jira.axiell.com/browse/FMNH-513) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The following fields on the noted Tabs are missing calendar icons in query, display, edit and new modes. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED |
 | [FMNH-643](https://jira.axiell.com/browse/FMNH-643) | ecatalogue | FMNH V9.1: ecatalogue  - AllCatSharedCollTab not creating collection event record. | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | RESOLVED | 
 | [FMNH-639](https://jira.axiell.com/browse/FMNH-639) | ecatalogue | FMNH V9.1: ecatalogue - AllSpeGTab missing labels and has overlapping fields. | V9.1 | Jira Ticket | JJ | 25-Jun-2026  | RESOLVED | 
+| [FMNH-637](https://jira.axiell.com/browse/FMNH-637) | ecatalogue | FMNH: v9 ecatalolgue - QryLocTab calendar icon for LocDateMoved is cut off | v9.1 |  Jira Ticket | JJ | 17-Jun-2026 | SUBMITTED |
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
