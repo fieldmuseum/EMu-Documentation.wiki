@@ -42,7 +42,6 @@
 | [FMNH-633](https://jira.axiell.com/browse/FMNH-633) | tools | FMNH V9.1 tools - key board short cut for ditto tool not working | v9.1 (20002) | Jira Ticket | JJ | 23-Jan-2026 | SUBMITTED |
 | [FMNH-637](https://jira.axiell.com/browse/FMNH-637) | ecatalogue | FMNH: v9 ecatalolgue - QryLocTab calendar icon for LocDateMoved is cut off | v9.1 |  Jira Ticket | JJ | 17-Jun-2026 | SUBMITTED |
 | [FMNH-638](https://jira.axiell.com/browse/FMNH-638) | ecatalogue | FMNH: V9.1 ecatalogue - Missing data | V9.1 | Jira Ticket | JJ | 25-Jun-2026 | SUBMITTED | 
-| [FMNH-639](https://jira.axiell.com/browse/FMNH-639) | ecatalogue | FMNH V9.1: ecatalogue - AllSpeGTab missing labels and has overlapping fields. | V9.1 | Jira Ticket | JJ | 25-Jun-2026  | SUBMITTED | 
 | [FMNH-640](https://jira.axiell.com/browse/FMNH-640) | ecatalogue | FMNH V9.1: ecatalogue - Not all SecDepartment_tab values transferring to ecollectionevent records. | V9.1 | Jira Ticket | JJ | 26-Jun-2026  | SUBMITTED | 
 | [FMNH-641](https://jira.axiell.com/browse/FMNH-641) | ecatalogue | FMNH V9.1: ecatalogue - Custody Tab. GeoSpecimenNo not generating for some records | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | SUBMITTED | 
 | [FMNH-642](https://jira.axiell.com/browse/FMNH-642) | enarrative | FMNH V9.1 enarrative - Move the Category field on 2 tabs. | V9.1 | Jira Ticket | JJ | 26-Jun-2026| SUBMITTED | 
@@ -170,6 +169,7 @@
 | [FMNH-488](https://jira.axiell.com/browse/FMNH-488) | ecatalogue | FMNH: V9 ecatalogue - column missing from Global Replace tool | v9 | Jira Ticket | JJ | 6-Sep-2024 | RESOLVED V9.1 (2411271) see FMNH-636 |
 | [FMNH-513](https://jira.axiell.com/browse/FMNH-513) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The following fields on the noted Tabs are missing calendar icons in query, display, edit and new modes. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED |
 | [FMNH-643](https://jira.axiell.com/browse/FMNH-643) | ecatalogue | FMNH V9.1: ecatalogue  - AllCatSharedCollTab not creating collection event record. | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | RESOLVED | 
+| [FMNH-639](https://jira.axiell.com/browse/FMNH-639) | ecatalogue | FMNH V9.1: ecatalogue - AllSpeGTab missing labels and has overlapping fields. | V9.1 | Jira Ticket | JJ | 25-Jun-2026  | RESOLVED | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
