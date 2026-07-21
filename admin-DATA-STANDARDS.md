@@ -4,6 +4,12 @@
 # What is Audiovisual Core (ac)?
 The Audiovisual Core Multimedia Resources Metadata Schema [Audiovisual Core](https://tdwg.github.io/ac/guide/) is a data standard for exchanging data describing biodiversity multimedia resources and collections produced by the GBIF/TDWG joint Multimedia Resources Metadata Task Group. 
 
+# What is the Humboldt Extension (eco)?
+The [Humboldt Extension for Ecological Inventories](https://eco.tdwg.org/) is a data standard intended to facilitate the sharing of information about ecological inventories by providing identifiers, labels, definitions, usage comments and examples.
+
+# What are Local Contexts and "TK Labels"?
+[Local Contexts](https://localcontexts.org) is a global initiative that supports Indigenous communities with tools that can reassert cultural authority in heritage collections and data. They maintain [Traditional Knowledge (TK) Labels](https://localcontexts.org/labels/traditional-knowledge-labels/) and other resources to help Indigenous communities repatriate knowledge and gain control over how data is collected, managed, displayed, accessed, and used in the future.
+
 # What is H2i?
 HHI (pronouced H-2-i) was/is a very draft proposal for an anthropological extension to the Access to Biological Collection Data schema [ABCD](https://www.tdwg.org/standards/abcd/) that was proposed by [Charles Copp in a 2012 presentation.](https://www.slideserve.com/cooper/an-anthropology-extension-for-the-abcd-schema). We have used this as a jumping off point to create a standard json output from EMu xml for our cultural collections, documentation can be found in the our [EMu-xml-to-json github repo](https://github.com/fieldmuseum/EMu-xml-to-json)
 
