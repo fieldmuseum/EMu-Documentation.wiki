@@ -111,7 +111,19 @@ ClaScientificName
  	e.g. (irn 681839):  [Meteorite] - L7
 
 ***
+# STRUCTURAL CHANGES: Rationale
+## Reason(s) for Change Request [version 5.1](https://drive.google.com/file/d/1CCuD_98O_iYDaYhjRfo3RhNskG5rV4Vc/view?usp=drive_link)]
+### Status
+* Version 5 - 2014: 
+* Funded - Yes 
+* FMNH Specific customisation
 
+## Details
+- DAMS fields
+- Mineralogy etaxonomy updates
+
+
+***
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request [[version 6.3]](https://drive.google.com/file/d/13BJ1rH1UyH1xHPkG9ued1xVCIL2hUxr1/view?usp=sharing)]
 ### Status
