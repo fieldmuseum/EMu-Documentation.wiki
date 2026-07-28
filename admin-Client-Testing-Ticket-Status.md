@@ -45,6 +45,7 @@
 | [FMNH-641](https://jira.axiell.com/browse/FMNH-641) | ecatalogue | FMNH V9.1: ecatalogue - Custody Tab. GeoSpecimenNo not generating for some records | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | SUBMITTED | 
 | [FMNH-642](https://jira.axiell.com/browse/FMNH-642) | enarrative | FMNH V9.1 enarrative - Move the Category field on 2 tabs. | V9.1 | Jira Ticket | JJ | 26-Jun-2026| SUBMITTED | 
 | [FMNH-644](https://jira.axiell.com/browse/FMNH-644) | ecatalogue | FMNH V9.1: ecatalogue - Custody Tab: update GeoSeries values for Invertebrate Zoology | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | SUBMITTED | 
+| [FMNH-645](https://jira.axiell.com/browse/FMNH-645) | ecatalogue/etaxonomy | FMNH V9.1 - Taxonomy summary strings not building correctly | V9.1 | Jira Ticket | JJ | 28-Jul-2026 | SUBMITTED |
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261 or 2510231))
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
