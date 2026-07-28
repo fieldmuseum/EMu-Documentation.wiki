@@ -170,7 +170,8 @@
 | [FMNH-513](https://jira.axiell.com/browse/FMNH-513) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - The following fields on the noted Tabs are missing calendar icons in query, display, edit and new modes. | v9.1 | Jira Ticket | JJ | 17-Jan-2025 | RESOLVED |
 | [FMNH-643](https://jira.axiell.com/browse/FMNH-643) | ecatalogue | FMNH V9.1: ecatalogue  - AllCatSharedCollTab not creating collection event record. | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | RESOLVED | 
 | [FMNH-639](https://jira.axiell.com/browse/FMNH-639) | ecatalogue | FMNH V9.1: ecatalogue - AllSpeGTab missing labels and has overlapping fields. | V9.1 | Jira Ticket | JJ | 25-Jun-2026  | RESOLVED | 
-| [FMNH-637](https://jira.axiell.com/browse/FMNH-637) | ecatalogue | FMNH: v9 ecatalolgue - QryLocTab calendar icon for LocDateMoved is cut off | v9.1 |  Jira Ticket | JJ | 17-Jun-2026 | SUBMITTED |
+| [FMNH-637](https://jira.axiell.com/browse/FMNH-637) | ecatalogue | FMNH: v9 ecatalolgue - QryLocTab calendar icon for LocDateMoved is cut off | v9.1 |  Jira Ticket | JJ | 17-Jun-2026 | RESOLVED |
+| [FMNH-571](https://jira.axiell.com/browse/FMNH-571) | ecatalogue | FMNH: v9.1: ecatalogue - AllCatSharedCollTab - ISSUE 2 Incorrect field label | v9.1 | Jira Ticket | SG | 21-Mar-2025 | RESOLVED |
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
