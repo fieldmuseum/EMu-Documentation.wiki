@@ -46,11 +46,11 @@
 | [FMNH-642](https://jira.axiell.com/browse/FMNH-642) | enarrative | FMNH V9.1 enarrative - Move the Category field on 2 tabs. | V9.1 | Jira Ticket | JJ | 26-Jun-2026| SUBMITTED | 
 | [FMNH-644](https://jira.axiell.com/browse/FMNH-644) | ecatalogue | FMNH V9.1: ecatalogue - Custody Tab: update GeoSeries values for Invertebrate Zoology | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | SUBMITTED | 
 | [FMNH-645](https://jira.axiell.com/browse/FMNH-645) | ecatalogue/etaxonomy | FMNH V9.1 - Taxonomy summary strings not building correctly | V9.1 | Jira Ticket | JJ | 28-Jul-2026 | SUBMITTED |
-| [FMNH-646](https://jira.axiell.com/browse/FMNH-646) | ecatalogue | FMNH V9.1 - Participants not populating in the Shared Collection tab | V9.1 | Jira Ticket | JJ | 28-Jul-2026 | SUBMITTED |
-|[FMNH-647](https://jira.axiell.com/browse/FMNH-647) | ecatalogue | FMNH V9.1 - Change alignment of field labels on Query Preps Tab | V9.1 | Jira Ticket | JJ | 28-Jul-2026 | SUBMITTED |
+| [FMNH-646](https://jira.axiell.com/browse/FMNH-646) | ecatalogue | FMNH V9.1 - Participants not populating in the Shared Collection tab | V9.1 | Jira Ticket P1 JJ | 28-Jul-2026 | SUBMITTED |
+|[FMNH-647](https://jira.axiell.com/browse/FMNH-647) | ecatalogue | FMNH V9.1 - Change alignment of field labels on Query Preps Tab | V9.1 | Jira - Unassigned| JJ | 28-Jul-2026 | SUBMITTED |
 | [FMNH-648](https://jira.axiell.com/browse/FMNH-648) | ecatalogue | FMNH V9.1: ecatalogue - add calendar icon to IdeIdentificationUpdated0 in query tabs | V9.1 | Jira - Unassigned | JJ | 29-Jul-2026 | SUBMITTED |
 | [FMNH-649](https://jira.axiell.com/browse/FMNH-649) | ecatalogue | FMNH V9.1 - ecatalogue: Organize the order the tab key moves through fields on new tabs. | V9.1 | Jira - Unassigned | JJ | 30-Jul-2026 | SUBMITTED |
-| [FMNH-650](https://jira.axiell.com/browse/FMNH-650) | etaxonomy | FMNH V9.1: etaxonomy - missing tab | V9.1 | Jira Ticket | JJ | 30-Jul-2026 | SUBMITTED |
+| [FMNH-650](https://jira.axiell.com/browse/FMNH-650) | etaxonomy | FMNH V9.1: etaxonomy - missing tab | V9.1 | Jira Ticket P1 | JJ | 30-Jul-2026 | SUBMITTED |
 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261 or 2510231))
