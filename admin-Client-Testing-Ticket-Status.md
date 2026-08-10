@@ -44,12 +44,11 @@
 | [FMNH-640](https://jira.axiell.com/browse/FMNH-640) | ecatalogue | FMNH V9.1: ecatalogue - Not all SecDepartment_tab values transferring to ecollectionevent records. | V9.1 | Jira Ticket | JJ | 26-Jun-2026  | SUBMITTED | 
 | [FMNH-641](https://jira.axiell.com/browse/FMNH-641) | ecatalogue | FMNH V9.1: ecatalogue - Custody Tab. GeoSpecimenNo not generating for some records | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | SUBMITTED | 
 | [FMNH-642](https://jira.axiell.com/browse/FMNH-642) | enarrative | FMNH V9.1 enarrative - Move the Category field on 2 tabs. | V9.1 | Jira Ticket | JJ | 26-Jun-2026| SUBMITTED | 
-| [FMNH-644](https://jira.axiell.com/browse/FMNH-644) | ecatalogue | FMNH V9.1: ecatalogue - Custody Tab: update GeoSeries values for Invertebrate Zoology | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | SUBMITTED | 
 | [FMNH-645](https://jira.axiell.com/browse/FMNH-645) | ecatalogue/etaxonomy | FMNH V9.1 - Taxonomy summary strings not building correctly | V9.1 | Jira Ticket | JJ | 28-Jul-2026 | SUBMITTED |
 | [FMNH-646](https://jira.axiell.com/browse/FMNH-646) | ecatalogue | FMNH V9.1 - Participants not populating in the Shared Collection tab | V9.1 | Jira Ticket P1 JJ | 28-Jul-2026 | SUBMITTED |
 |[FMNH-647](https://jira.axiell.com/browse/FMNH-647) | ecatalogue | FMNH V9.1 - Change alignment of field labels on Query Preps Tab | V9.1 | Jira - Unassigned| JJ | 28-Jul-2026 | SUBMITTED |
-| [FMNH-648](https://jira.axiell.com/browse/FMNH-648) | ecatalogue | FMNH V9.1: ecatalogue - add calendar icon to IdeIdentificationUpdated0 in query tabs | V9.1 | Jira - Unassigned | JJ | 29-Jul-2026 | SUBMITTED |
-| [FMNH-649](https://jira.axiell.com/browse/FMNH-649) | ecatalogue | FMNH V9.1 - ecatalogue: Organize the order the tab key moves through fields on new tabs. | V9.1 | Jira - Unassigned | JJ | 30-Jul-2026 | SUBMITTED |
+| [FMNH-648](https://jira.axiell.com/browse/FMNH-648) | ecatalogue | FMNH V9.1: ecatalogue - add calendar icon to IdeIdentificationUpdated0 in query tabs | V9.1 | Jira - Allan Reyes | JJ | 29-Jul-2026 | SUBMITTED |
+| [FMNH-649](https://jira.axiell.com/browse/FMNH-649) | ecatalogue | FMNH V9.1 - ecatalogue: Organize the order the tab key moves through fields on new tabs. | V9.1 | Jira - Allan Reyes | JJ | 30-Jul-2026 | SUBMITTED |
 | [FMNH-650](https://jira.axiell.com/browse/FMNH-650) | etaxonomy | FMNH V9.1: etaxonomy - missing tab | V9.1 | Jira Ticket P1 | JJ | 30-Jul-2026 | SUBMITTED |
 
 ***
@@ -178,6 +177,7 @@
 | [FMNH-639](https://jira.axiell.com/browse/FMNH-639) | ecatalogue | FMNH V9.1: ecatalogue - AllSpeGTab missing labels and has overlapping fields. | V9.1 | Jira Ticket | JJ | 25-Jun-2026  | RESOLVED | 
 | [FMNH-637](https://jira.axiell.com/browse/FMNH-637) | ecatalogue | FMNH: v9 ecatalolgue - QryLocTab calendar icon for LocDateMoved is cut off | v9.1 |  Jira Ticket | JJ | 17-Jun-2026 | RESOLVED |
 | [FMNH-571](https://jira.axiell.com/browse/FMNH-571) | ecatalogue | FMNH: v9.1: ecatalogue - AllCatSharedCollTab - ISSUE 2 Incorrect field label | v9.1 | Jira Ticket | SG | 21-Mar-2025 | RESOLVED |
+| [FMNH-644](https://jira.axiell.com/browse/FMNH-644) | ecatalogue | FMNH V9.1: ecatalogue - Custody Tab: update GeoSeries values for Invertebrate Zoology | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | RESOLVED | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
