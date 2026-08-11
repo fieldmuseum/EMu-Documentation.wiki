@@ -1,9 +1,7 @@
 # STANDARDS EXPORT FILES
 * 03 August 2023 - [csv exported from v9](https://github.com/fieldmuseum/EMu-Documentation/blob/master/estandards_FMNH03August2023.csv)
 
-## xml
-
-These XML reports include:
+## xml 
 
 * [DwC_Event_StandardRecord.xml](https://github.com/EMu-SIG/Standards/blob/main/Darwin%20Core/fmnh/DwC_Event_StandardRecord.xml) = One estandard record where type = "Standard" and name = "DwC Event Core"
 * [DwC_Event_TermDefRecords.xml](https://github.com/EMu-SIG/Standards/blob/main/Darwin%20Core/fmnh/DwC_Event_TermDefRecords.xml) = All "Term Definition" records attached to the "DwC Event Core" Standard record.
