@@ -46,7 +46,7 @@
 |[FMNH-647](https://jira.axiell.com/browse/FMNH-647) | ecatalogue | FMNH V9.1 - Change alignment of field labels on Query Preps Tab | V9.1 | Jira - Unassigned| JJ | 28-Jul-2026 | SUBMITTED |
 | [FMNH-648](https://jira.axiell.com/browse/FMNH-648) | ecatalogue | FMNH V9.1: ecatalogue - add calendar icon to IdeIdentificationUpdated0 in query tabs | V9.1 | Jira - Allan Reyes | JJ | 29-Jul-2026 | SUBMITTED |
 | [FMNH-649](https://jira.axiell.com/browse/FMNH-649) | ecatalogue | FMNH V9.1 - ecatalogue: Organize the order the tab key moves through fields on new tabs. | V9.1 | Jira - Allan Reyes | JJ | 30-Jul-2026 | SUBMITTED |
-| [FMNH-650](https://jira.axiell.com/browse/FMNH-650) | etaxonomy | FMNH V9.1: etaxonomy - missing tab | V9.1 | Jira Ticket P1 | JJ | 30-Jul-2026 | SUBMITTED |
+
 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261 or 2510231))
@@ -178,6 +178,7 @@
 | [FMNH-641](https://jira.axiell.com/browse/FMNH-641) | ecatalogue | FMNH V9.1: ecatalogue - Custody Tab. GeoSpecimenNo not generating for some records | V9.1 | Jira Ticket | JJ | 26-Jun-2026 | RESOLVED | 
 | [FMNH-640](https://jira.axiell.com/browse/FMNH-640) | ecatalogue | FMNH V9.1: ecatalogue - Not all SecDepartment_tab values transferring to ecollectionevent records. | V9.1 | Jira Ticket | JJ | 26-Jun-2026  | RESOLVED | 
 | [FMNH-638](https://jira.axiell.com/browse/FMNH-638) | ecatalogue | FMNH: V9.1 ecatalogue - Missing data | V9.1 | Jira Ticket | JJ | 25-Jun-2026 | RESOLVED | 
+| [FMNH-650](https://jira.axiell.com/browse/FMNH-650) | etaxonomy | FMNH V9.1: etaxonomy - missing tab | V9.1 | Jira Ticket P1 | JJ | 30-Jul-2026 | RESOLVED 8101 |
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
