@@ -39,6 +39,8 @@
 * ### [Creating a new river record](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.73et41r2niqf)
 * ### [Adding a river to a Precise Locality](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.u6cx68y9f9oq)
 
+[ISSUE](https://github.com/fieldmuseum/EMu-Documentation/issues/57)
+
 ## [Master records](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.2zftqxjvxvfc)
 * ### [Searching for master records to use as parents](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.137ewgfbl66j)
 
