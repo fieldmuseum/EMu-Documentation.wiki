@@ -312,6 +312,10 @@ https://vocab.org/aiiso/
 ## [ALL esites STANDARD ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3ASTANDARD+label%3Aesites+)
 
 ## Working Group data decisions
+
+### Substrate and Habitat
+Habitat and substrate data should be recorded in the collection event to which the site record is attached. Sites fields have been made read-only. [[ISSUE](https://github.com/fieldmuseum/EMu-Documentation/issues/25)]
+
 ### Canary Islands & Saint Pierre & Miquelon
 - [DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/34)
 ### Samoa
