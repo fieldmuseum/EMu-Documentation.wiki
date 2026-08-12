@@ -36,7 +36,6 @@
 |[FMNH-546](https://jira.axiell.com/browse/FMNH-546) [IN00307407](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307407/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllMouTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | SUBMITTED |
 | [FMNH-547](https://jira.axiell.com/browse/FMNH-547) [IN00307406]( https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307406/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllTraTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | SUBMITTED |
 | [FMNH-548](https://jira.axiell.com/browse/FMNH-548) [IN00307403](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307403/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllInstTab - Layout fixes | v9.1 | Jira moved to Hornbill | SG | 6-Feb-2025 | SUBMITTED |
-| [FMNH-549](https://jira.axiell.com/browse/FMNH-549) [IN00307404](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307404/) | eexhibitojbects | FMNH - v9.1 - eexhibitobjects - AllEnvTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | SUBMITTED | 
 | [FMNH-550](https://jira.axiell.com/browse/FMNH-550) [IN00307411](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307411/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllEnvTab - EnvAlarm autocheck | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | SUBBMITTED |
 | [FMNH-553](https://jira.axiell.com/browse/FMNH-553) [IN0307409](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307409/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllRotTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | SUBMITTED |
 | [FMNH-555](https://jira.axiell.com/browse/FMNH-555) [IN00307405](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307405/) | eevents | FMNH: v9.1 eevents - AllObjTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | SUBMITTED |
@@ -187,6 +186,7 @@
 | [FMNH-646](https://jira.axiell.com/browse/FMNH-646) | ecatalogue | FMNH V9.1 - Participants not populating in the Shared Collection tab | V9.1 | Jira Ticket P1 JJ | 28-Jul-2026 | RESOLVED 8101 |
 |[FMNH-647](https://jira.axiell.com/browse/FMNH-647) | ecatalogue | FMNH V9.1 - Change alignment of field labels on Query Preps Tab | V9.1 | Jira - Unassigned| JJ | 28-Jul-2026 | RESOLVED 8101 |
 | [FMNH-618](https://jira.axiell.com/browse/FMNH-618) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - redesign the handling of Participant Role | V9.1 | Jira Ticket | SG | 22-Jul-2025 | RESOLVED 8101 | 
+| [FMNH-549](https://jira.axiell.com/browse/FMNH-549) [IN00307404](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307404/) | eexhibitojbects | FMNH - v9.1 - eexhibitobjects - AllEnvTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | RESOLVED 8101 | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
