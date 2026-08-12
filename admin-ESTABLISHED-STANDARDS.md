@@ -393,6 +393,14 @@ All collections will use the ISO 3166 Country Names list (https://www.iso.org/is
 
 - See Also [Documenting synonyms and historical names](https://docs.google.com/document/d/1YA87zYvahTko2McaCWmTofg7XBdjKAbfZjJSG6KfS6Q/edit#heading=h.aux68lr9iqu1) for information on how to handle names not found in the [agreed list](https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA).
 
+### Non-standard ISO country names
+[DECISION](https://github.com/fieldmuseum/EMu-Documentation/issues/35)
+
+See spreadsheet for individual decisions made.
+https://docs.google.com/spreadsheets/d/1vjh-QNcr93Jla8YVrfbooLqj5YY6xZF48-yp8cLhvkA
+
+
+
 ### Country codes
 https://www.iso.org/iso-3166-country-codes.html
 
