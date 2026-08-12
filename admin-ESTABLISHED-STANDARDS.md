@@ -408,6 +408,7 @@ Specific discussions where the rule may be reversed are documented here: https:/
 ## [Established Political and Island Hierarchies](https://github.com/fieldmuseum/EMu-Documentation/issues?q=label%3Aesites+label%3ASTANDARD)
 
 ### [West Indies hierarchy](https://github.com/fieldmuseum/EMu-Documentation/issues/90)
+- See also: https://github.com/fieldmuseum/EMu-Documentation/issues/28
 
 ## Precise Localities
 These are transliterations of the verbatim locality strings that have been cleaned and standardised:
