@@ -45,7 +45,6 @@
 | [FMNH-586](https://jira.axiell.com/browse/FMNH-586) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-613](https://jira.axiell.com/browse/FMNH-613) | etaxonomy | FMNH V9.1 etaxonomy - taxonomy records not updating as expected | V9.4 | Jira Ticket | JJ | 14-Apr-2025 | SUBMITTED | 
 | [FMNH-615](https://jira.axiell.com/browse/FMNH-615) | emultimedia | FMNH: v9.1 emultimedia - AllTasTab - missing buttons | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED |
-| [FMNH-618](https://jira.axiell.com/browse/FMNH-618) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - redesign the handling of Participant Role | V9.1 | Jira Ticket | SG | 22-Jul-2025 | SUBMITTED | 
 | [FMNH-632](https://jira.axiell.com/browse/FMNH-632) | ebibliography | FMNH: v9.1 ebibliography - can't add text to the Author field in the BHL Tool | v9.1 (20002) | Jira Ticket | JJ | 3-Oct-2025 | SUBMITTED |
 | [FMNH-633](https://jira.axiell.com/browse/FMNH-633) | tools | FMNH V9.1 tools - key board short cut for ditto tool not working | v9.1 (20002) | Jira Ticket | JJ | 23-Jan-2026 | SUBMITTED |
 | [FMNH-642](https://jira.axiell.com/browse/FMNH-642) | enarrative | FMNH V9.1 enarrative - Move the Category field on 2 tabs. | V9.1 | Jira - Eric Gao | JJ | 26-Jun-2026| SUBMITTED | 
@@ -187,6 +186,7 @@
 | [FMNH-648](https://jira.axiell.com/browse/FMNH-648) | ecatalogue | FMNH V9.1: ecatalogue - add calendar icon to IdeIdentificationUpdated0 in query tabs | V9.1 | Jira - Allan Reyes | JJ | 29-Jul-2026 | RESOLVED 8101 |
 | [FMNH-646](https://jira.axiell.com/browse/FMNH-646) | ecatalogue | FMNH V9.1 - Participants not populating in the Shared Collection tab | V9.1 | Jira Ticket P1 JJ | 28-Jul-2026 | RESOLVED 8101 |
 |[FMNH-647](https://jira.axiell.com/browse/FMNH-647) | ecatalogue | FMNH V9.1 - Change alignment of field labels on Query Preps Tab | V9.1 | Jira - Unassigned| JJ | 28-Jul-2026 | RESOLVED 8101 |
+| [FMNH-618](https://jira.axiell.com/browse/FMNH-618) | ecatalogue | FMNH: v9.1 ecatalogue - Shared Collection tab - redesign the handling of Participant Role | V9.1 | Jira Ticket | SG | 22-Jul-2025 | RESOLVED 8101 | 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
