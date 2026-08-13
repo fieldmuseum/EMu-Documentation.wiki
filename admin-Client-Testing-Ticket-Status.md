@@ -43,7 +43,7 @@
 
 
 ***
-## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261 or 2510231))
+## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261 or 2510231 or 260XXXX))
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [FMNH-460](https://jira.axiell.com/browse/FMNH-460) | ecatalogue | FMNH: v9 ecatalogue - Admin Tab Legacy data not readonly | v9 | Jira Ticket | JJ | 04-Jun-2024 | RESOLVED | 
