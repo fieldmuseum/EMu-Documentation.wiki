@@ -13,7 +13,7 @@
 # IN PROGRESS - [Version 9.x]
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status | 
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [FMNH-517](https://jira.axiell.com/browse/FMNH-517) [IN00307564](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307564/) | systemwide | FMNH: v9.1 Cannot remove gazeteer from favourites | v9.1 | missing remove option | SG | 22-Jan-2025 | SUBMITTED |
+| [FMNH-517](https://jira.axiell.com/browse/FMNH-517) | systemwide | FMNH: v9.1 Cannot remove gazeteer from favourites | v9.1 | missing remove option | SG | 22-Jan-2025 | SUBMITTED |
 | IN00200888 | esites | FMNH: esites Update summarydata | v9 | Zendesk ticket | SG | 11-Dec-2023 | SUBMITTED |
 | [FMNH-450](https://jira.axiell.com/browse/FMNH-450) | estandards | FMNH: v9 estandards - problems inserting new 'Standard'-type record | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
 | [FMNH-453](https://jira.axiell.com/browse/FMNH-453) | estandards | FMNH: v9 estandards QryNteTab - NteType_tab missing lookup-button | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
@@ -37,7 +37,7 @@
 | [FMNH-586](https://jira.axiell.com/browse/FMNH-586) [IN00307726](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307726/) | ecatalogue | FMNH V9.1 ecatalogue - Sort Summary is not allowing navigation to chosen record | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
 | [FMNH-613](https://jira.axiell.com/browse/FMNH-613) [IN00307722](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307722/)| etaxonomy | FMNH V9.1 etaxonomy - taxonomy records not updating as expected | V9.4 | Jira Ticket | JJ | 14-Apr-2025 | SUBMITTED | 
 | [FMNH-615](https://jira.axiell.com/browse/FMNH-615) | emultimedia | FMNH: v9.1 emultimedia - AllTasTab - missing buttons | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED |
-| [FMNH-632](https://jira.axiell.com/browse/FMNH-632) | ebibliography | FMNH: v9.1 ebibliography - can't add text to the Author field in the BHL Tool | v9.1 (20002) | Jira Ticket | JJ | 3-Oct-2025 | SUBMITTED |
+| [FMNH-632](https://jira.axiell.com/browse/FMNH-632) [IN00307734](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307734/) | ebibliography | FMNH: v9.1 ebibliography - can't add text to the Author field in the BHL Tool | v9.1 (20002) | Jira Ticket | JJ | 3-Oct-2025 | SUBMITTED |
 | [FMNH-633](https://jira.axiell.com/browse/FMNH-633) [IN00307730](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307730/) | tools | FMNH V9.1 tools - key board short cut for ditto tool not working | v9.1 (20002) | Jira Ticket | JJ | 23-Jan-2026 | SUBMITTED |
 | [FMNH-645](https://jira.axiell.com/browse/FMNH-645) [IN00307568](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307568/) | ecatalogue/etaxonomy | FMNH V9.1 - Taxonomy summary strings not building correctly | V9.1 | Jira Ticket | JJ | 28-Jul-2026 | SUBMITTED |
 
