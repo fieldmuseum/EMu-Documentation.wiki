@@ -16,7 +16,6 @@
 | [FMNH-517](https://jira.axiell.com/browse/FMNH-517) [IN00307564](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307564/) | systemwide | FMNH: v9.1 Cannot remove gazeteer from favourites | v9.1 | missing remove option | SG | 22-Jan-2025 | SUBMITTED |
 | IN00200888 | esites | FMNH: esites Update summarydata | v9 | Zendesk ticket | SG | 11-Dec-2023 | SUBMITTED |
 | [FMNH-450](https://jira.axiell.com/browse/FMNH-450) | estandards | FMNH: v9 estandards - problems inserting new 'Standard'-type record | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
-| [FMNH-452](https://jira.axiell.com/browse/FMNH-452) | estandards | FMNH: v9 estandards AllNteTab - attachment fields broken | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
 | [FMNH-453](https://jira.axiell.com/browse/FMNH-453) | estandards | FMNH: v9 estandards QryNteTab - NteType_tab missing lookup-button | v9 | Jira ticket | KW | 26-Apr-2024 | SUBMITTED |
 | [FMNH-454](https://jira.axiell.com/browse/FMNH-454) | estandards | FMNH: v9 estandards - Defining keys for Standards exports | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
 | [FMNH-455](https://jira.axiell.com/browse/FMNH-455) | estandards | FMNH: v9 estandards - Defining column order for exported Standards | v9 | Jira ticket | KW | 23-May-2024 | SUBMITTED |
@@ -187,6 +186,7 @@
 | [FMNH-642](https://jira.axiell.com/browse/FMNH-642) | enarrative | FMNH V9.1 enarrative - Move the Category field on 2 tabs. | V9.1 | Jira - Eric Gao | JJ | 26-Jun-2026| RESOLVED 8121 | 
 | [FMNH-547](https://jira.axiell.com/browse/FMNH-547) [IN00307406]( https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307406/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllTraTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | RESOLVED 8121 |
 | [FMNH-526](https://jira.axiell.com/browse/FMNH-526) | econservation | FMNH: V9.1 econservation - we need more room for field. | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | AFTER USER TESTING |
+| [FMNH-452](https://jira.axiell.com/browse/FMNH-452) | estandards | FMNH: v9 estandards AllNteTab - attachment fields broken | v9 | Jira ticket | KW | 26-Apr-2024 | RESOLVED 8121 |
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
