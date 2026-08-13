@@ -27,7 +27,6 @@
 | [FMNH-524](https://jira.axiell.com/browse/FMNH-524) | emultimedia | FMNH: v9.1 emultimedia - Supplementary Exports tool - permission error | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-530](https://jira.axiell.com/browse/FMNH-530) | Tools General | FMNH: V9.1 Tools General- View Attachments tool is missing a column | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-536](https://jira.axiell.com/browse/FMNH-536) | econservation | FMNH: V9.1 econservation - User Groups  ExhibitsConservation and AnthroConservation are getting weird error messages. | v9.1 | Jira Ticket [ZenDask 76278](https://fieldmuseum.zendesk.com/agent/tickets/76278) | JJ | 27-Jan-2025 | UNRESOLVED (2502181) |
-| [FMNH-538](https://jira.axiell.com/browse/FMNH-538) | erights | FMNH: v9.1 erights - reverse attachment search | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
 | [FMNH-540](https://jira.axiell.com/browse/FMNH-540) | Tools | FMNH: v9.1 Tools - clarification and consistency on Hierarchy Tabs "Add Records" button | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
 | [FMNH-543](https://jira.axiell.com/browse/FMNH-543) [IN00307412](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307412/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllStaTab - Layout fix | v9.1 | Jira to Hornbill | SG | 4-Feb-2025 | SUBMITTED |
 |[FMNH-546](https://jira.axiell.com/browse/FMNH-546) [IN00307407](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307407/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllMouTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | SUBMITTED |
@@ -187,6 +186,7 @@
 | [FMNH-526](https://jira.axiell.com/browse/FMNH-526) | econservation | FMNH: V9.1 econservation - we need more room for field. | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | AFTER USER TESTING |
 | [FMNH-452](https://jira.axiell.com/browse/FMNH-452) | estandards | FMNH: v9 estandards AllNteTab - attachment fields broken | v9 | Jira ticket | KW | 26-Apr-2024 | RESOLVED 8121 |
 | [FMNH-516](https://jira.axiell.com/browse/FMNH-516) | efmnhtransaction | FMNH: V9.1 efmnhtransactions - No rows after the first on the Notes Tab [NteText0] field did not migrate. | v9.1 | Jira Ticket | JJ | 21-Jan-2025 | AFTER DATA IMPORT |
+| [FMNH-538](https://jira.axiell.com/browse/FMNH-538) | erights | FMNH: v9.1 erights - reverse attachment search | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
