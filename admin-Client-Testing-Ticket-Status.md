@@ -27,7 +27,6 @@
 | [FMNH-519](https://jira.axiell.com/browse/FMNH-519) | emultimedia | FMNH: v9.1 emultimedia - MulDamsUrl & MulDamsUniqueIdentifier info? | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-521](https://jira.axiell.com/browse/FMNH-521) [IN00307564](https://live.hornbill.com/axiell/servicemanager/request/view/IN00307564/) | emultimedia | FMNH: v9.1 emultimedia - AllChaTab - audio & video fields | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
 | [FMNH-524](https://jira.axiell.com/browse/FMNH-524) | emultimedia | FMNH: v9.1 emultimedia - Supplementary Exports tool - permission error | v9.1 | Jira Ticket | KW | 22-Jan-2025 | SUBMITTED |
-| [FMNH-526](https://jira.axiell.com/browse/FMNH-526) | econservation | FMNH: V9.1 econservation - we need more room for field. | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | AFTER USER TESTING |
 | [FMNH-530](https://jira.axiell.com/browse/FMNH-530) | Tools General | FMNH: V9.1 Tools General- View Attachments tool is missing a column | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | SUBMITTED |
 | [FMNH-536](https://jira.axiell.com/browse/FMNH-536) | econservation | FMNH: V9.1 econservation - User Groups  ExhibitsConservation and AnthroConservation are getting weird error messages. | v9.1 | Jira Ticket [ZenDask 76278](https://fieldmuseum.zendesk.com/agent/tickets/76278) | JJ | 27-Jan-2025 | UNRESOLVED (2502181) |
 | [FMNH-538](https://jira.axiell.com/browse/FMNH-538) | erights | FMNH: v9.1 erights - reverse attachment search | v9.1 | Jira Ticket | KW | 28-Jan-2025 | SUBMITTED |
@@ -187,6 +186,7 @@
 | [FMNH-649](https://jira.axiell.com/browse/FMNH-649) | ecatalogue | FMNH V9.1 - ecatalogue: Organize the order the tab key moves through fields on new tabs. | V9.1 | Jira - Allan Reyes | JJ | 30-Jul-2026 | RESOLVED 8121 |
 | [FMNH-642](https://jira.axiell.com/browse/FMNH-642) | enarrative | FMNH V9.1 enarrative - Move the Category field on 2 tabs. | V9.1 | Jira - Eric Gao | JJ | 26-Jun-2026| RESOLVED 8121 | 
 | [FMNH-547](https://jira.axiell.com/browse/FMNH-547) [IN00307406]( https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307406/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllTraTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | RESOLVED 8121 |
+| [FMNH-526](https://jira.axiell.com/browse/FMNH-526) | econservation | FMNH: V9.1 econservation - we need more room for field. | v9.1 | Jira Ticket | JJ | 22-Jan-2025  | AFTER USER TESTING |
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
