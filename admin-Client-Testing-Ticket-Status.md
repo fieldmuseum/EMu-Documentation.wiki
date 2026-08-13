@@ -34,7 +34,6 @@
 | [FMNH-540](https://jira.axiell.com/browse/FMNH-540) | Tools | FMNH: v9.1 Tools - clarification and consistency on Hierarchy Tabs "Add Records" button | v9.1 | Jira Ticket | JJ | 28-Jan-2025 | SUBMITTED |
 | [FMNH-543](https://jira.axiell.com/browse/FMNH-543) [IN00307412](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307412/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllStaTab - Layout fix | v9.1 | Jira to Hornbill | SG | 4-Feb-2025 | SUBMITTED |
 |[FMNH-546](https://jira.axiell.com/browse/FMNH-546) [IN00307407](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307407/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllMouTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | SUBMITTED |
-| [FMNH-547](https://jira.axiell.com/browse/FMNH-547) [IN00307406]( https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307406/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllTraTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | SUBMITTED |
 | [FMNH-548](https://jira.axiell.com/browse/FMNH-548) [IN00307403](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307403/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllInstTab - Layout fixes | v9.1 | Jira moved to Hornbill | SG | 6-Feb-2025 | SUBMITTED |
 | [FMNH-550](https://jira.axiell.com/browse/FMNH-550) [IN00307411](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307411/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllEnvTab - EnvAlarm autocheck | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | SUBBMITTED |
 | [FMNH-582](https://jira.axiell.com/browse/FMNH-582) | ecatalogue | FMNH V9.1 ecatalogue - Tab list on the left loses order for the Lot2Tab, Lot3Tab and Lot4Tabs. | V9.1 | Jira Ticket | JJ | 1-Apr-2025 | SUBMITTED | 
@@ -187,6 +186,7 @@
 | [FMNH-555](https://jira.axiell.com/browse/FMNH-555) [IN00307405](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307405/) | eevents | FMNH: v9.1 eevents - AllObjTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | RESOLVED 8101 |
 | [FMNH-649](https://jira.axiell.com/browse/FMNH-649) | ecatalogue | FMNH V9.1 - ecatalogue: Organize the order the tab key moves through fields on new tabs. | V9.1 | Jira - Allan Reyes | JJ | 30-Jul-2026 | RESOLVED 8121 |
 | [FMNH-642](https://jira.axiell.com/browse/FMNH-642) | enarrative | FMNH V9.1 enarrative - Move the Category field on 2 tabs. | V9.1 | Jira - Eric Gao | JJ | 26-Jun-2026| RESOLVED 8121 | 
+| [FMNH-547](https://jira.axiell.com/browse/FMNH-547) [IN00307406]( https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307406/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllTraTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | RESOLVED 8121 |
 
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
