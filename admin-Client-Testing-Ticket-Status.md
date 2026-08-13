@@ -44,9 +44,7 @@
 | [FMNH-615](https://jira.axiell.com/browse/FMNH-615) | emultimedia | FMNH: v9.1 emultimedia - AllTasTab - missing buttons | V9.1 | Jira Ticket | KW | 28-Apr-2025 | SUBMITTED |
 | [FMNH-632](https://jira.axiell.com/browse/FMNH-632) | ebibliography | FMNH: v9.1 ebibliography - can't add text to the Author field in the BHL Tool | v9.1 (20002) | Jira Ticket | JJ | 3-Oct-2025 | SUBMITTED |
 | [FMNH-633](https://jira.axiell.com/browse/FMNH-633) | tools | FMNH V9.1 tools - key board short cut for ditto tool not working | v9.1 (20002) | Jira Ticket | JJ | 23-Jan-2026 | SUBMITTED |
-| [FMNH-642](https://jira.axiell.com/browse/FMNH-642) | enarrative | FMNH V9.1 enarrative - Move the Category field on 2 tabs. | V9.1 | Jira - Eric Gao | JJ | 26-Jun-2026| SUBMITTED | 
 | [FMNH-645](https://jira.axiell.com/browse/FMNH-645) | ecatalogue/etaxonomy | FMNH V9.1 - Taxonomy summary strings not building correctly | V9.1 | Jira Ticket | JJ | 28-Jul-2026 | SUBMITTED |
-| [FMNH-649](https://jira.axiell.com/browse/FMNH-649) | ecatalogue | FMNH V9.1 - ecatalogue: Organize the order the tab key moves through fields on new tabs. | V9.1 | Jira - Allan Reyes | JJ | 30-Jul-2026 | SUBMITTED |
 
 
 ***
@@ -187,10 +185,13 @@
 | [FMNH-549](https://jira.axiell.com/browse/FMNH-549) [IN00307404](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307404/) | eexhibitojbects | FMNH - v9.1 - eexhibitobjects - AllEnvTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | RESOLVED 8101 | 
 | [FMNH-553](https://jira.axiell.com/browse/FMNH-553) [IN0307409](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307409/) | eexhibitobjects | FMNH - v9.1 - eexhibitobjects - AllRotTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | RESOLVED 8101 |
 | [FMNH-555](https://jira.axiell.com/browse/FMNH-555) [IN00307405](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307405/) | eevents | FMNH: v9.1 eevents - AllObjTab - Layout fixes | v9.1 | Jira to Hornbill | SG | 6-Feb-2025 | RESOLVED 8101 |
+| [FMNH-649](https://jira.axiell.com/browse/FMNH-649) | ecatalogue | FMNH V9.1 - ecatalogue: Organize the order the tab key moves through fields on new tabs. | V9.1 | Jira - Allan Reyes | JJ | 30-Jul-2026 | RESOLVED 8121 |
+| [FMNH-642](https://jira.axiell.com/browse/FMNH-642) | enarrative | FMNH V9.1 enarrative - Move the Category field on 2 tabs. | V9.1 | Jira - Eric Gao | JJ | 26-Jun-2026| RESOLVED 8121 | 
+
 ## FIXED in version 9
 | Ticket  | Table | Description | Version | Notes | Tester | Date | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [FMNH-451](https://jira.axiell.com/browse/FMNH-451) | estandards | FMNH: v9 estandards - exports with CSV filters throw errors | v9 | Jira ticket | KW | 22-May-2024 | FIXED |
+| [FMNH-451](https://jira.axiell.com/browRse/FMNH-451) | estandards | FMNH: v9 estandards - exports with CSV filters throw errors | v9 | Jira ticket | KW | 22-May-2024 | FIXED |
 
 
 ***
