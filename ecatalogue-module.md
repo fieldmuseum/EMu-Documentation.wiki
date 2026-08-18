@@ -55,6 +55,7 @@ Network Relationships can also reflect natural history relationships between sep
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request: [Shared Collection and Custody tabs](https://drive.google.com/file/d/1InhmTkfLuCJw20x4qB0qq9yID3-r1ysX/view)- April 2024
 * To consolidate all the catalogue/catalog/primary etc. tabs and provide a single place and workflow to generate collection events
+* [Consolidated Custody hierarchy](https://github.com/fieldmuseum/EMu-Documentation/discussions/1487)
 
 ### Status
 * Version 9
