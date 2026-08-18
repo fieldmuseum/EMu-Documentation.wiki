@@ -55,7 +55,6 @@ Network Relationships can also reflect natural history relationships between sep
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request: [Shared Collection and Custody tabs](https://drive.google.com/file/d/1InhmTkfLuCJw20x4qB0qq9yID3-r1ysX/view)- April 2024
 * To consolidate all the catalogue/catalog/primary etc. tabs and provide a single place and workflow to generate collection events
-* [Consolidated Custody hierarchy](https://github.com/fieldmuseum/EMu-Documentation/discussions/1487)
 
 ### Status
 * Version 9
@@ -65,6 +64,7 @@ Network Relationships can also reflect natural history relationships between sep
 ## Details
 * Two new tabs that will replace all the others includes connections to the new counts and preps/parts fields.
 * Feb 2025: [Updated logic for Object count](https://github.com/fieldmuseum/EMu-Documentation/issues/1274)
+* Aug 2026: [Consolidated Custody hierarchy](https://github.com/fieldmuseum/EMu-Documentation/discussions/1487)
 
 
 ***
