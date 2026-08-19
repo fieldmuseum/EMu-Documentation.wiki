@@ -132,7 +132,6 @@ In order to represent the data required to respond to better understanding and c
 * 11 Oct 2021: [Original FMNH Rethinking the Parties Module document](https://docs.google.com/document/d/12huOIMxHPQfVga-RybxvNtqckWbqdGJxx1owUV_XAE4)
 
 
-
 ## Reason(s) for Change Request [version 3.1](https://drive.google.com/file/d/1JP9RictLKSq1rh3MZDFMQrSXHgETeImx/view?usp=sharing)
 Standardise the use of the module to make it more efficient and reflect consolidation of internal processes and workflows. Prepare for newer versions of EMu by not transferring bad data structures and dirty data.
 
