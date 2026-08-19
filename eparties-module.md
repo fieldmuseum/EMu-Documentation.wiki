@@ -106,7 +106,7 @@ Summary String = ColCollaborationName
 
 # STRUCTUAL CHANGES - Rationale (Most recent first)
 
-## Reason(s) for Change Request 
+## Reason(s) for Change Request - Systemwide standardization project
 - [version 0.1](https://docs.google.com/document/d/1SVa3fAmbOY28rwy0JQ8SXLHm2tErqTSE)
 - [FINAL. version 1.2](https://docs.google.com/document/d/1VBVQwjZwgKikgU_fDHdR7pYykeUbQteagRnYFXPaDWw/edit?tab=t.0)
 Community proposal from Axiell User Special Interest Group to develop a specification for a standard eparties module that encompasses current and future needs. 
