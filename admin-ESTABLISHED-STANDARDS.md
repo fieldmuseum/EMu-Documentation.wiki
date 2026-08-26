@@ -335,6 +335,7 @@ Habitat and substrate data should be recorded in the collection event to which t
 ### New Zealand 
 - [DECISIONS](https://github.com/fieldmuseum/EMu-Documentation/issues/571)
 ### Caribbean Islands 
+- [DECISION - Guam](https://github.com/fieldmuseum/EMu-Documentation/issues/1129)
 - [DECISION - Puerto Rico](https://github.com/fieldmuseum/EMu-Documentation/discussions/1319#discussioncomment-13414411)
 - [DECISION - Virgin Islands]()
 - [DECISION - Where to put Caribbean](https://github.com/fieldmuseum/EMu-Documentation/issues/28)
