@@ -40,7 +40,7 @@
 | [FMNH-632](https://jira.axiell.com/browse/FMNH-632) [IN00307734](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307734/) | ebibliography | FMNH: v9.1 ebibliography - can't add text to the Author field in the BHL Tool | v9.1 (20002) | Jira Ticket | JJ | 3-Oct-2025 | SUBMITTED |
 | [FMNH-633](https://jira.axiell.com/browse/FMNH-633) [IN00307730](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307730/) | tools | FMNH V9.1 tools - key board short cut for ditto tool not working | v9.1 (20002) | Jira Ticket | JJ | 23-Jan-2026 | SUBMITTED |
 | [FMNH-645](https://jira.axiell.com/browse/FMNH-645) [IN00307568](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307568/) | ecatalogue/etaxonomy | FMNH V9.1 - Taxonomy summary strings not building correctly | V9.1 | Jira Ticket | JJ | 28-Jul-2026 | SUBMITTED |
-
+| [FMNH-651](https://jira.axiell.com/browse/FMNH-651) | ecatalogue |FMNH: v9 ecatalogue - data migration issue | v9.1 | Jira Ticket | JJ | 1-Sep-2026 | SUBMITTED |
 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261 or 2510231 or 260XXXX))
