@@ -42,6 +42,8 @@
 | [FMNH-645](https://jira.axiell.com/browse/FMNH-645) [IN00307568](https://customer.hornbill.com/axiell/servicemanager/request/view/IN00307568/) | ecatalogue/etaxonomy | FMNH V9.1 - Taxonomy summary strings not building correctly | V9.1 | Jira Ticket | JJ | 28-Jul-2026 | SUBMITTED |
 | [FMNH-651](https://jira.axiell.com/browse/FMNH-651) | ecatalogue |FMNH: v9 ecatalogue - data migration issue | v9.1 | Jira Ticket | JJ | 1-Sep-2026 | SUBMITTED |
 | [FMNH-652](https://jira.axiell.com/browse/FMNH-652) | ecatalogue |MNH: V9 ecatalogue - Hazardous indicator not triggering again | v9.1 | Jira Ticket | JJ | 2-Sep-2026 | SUBMITTED |
+| [FMNH-653](https://jira.axiell.com/browse/FMNH-653) | all modules |MNH: V9 missing attachment tool | v9.1 | Jira Ticket | JJ | 2-Sep-2026 | SUBMITTED |
+
 
 ***
 ## FIXED IN version 9.X (2411271 or 2502181 or 2507211 or 2508261 or 2510231 or 260XXXX))
