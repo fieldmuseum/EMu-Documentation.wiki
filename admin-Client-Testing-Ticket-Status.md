@@ -20,6 +20,7 @@
 | [FMNH-663](https://jira.axiell.com/browse/FMNH-663) | emultimedia | FMNH: v9 emultimedia ProPropagationRef_tab error   | V9 2608131 | | KW | 11-Sep-2026 | SUBMITTED |
 | [FMNH-664](https://jira.axiell.com/browse/FMNH-664) | emultimedia | FMNH: v9 access violation error, often involving Multimedia | V9 2608131 | | KW | 11-Sep-2026 | SUBMITTED |
 | [FMNH-665](https://jira.axiell.com/browse/FMNH-665) | efmnhtransaction | FMNH V9.1: Post Go Live etranasaction data loss | V9 2608131 | | JJ | 14-Sep-2026 | SUBMITTED |
+| [FMNH-666](https://jira.axiell.com/browse/FMNH-666) | eexhibitobjects | FMNH V9.1: Post Go Live error on save preventing saving records | V9 2608131 | | JJ | 15-Sep-2026 | SUBMITTED |
 
 ***
 
