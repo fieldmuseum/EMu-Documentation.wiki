@@ -16,7 +16,8 @@
 * Adapter 2 - Intel Eth Adptr I350T4 OCPv3
 * Bonded connection to switch providing 40Gb throughput
 
-#### Operating System used during migration testing only: Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0-163-generic x86_64)
+#### Operating System used during migration testing only
+* Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0-163-generic x86_64)
 
 
 ### old-shackleton - Purchased 2020 (WILL BECOME ROSS)
