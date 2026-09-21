@@ -3,8 +3,8 @@
 
 ## Servers
 
-### new-shackleton - Purchased 2023 (NOT IN PRODUCTION)
-* **Operating System**: Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0-163-generic x86_64)
+### shackleton - Purchased 2023 (IN PRODUCTION)
+* **Operating System**: AlmaLinux release 9.8 (Olive Jaguar)(GNU/Linux 5.14.0-687.15.1.el9_8.x86_64)
 * **Base Unit**: HPE ProLiant DL380 Gen10 Plus
 * **Processor**:  2 processors - Intel(R) Xeon(R) Gold 5320 CPU @ 2.20GHz - 26 cores; 52 threads
 * **Memory**:  512 GB DDR4 3200MHz RAM
@@ -16,8 +16,8 @@
 * Adapter 2 - Intel Eth Adptr I350T4 OCPv3
 * Bonded connection to switch providing 40Gb throughput
 
-### shackleton - Purchased 2020 (IN PRODUCTION)
-* **Operating System**: Ubuntu 18.04.6 LTS (GNU/Linux 4.15.0-225-generic x86_64)
+### old-shackleton - Purchased 2020 (WILL BECOME ROSS)
+* **Operating System**: Ubuntu 18.04.6 LTS (GNU/Linux 4.15.0-213-generic x86_64)
 * **Base Unit**: HPE ProLiant DL380 Gen10
 * **Processor**:  2 processors - Intel(R) Xeon(R) Gold 5220 CPU @ 2.20GHz - 18 cores; 36 threads
 * **Memory**:  512 GB DDR4 2666MHz RAM
@@ -29,7 +29,7 @@
 * Adapter 2 - HPE Ethernet 10Gb 2-port 562SFP+ Adapter
 * Bonded connection to switch providing 40Gb throughput
 
-### ross - Purchased 2014 (IN PRODUCTION)
+### ross - Purchased 2014 (BEING RETIRED)
 * **Operating System**: CentOS Linux release 7.5.1804 (Core) 
 * CTO UCS C240 M3 SFF W/O CPU MEM HD PCIE: Cisco Systems - Part#: UCSC-C240-M3S
 * 3.50 GHZ E5-2643 V2/130W 6C/25MB CACHE: Cisco Systems - Part#: UCS-CPU-E52643B
