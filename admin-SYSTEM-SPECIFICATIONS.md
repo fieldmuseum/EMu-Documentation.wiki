@@ -16,6 +16,10 @@
 * Adapter 2 - Intel Eth Adptr I350T4 OCPv3
 * Bonded connection to switch providing 40Gb throughput
 
+#### Previous OS tested
+* Operating System**: Ubuntu 22.04.5 LTS (GNU/Linux 5.15.0-163-generic x86_64)
+
+
 ### old-shackleton - Purchased 2020 (WILL BECOME ROSS)
 * **Operating System**: Ubuntu 18.04.6 LTS (GNU/Linux 4.15.0-213-generic x86_64)
 * **Base Unit**: HPE ProLiant DL380 Gen10
