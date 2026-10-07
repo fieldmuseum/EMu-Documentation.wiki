@@ -86,8 +86,7 @@ Requests and updates to the summary string should be submitted as issues and tag
 
 ***
 # STRUCTURAL CHANGES: Rationale
-## Reason(s) for Change Request 
-[original specification 2014](https://drive.google.com/file/d/0B3JKGzq-gXhvOGxkOHY5QTlSQzQ/view?usp=drive_link&resourcekey=0-zejGpEMtFCvDTWl3GjQ1IQ)
+## Reason(s) for Change Request [original specification 2014](https://drive.google.com/file/d/0B3JKGzq-gXhvOGxkOHY5QTlSQzQ/view?usp=drive_link&resourcekey=0-zejGpEMtFCvDTWl3GjQ1IQ)
 
 ### Status
 * Version 5.1
