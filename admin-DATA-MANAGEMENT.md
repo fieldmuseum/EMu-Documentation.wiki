@@ -11,7 +11,7 @@ Please contact the Technology Department ([helpdesk@fieldmuseum.org](mailto:help
 In general the Field Museum of Natural History (FMNH) claims copyright to its collection data and images. However, collections metadata and images are released under creative commons licensing. See the Museum's [Norms and Considerations](https://www.fieldmuseum.org/science/research/use-collections-data-and-images) for more detailed information.
 
 # Museum-wide collections management system 
-The Field Museum uses the Axiell (formerly KE Software) EMu platform as its official collections management system ([What is EMu?](https://github.com/fieldmuseum/EMu-Documentation/discussions/424)). It has a good track record of building, sustaining and supporting systems and supports the migration of primary collections data into EMu, by providing capital support for software upgrades and site licenses. Over the past 15 years, with the assistance of NSF funding, internal capital projects and Museum operations, three of the four science departments are fully integrated in the museum's collection management system [Axiell](https://www.axiell.com/)’s (formerly KE  Software) Electronic Museum software ([EMu](http://www.kesoftware.com/emu)). The Botany department was the first department to be fully integrated in 2005 and they have been serving data to the community through their web interfaces since 2007. Following this the Anthropology department was integrated into EMu in 2010. Our Zoology department is the largest scientific department at the museum and was fully migrated to EMu in 2011. Palaeobotanical and Fossil Invertebrate collections completed migration in 2013 (Meteoritics & Minerals and Vertebrate Paleontology divisions are in progress). Exhibitions Registration fully integrated into the system in 2014. In 2016 Exhibitions Development and Productions transferred from their old FileMaker system.  The Museum’s Action Center began using EMu to hold its observations and rapid reference guide datasets in 2017.
+The Field Museum uses the Axiell (formerly KE Software) EMu platform as its official collections management system ([What is EMu?](https://github.com/fieldmuseum/EMu-Documentation/discussions/424)). It has a good track record of building, sustaining and supporting systems and supports the migration of primary collections data into EMu, by providing capital support for software upgrades and site licenses. Over the past 20+ years, with the assistance of NSF funding, internal capital projects and Museum operations, three of the four science departments are fully integrated in the museum's collection management system [Axiell](https://www.axiell.com/)’s (formerly KE  Software) Electronic Museum software ([EMu](http://www.kesoftware.com/emu)). 
 
 EMu is highly modular and has a hybrid object-relational data model enabling users to focus on the data, and not data design, it provides high-speed searches and the ability to do complex queries across data boundaries (e.g., different objects pertaining to different departments collected from the same region). At the core of EMu is the central catalogue, which contains all information about objects in the care of the institution. This central catalogue is supported and enhanced by complex accessory information held in different modules, including taxonomy, sites, parties, bibliography, multimedia, transactions and a stratigraphy among many others. 
 
@@ -26,6 +26,20 @@ The Museum has 55 concurrent licenses. forty-eight assigned to the live environm
 For further background in the implementation of EMu at the Field Museum see “[Collections Managements Systems at the FMNH: 2000 -12](https://docs.google.com/a/fieldmuseum.org/document/d/19DAVJ9lBQbaNF1QyPzgbnMQVKMCDsP2fNwM6ykG4V-I)”.
 
 The Field Museum's implementation of EMu is documented on the [EMu Documentation](https://github.com/fieldmuseum/EMu-Documentation) github repo.
+
+# Data Migrations
+## Botanical Collections
+The Botany department was the first department to be fully integrated in 2005 and they have been serving data to the community through their web interfaces since 2007. 
+## Anthropological Collections
+Following Botany the Anthropology department was integrated into EMu in 2010. 
+## Zoological Collections
+Our Zoology department is the largest scientific department at the museum and was fully migrated to EMu in 2011. 
+## Geology Collections
+Palaeobotanical and Fossil Invertebrate collections completed migration in 2013 and Vertebrate Paleontology in 2025. Meteoritics & Minerals divisions are in progress. 
+## Exhibitions Department
+Exhibitions Registration fully integrated into the system in 2014. In 2016 Exhibitions Development and Productions transferred from their old FileMaker system.  
+## Action Center
+The Museum’s Action Center began using EMu to hold its observations and rapid reference guide datasets in 2017.
 
 
 # Digital Asset Management System (DAMS)
