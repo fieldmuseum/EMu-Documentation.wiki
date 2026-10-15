@@ -1,7 +1,7 @@
 # [FAQ]() | [Q&A](https://github.com/fieldmuseum/EMu-Documentation/discussions?discussions_q=label%3A%22efmnhrepatriation+%28Consultations%29%22) | [ISSUES](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+label%3A%22efmnhrepatriation+%28Consultations%29%22+)/[_closed_](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+label%3Aefmnhrepatriation+is%3Aclosed) | [LUTS](https://github.com/fieldmuseum/EMu-Documentation/tree/master/lookuplists/efmnhrepatriation ) | [data cleanup](https://github.com/fieldmuseum/EMu-Documentation/issues?q=is%3Aissue+is%3Aopen+label%3A%22data+cleanup%22+label%3Aefmnhrepatriation ) | [Workflows](https://github.com/fieldmuseum/EMu-Documentation/wiki/efmnhrepatriation-workflows)
 
 # What does an efmnhrepatriation (Consultation) record represent? 
-A Consultation module record documents an interaction between Field Museum Staff and/or external individuals. The main purpose of the interaction being requests for access to, or information about, specimens and artifacts. 
+A Consultation module record documents an interaction between Field Museum Staff and/or external individuals. The main purpose of the interaction being requests for access to, or information about, specimens and collection items. 
 
 A Consultation may lead to the creation of an Event record to document the products (virtual or not) of an interaction.
 
