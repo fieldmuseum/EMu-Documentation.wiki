@@ -1,11 +1,11 @@
 The EMu-Documentation wiki is a place for us to share development and structural changes that we have made or that are in progress. Also to keep track of standards that have been agreed by the various EMu Working Groups.
 
-### Current LIVE version of EMu (v5.1 2307051/2306021)
-#### Status: ONLINE. Full Access. Upgrade Finished
-- Migration of measurements data: in-progress
-- [v5.1 2307051](https://github.com/fieldmuseum/EMu-Documentation/issues/917)
+### Current LIVE version of EMu (v9.1 2608131)
+#### Status: ONLINE. Full Access. 
+- Upgrade: In progress
+- Data Migration: In progress
 
-### Current TEST version of EMu (v5.1 2307051/2306021)
+### Current TEST version of EMu (v9.1 2608131)
 
 ### v9 migration
 - [Current status](https://github.com/fieldmuseum/EMu-Documentation/issues/995)
