@@ -35,7 +35,7 @@ Following Botany the Anthropology department was integrated into EMu in 2010.
 ## Zoological Collections
 Our Zoology department is the largest scientific department at the museum and was fully migrated to EMu in 2011. 
 ## Geology Collections
-Palaeobotanical and Fossil Invertebrate collections completed migration in 2013 and Vertebrate Paleontology in 2025. Meteoritics & Minerals divisions are in progress. 
+Palaeobotanical and Fossil Invertebrate collections completed migration in 2013 and Vertebrate Paleontology in 2025. In 2026 Meteoritics & Minerals divisions are in progress. 
 ## Exhibitions Department
 Exhibitions Registration fully integrated into the system in 2014. In 2016 Exhibitions Development and Productions transferred from their old FileMaker system.  
 ## Action Center
