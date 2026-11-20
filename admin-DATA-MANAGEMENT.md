@@ -70,6 +70,11 @@ Current Field Museum collections data search properties:
 - pj.fieldmuseum.org
 
 ## Collections Search Sites
+In 2027, the [Collections](https://www.fieldmuseum.org/collections-search) (and [Taxonomy](https://www.fieldmuseum.org/collections-search/taxonomy)) search, and collection item pages, were moved over to the main website.
+
+**History**:
+Previous to 2027, each department had its own Drupal 7 website with its own search. Each subdomain had a similar D7 theme and modules that had to be customized per site.  
+Drupal 7 went end of life in January 2025, so we had to build a replacement.  
 - collections-zoology.fieldmuseum.org
 - collections-anthropology.fieldmuseum.org
 - collections-botany.fieldmuseum.org
