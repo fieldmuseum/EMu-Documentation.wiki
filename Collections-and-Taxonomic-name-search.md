@@ -9,8 +9,14 @@ therefore sees a field as it was at the last export.
 
 - **Exact value**: the whole field must equal what was typed, ignoring case. `Felidae` finds
   `Felidae` but not `Felidae sp.`
-- **Phrase**: the words typed must appear in that order somewhere in the field.
-  `Quercus alba` finds `Quercus alba L.`, and `Reich` finds `R. J. Reich`.
+- **Phrase**: the words typed must appear next to each other, in that order, somewhere in the
+  field. `Quercus alba` finds `Quercus alba L.`, and `Reich` finds `R. J. Reich`, but
+  `R. Reich` does not.
+
+In both kinds, case doesn't matter but accents do: `Peru` does not find `Perú`, and Author
+`Mull.` does not find `Müll.`
+
+When more than one filter has a value, a result has to match all of them.
 
 ## Collections Search (`/collections-search`)
 
@@ -23,6 +29,10 @@ site, and the record matches if any of its sites matches.
 | ---------------- | ---------- | ---------------------------- | -------------- |
 | Has Media        | ecatalogue | `MulHasMultiMedia`           | value is `Y`   |
 | Tissue Available | ecatalogue | `PriMammalsIndicatorTissue`  | value is `Yes` |
+
+Despite its name, `PriMammalsIndicatorTissue` is not only for mammals. On 2026-11-20 it was `Yes`
+on 173,514 records: Birds, Mammals, Amphibians and Reptiles, Fishes, Invertebrate Zoology, Insects
+and Botany.
 
 ### Text filters (in panel order)
 
@@ -59,11 +69,13 @@ site, and the record matches if any of its sites matches.
 | IRN                            | ecatalogue | `irn`                    | Exact value |
 | GUID                           | ecatalogue | `AdmGUIDPreferredValue`  | Exact value |
 
+Species and Subspecies hold the epithet alone: `alba` finds records, `Quercus alba` finds none.
+
 ### Other criteria on the same page
 
 | Front end                                   | EMu module | EMu field       | Notes                                                                                                                                                         |
 | ------------------------------------------- | ---------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Department tabs (Anthropology, Botany, Geology, Zoology) | ecatalogue | `CatDepartment` | Exact value.                                                                                                                                                  |
+| Department tabs (Anthropology, Botany, Geology, Zoology) | ecatalogue | `CatDepartment` | Exact value. The All tab sets no department.                                                                                                                  |
 | Taxonomy IRN (not in the panel)             | etaxonomy  | `irn`           | Set by the "View our holdings" link on the taxonomic name search. Matches the IRN of any identification on the record, past or current, so it also finds specimens that were once identified as that name. |
 | Search bar                                  | all        | every field     | Every field in the record.                                                                                                                                    |
 
@@ -95,15 +107,18 @@ Each result is one **etaxonomy** record, a name rather than a specimen.
 | Subspecies      | etaxonomy  | `ClaSubspecies`     | Exact value |
 | IRN             | etaxonomy  | `irn`               | Exact value |
 
+Species and Subspecies hold the epithet alone: type `alba`, not `Quercus alba`.
+
 ### Department tabs
 
 These do not use a department field the way the Collections Search tabs do.
 
 | Tab     | EMu field(s)                         | Rule                                                                                                                                  |
 | ------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Botany  | `ClaApplicableCode`                  | `ICBN` or `ICBN-P`                                                                                                                    |
+| All     | none                                 | Every name, including the 1,697 `Minerals` placeholders that no other tab shows                                                       |
+| Botany  | `ClaApplicableCode`                  | `ICBN` or `ICBN-P`. This includes the 174 meteorite groupings filed under Physical Geology, which carry `ICBN`                        |
 | Zoology | `ClaApplicableCode`                  | `ICZN` or `ICZN-P`                                                                                                                    |
-| Geology | `SecDepartment`, `ClaApplicableCode` | `SecDepartment` is any of Geology, Physical Geology, Fossil Invertebrates, Fossil Vertebrates, Paleobotany or Palaeobotany, **and** `ClaApplicableCode` is not `Minerals` |
+| Geology | `SecDepartment`, `ClaApplicableCode` | `SecDepartment` is any of Geology, Physical Geology, Fossil Invertebrates, Fossil Vertebrates, Paleobotany or Palaeobotany, **and** `ClaApplicableCode` is not `Minerals`. That is fossil names plus the 174 meteorite groupings |
 
 ### Search bar
 
@@ -114,8 +129,12 @@ The search bar does not search every field. It searches these etaxonomy fields:
 `ClaFamily`, `ClaSubfamily`, `ClaTribe`, `ClaSubtribe`, `ClaGenus`, `ClaSubgenus`, `ClaSpecies`,
 `ClaSubspecies` and `irn`.
 
-## Two things to check
+## Three things to check
 
+- **The 174 meteorite groupings** (such as `L3.3`, `CK4` and `Meteorite superclass`) carry
+  `ClaApplicableCode` = `ICBN`, which puts them under the Taxonomic Name Search's Botany tab.
+  If they are recoded in EMu, they will leave the Botany tab, and the website's Search help
+  will need its sentence about them removed.
 - **Collections Search's "Order" through "Subspecies"** come from the catalogue record's Darwin
   Core fields (`DarOrder`, `DarFamily` and so on). They do not come from the attached etaxonomy
   record. The Taxonomic Name Search filters with the same labels use the etaxonomy `Cla*` fields.
