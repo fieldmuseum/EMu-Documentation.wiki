@@ -1,4 +1,4 @@
-Last Updated: May 2026
+Last Updated: November 2026
 
 # Purpose of Document
 NSF requires that projects which develop digital products as part of the outputs fill out a sustainability questionnaire as part of the application process. This document may be used to assist application to any grant awarding body that requires a data management plane. 
@@ -70,7 +70,8 @@ Current Field Museum collections data search properties:
 - pj.fieldmuseum.org
 
 ## Collections Search Sites
-In 2027, the [Collections](https://www.fieldmuseum.org/collections-search) (and [Taxonomy](https://www.fieldmuseum.org/collections-search/taxonomy)) search, and collection item pages, were moved over to the main website.
+In 2027, the [Collections](https://www.fieldmuseum.org/collections-search) (and [Taxonomy](https://www.fieldmuseum.org/collections-search/taxonomy)) search,
+collection item, and taxonomy pages, were moved over to the main website.
 
 **History**:
 Previous to 2027, each department had its own Drupal 7 website with its own search. Each subdomain had a similar D7 theme and modules that had to be customized per site.  
