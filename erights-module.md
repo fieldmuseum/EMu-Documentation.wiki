@@ -105,8 +105,9 @@ Subclassed?: **Yes**
 
 # STRUCTURAL CHANGES: Rationale
 ## Reason(s) for Change Request [Community-wide consolidation](https://docs.google.com/document/d/1PTdwGcr4alhMRLLMRaTcpQnEd1-JF6xR)
+- [v1.1 submitted to Axiell for development](https://drive.google.com/file/d/1n_UXjFS2AM2SwJhLlAa11y1fIyr-DxNH/view?usp=sharing)
 ### Status
-* Version v10+
+* Version v10.1
 * Funded - [Axiell]
 * Axiell Community Engagement Working Group
 
