@@ -8,7 +8,7 @@
 - [DECISION - When and how to use a LocationId](https://github.com/fieldmuseum/EMu-Documentation/issues/29)
 
 ## Outdated and derogatory language
-For more information on how to document content warnings etc. see https://github.com/fieldmuseum/EMu-Documentation/discussions/1581
+For more information on how to document content warnings etc. see [Discussion 1581](https://github.com/fieldmuseum/EMu-Documentation/discussions/1581?sort=new)
 
 ## Security Record Status
 
