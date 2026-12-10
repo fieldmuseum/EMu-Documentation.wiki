@@ -8,8 +8,7 @@
 - [DECISION - When and how to use a LocationId](https://github.com/fieldmuseum/EMu-Documentation/issues/29)
 
 ## Outdated and derogatory language
-- [Disclaimers](https://github.com/fieldmuseum/EMu-Documentation/issues/31)
-- [Derogatory Language Capstone paper: Harvard 2024](https://github.com/fieldmuseum/EMu-Documentation/discussions/1185)
+See https://github.com/fieldmuseum/EMu-Documentation/discussions/1581
 
 ## Security Record Status
 
